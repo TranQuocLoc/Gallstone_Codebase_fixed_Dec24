@@ -1,0 +1,48 @@
+============================================================
+1) TARGETED HYPERPARAMETER TUNING (nested CV, dev set only)
+============================================================
+  Baseline SVC                 tuned CV acc = 71.78 +/- 8.10
+  Baseline KNN                 tuned CV acc = 63.52 +/- 8.66
+  PCA-LR (n=24)                tuned CV acc = 74.11 +/- 11.41
+  FA-LR (n=25)                 tuned CV acc = 73.29 +/- 7.80
+  LDA-SVC (n=1)                tuned CV acc = 75.28 +/- 10.02
+  KernelPCA-LR (n=37)          tuned CV acc = 72.54 +/- 10.38
+
+============================================================
+2) FINAL MODEL vs BASELINE: per-fold acc (for corrected test)
+============================================================
+  MDI-25 CV  = 81.63   Baseline CV = 77.25
+
+============================================================
+3) NADEAU-BENGIO CORRECTED PAIRED t-TEST (MDI-25 vs baseline)
+============================================================
+  mean diff = 4.38%   corrected t = 1.748   df=9
+  Nadeau-Bengio corrected p = 0.114   (naive Wilcoxon p = 0.078)
+
+============================================================
+4) HELD-OUT TEST: refit on dev, bootstrap 95% CI
+============================================================
+  MDI-25  test acc=79.69% [95% CI 68.8-89.1]   AUC=0.849 [0.741-0.935]
+  Baseline test acc=79.69% [95% CI 68.8-89.1]   AUC=0.870 [0.772-0.950]
+
+============================================================
+5) DECISION-THRESHOLD OPTIMIZATION (Youden J on dev OOF)
+============================================================
+  Youden-optimal threshold (from dev OOF) = 0.546
+  TEST @ default 0.50  : sensitivity= 75.0%  specificity= 84.4%  acc= 79.7%
+  TEST @ Youden 0.55   : sensitivity= 75.0%  specificity= 87.5%  acc= 81.2%
+
+============================================================
+6) PERMUTATION IMPORTANCE (final MDI-25-XGB, confirms MDI/SHAP)
+============================================================
+  Top 8 by permutation importance:
+    C-Reactive Protein (CRP)                   0.1156
+    Vitamin D                                  0.0509
+    Extracellular Water (ECW)                  0.0350
+    Bone Mass (BM)                             0.0350
+    Alkaline Phosphatase (ALP)                 0.0187
+    Muscle Mass (MM)                           0.0166
+    Alanin Aminotransferaz (ALT)               0.0153
+    Low Density Lipoprotein (LDL)              0.0147
+
+DONE.

@@ -1,0 +1,3 @@
+Selector,Subset_size,Fold_pairs,Mean_Jaccard,Min_Jaccard,Max_Jaccard,Chance_Jaccard,Features_in_all_10_folds,Features_in_any_fold
+MDI top 25,25,45,0.747,0.667,0.852,0.493,15,31
+RFE 6,6,45,0.502,0.2,1.0,0.092,2,12

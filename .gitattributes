@@ -1,0 +1,2 @@
+# Keep the data and result tables byte-for-byte as produced (README lists the MD5 of the data file)
+*.csv -text

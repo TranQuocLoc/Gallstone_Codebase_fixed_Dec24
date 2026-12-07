@@ -1,0 +1,39 @@
+Group,Feature,Healthy (n=161),Gallstone (n=158),Test,p,Effect,p_holm,sig
+Bioimpedance,Lean Mass (LM) (%),73.52±8.38,69.72±8.08,Welch t,4.6970097853730075e-05,0.462,0.0016439534248805527,**
+Bioimpedance,Total Body Fat Ratio (TBFR) (%),25.8[20.1-31.7],31.1[24.0-36.0],Mann-Whitney,4.941676693898651e-05,0.461,0.0016801700759255414,**
+Bioimpedance,Bone Mass (BM),2.9[2.5-3.3],2.6[2.3-3.0],Mann-Whitney,9.39411511062744e-05,0.442,0.003100057986507055,**
+Bioimpedance,Total Fat Content (TFC),20.1[15.1-26.7],24.8[18.6-29.8],Mann-Whitney,0.0005822191250371233,0.344,0.01804879287615082,*
+Bioimpedance,Extracellular Water (ECW),17.63±2.94,16.50±3.28,Welch t,0.0013910872888717913,0.362,0.04034153137728195,*
+Bioimpedance,Visceral Fat Area (VFA),10.6[7.9-14.5],12.5[9.1-15.8],Mann-Whitney,0.005228238491184244,0.283,0.14116243926197458,ns
+Bioimpedance,Extracellular Fluid/Total Body Water (ECF/TBW),42.0[41.0-44.0],42.0[39.8-44.0],Mann-Whitney,0.017979450068050958,0.344,0.41352735156517206,ns
+Bioimpedance,Total Body Water (TBW),41.6[35.0-47.1],38.2[33.6-46.6],Mann-Whitney,0.06108655372066666,0.223,1.0,ns
+Bioimpedance,Body Protein Content (Protein) (%),16.1[14.7-17.4],15.6[14.2-17.4],Mann-Whitney,0.06261421816660184,0.173,1.0,ns
+Bioimpedance,Muscle Mass (MM),55.2[46.5-63.0],52.2[44.8-61.9],Mann-Whitney,0.12440601509778115,0.187,1.0,ns
+Bioimpedance,Visceral Muscle Area (VMA) (Kg),30.73±4.78,30.08±4.09,Welch t,0.19288622428813482,0.146,1.0,ns
+Bioimpedance,Intracellular Water (ICW),23.6[19.2-27.5],22.6[19.5-27.9],Mann-Whitney,0.4417431085558001,0.07,1.0,ns
+Bioimpedance,Obesity (%),25.8[14.1-43.0],25.2[13.9-37.7],Mann-Whitney,0.9559438161084434,0.108,1.0,ns
+Bioimpedance,Visceral Fat Rating (VFR),9.0[6.0-12.0],9.0[7.0-11.0],Mann-Whitney,0.9927124003465237,0.036,1.0,ns
+Demographic,Gender,41.6%,57.0%,Chi-square,0.008556050841276665,0.147,0.2224573218731933,ns
+Demographic,Body Mass Index (BMI),27.7[24.8-31.4],29.1[26.0-32.5],Mann-Whitney,0.030813307488774345,0.244,0.6778927647530356,ns
+Demographic,Height,170.0[162.0-175.0],165.0[158.0-174.0],Mann-Whitney,0.030989656177177877,0.216,0.6778927647530356,ns
+Demographic,Weight,78.0[69.2-90.5],79.8[70.2-92.2],Mann-Whitney,0.36185349905893316,0.097,1.0,ns
+Demographic,Age,49.0[38.0-56.0],50.0[39.2-56.0],Mann-Whitney,0.4473568950440825,0.073,1.0,ns
+Laboratory,C-Reactive Protein (CRP),0.0[0.0-0.3],1.3[0.2-3.5],Mann-Whitney,1.764035480626327e-20,0.586,6.703334826380043e-19,***
+Laboratory,Vitamin D,25.3[19.6-30.2],17.0[10.0-23.8],Mann-Whitney,1.363600033879232e-11,0.757,5.045320125353159e-10,***
+Laboratory,Aspartat Aminotransferaz (AST),20.0[16.0-27.0],16.5[14.0-21.0],Mann-Whitney,2.3790966215241395e-07,0.271,8.564747837486903e-06,***
+Laboratory,Hemoglobin (HGB),14.9[13.6-16.0],14.2[12.9-15.4],Mann-Whitney,0.0006265234450889545,0.4,0.018795703352668638,*
+Laboratory,High Density Lipoprotein (HDL),45.0[38.0-54.0],47.5[43.0-58.0],Mann-Whitney,0.0018124956845787207,0.32,0.05074987916820418,ns
+Laboratory,Creatinine,0.8[0.7-1.0],0.7[0.6-0.9],Mann-Whitney,0.01687089462318949,0.266,0.40490147095654777,ns
+Laboratory,Alkaline Phosphatase (ALP),69.0[56.0-83.0],73.0[60.0-88.8],Mann-Whitney,0.0417015345978825,0.22,0.83403069195765,ns
+Laboratory,Low Density Lipoprotein (LDL),125.0[105.0-152.0],119.0[95.0-148.8],Mann-Whitney,0.1513955466471472,0.113,1.0,ns
+Laboratory,Alanin Aminotransferaz (ALT),21.0[14.0-33.0],18.0[14.6-27.0],Mann-Whitney,0.2047994643897647,0.084,1.0,ns
+Laboratory,Glucose,99.0[93.0-110.0],97.0[91.0-107.8],Mann-Whitney,0.2642649403176385,0.023,1.0,ns
+Laboratory,Glomerular Filtration Rate (GFR),104.7[94.1-110.9],102.9[95.0-110.5],Mann-Whitney,0.6341087366955455,0.056,1.0,ns
+Laboratory,Triglyceride,119.0[82.0-188.0],118.5[89.0-163.8],Mann-Whitney,0.7600846786465956,0.101,1.0,ns
+Laboratory,Total Cholesterol (TC),199.0[172.0-234.0],198.0[173.0-230.8],Mann-Whitney,0.864062519808781,0.028,1.0,ns
+Medical history,Hepatic Fat Accumulation (HFA),58.4%,60.8%,Chi-square,0.00013643645848725452,0.268,0.0043659666715921445,**
+Medical history,Hyperlipidemia,0.0%,5.1%,Chi-square,0.011291220958677241,0.142,0.28228052396693104,ns
+Medical history,Diabetes Mellitus (DM),9.9%,17.1%,Chi-square,0.08803490786132205,0.096,1.0,ns
+Medical history,Coronary Artery Disease (CAD),5.6%,1.9%,Chi-square,0.15038587800962008,0.081,1.0,ns
+Medical history,Comorbidity,32.9%,31.0%,Chi-square,0.3936709859495994,0.097,1.0,ns
+Medical history,Hypothyroidism,3.7%,1.9%,Chi-square,0.5171895436183873,0.036,1.0,ns

@@ -1,0 +1,10 @@
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Console output of the notebook runs (nbconvert progress messages and local paths only;
+# the executed notebooks themselves contain every output)
+results/logs/00_full_analysis.txt
+results/logs/01_eda.txt
+results/logs/02_modeling.txt

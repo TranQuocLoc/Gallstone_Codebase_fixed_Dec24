@@ -1,0 +1,11 @@
+Model,Bin,Patients,Mean_predicted,Observed_fraction
+MDI-25 XGBoost,1,13,0.0226,0.1538
+MDI-25 XGBoost,2,13,0.1326,0.1538
+MDI-25 XGBoost,3,12,0.407,0.5
+MDI-25 XGBoost,4,13,0.7573,0.7692
+MDI-25 XGBoost,5,13,0.9781,0.9231
+Baseline XGBoost (38),1,13,0.0231,0.1538
+Baseline XGBoost (38),2,13,0.1368,0.2308
+Baseline XGBoost (38),3,12,0.3793,0.3333
+Baseline XGBoost (38),4,13,0.7592,0.8462
+Baseline XGBoost (38),5,13,0.9732,0.9231

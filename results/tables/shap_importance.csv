@@ -1,0 +1,26 @@
+Feature,mean_abs_SHAP
+C-Reactive Protein (CRP),1.3584011
+Vitamin D,0.7598659
+Extracellular Fluid/Total Body Water (ECF/TBW),0.566837
+Aspartat Aminotransferaz (AST),0.42421663
+Visceral Muscle Area (VMA) (Kg),0.3532538
+Bone Mass (BM),0.32688415
+Hemoglobin (HGB),0.31671163
+Total Fat Content (TFC),0.31005085
+Obesity (%),0.29473764
+Body Protein Content (Protein) (%),0.2810354
+Visceral Fat Area (VFA),0.25162974
+Low Density Lipoprotein (LDL),0.24715035
+Extracellular Water (ECW),0.23913556
+Creatinine,0.1953485
+Glomerular Filtration Rate (GFR),0.1823792
+High Density Lipoprotein (HDL),0.17359556
+Lean Mass (LM) (%),0.16353776
+Alkaline Phosphatase (ALP),0.1625822
+Muscle Mass (MM),0.15291573
+Body Mass Index (BMI),0.11874405
+Height,0.11633558
+Alanin Aminotransferaz (ALT),0.100931846
+Total Body Water (TBW),0.08628583
+Glucose,0.06531423
+Total Body Fat Ratio (TBFR) (%),0.009295274

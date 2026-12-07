@@ -1,0 +1,7 @@
+  PCA (LR) done
+  LDA (SVC) done
+  Factor Analysis (LR) done
+  Kernel PCA (LR) done
+  RFE (RF) done
+  MDI (XGB) done
+saved results/figures/fig_accuracy_vs_n.png

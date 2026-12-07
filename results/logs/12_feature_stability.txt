@@ -1,0 +1,48 @@
+============================================================
+FEATURE-SELECTION STABILITY ACROSS THE 10 FOLDS
+============================================================
+  MDI top 25  mean Jaccard = 0.747 (range 0.667-0.852, 45 pairs)   random subsets of the same size: 0.493
+              features chosen in all 10 folds: 15   in at least one fold: 31
+  RFE 6       mean Jaccard = 0.502 (range 0.200-1.000, 45 pairs)   random subsets of the same size: 0.092
+              features chosen in all 10 folds: 2   in at least one fold: 12
+
+============================================================
+FINAL MDI-25 FEATURES (full development set) and folds in which each is in the top 25
+============================================================
+   1. C-Reactive Protein (CRP)                      10/10   VIF    1.2
+   2. Vitamin D                                     10/10   VIF    1.1
+   3. Visceral Muscle Area (VMA) (Kg)               10/10   VIF    5.5
+   4. Aspartat Aminotransferaz (AST)                10/10   VIF    4.1
+   5. Extracellular Water (ECW)                     10/10   VIF  109.5
+   6. Extracellular Fluid/Total Body Water (ECF/TBW) 10/10   VIF   20.5
+   7. Lean Mass (LM) (%)                             8/10   VIF  112.0
+   8. Obesity (%)                                   10/10   VIF    1.1
+   9. Alkaline Phosphatase (ALP)                    10/10   VIF    1.2
+  10. Total Body Fat Ratio (TBFR) (%)                8/10   VIF   95.2
+  11. Body Protein Content (Protein) (%)            10/10   VIF    5.1
+  12. Creatinine                                    10/10   VIF    2.8
+  13. Bone Mass (BM)                                10/10   VIF    4.6
+  14. High Density Lipoprotein (HDL)                 7/10   VIF    1.8
+  15. Glomerular Filtration Rate (GFR)              10/10   VIF    2.4
+  16. Hemoglobin (HGB)                              10/10   VIF    2.3
+  17. Total Body Water (TBW)                         5/10   VIF   34.2
+  18. Visceral Fat Area (VFA)                        9/10   VIF   33.2
+  19. Muscle Mass (MM)                               6/10   VIF   19.3
+  20. Alanin Aminotransferaz (ALT)                   7/10   VIF    4.5
+  21. Low Density Lipoprotein (LDL)                  8/10   VIF    6.0
+  22. Total Fat Content (TFC)                        9/10   VIF   22.9
+  23. Body Mass Index (BMI)                         10/10   VIF   74.2
+  24. Glucose                                        6/10   VIF    1.3
+  25. Height                                         4/10   VIF   34.3
+
+  Not selected (13): Intracellular Water (ICW), Total Cholesterol (TC), Weight, Age, Triglyceride, Visceral Fat Rating (VFR), Hepatic Fat Accumulation (HFA), Hyperlipidemia, Diabetes Mellitus (DM), Hypothyroidism, Comorbidity, Coronary Artery Disease (CAD), Gender
+
+============================================================
+FINAL RFE-6 FEATURES (full development set) and folds in which each is kept
+============================================================
+  C-Reactive Protein (CRP)                      10/10   MDI rank  1
+  Vitamin D                                     10/10   MDI rank  2
+  Visceral Muscle Area (VMA) (Kg)                4/10   MDI rank  3
+  Aspartat Aminotransferaz (AST)                 4/10   MDI rank  4
+  Extracellular Water (ECW)                      9/10   MDI rank  5
+  Lean Mass (LM) (%)                             4/10   MDI rank  7

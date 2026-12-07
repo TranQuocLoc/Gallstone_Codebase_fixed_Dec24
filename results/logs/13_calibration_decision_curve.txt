@@ -1,0 +1,39 @@
+============================================================
+CHECK: same models as in the paper (test set, threshold 0.5)
+============================================================
+  MDI-25 XGBoost         acc=79.69%  AUC=0.849
+  Baseline XGBoost (38)  acc=79.69%  AUC=0.870
+
+============================================================
+1) BRIER SCORE (test set, 95% bootstrap interval)
+============================================================
+  MDI-25 XGBoost         Brier = 0.161  [95% CI 0.101-0.229]
+  Baseline XGBoost (38)  Brier = 0.142  [95% CI 0.086-0.208]
+  reference: always predicting 0.5 gives 0.250
+
+============================================================
+2) CALIBRATION CURVE (5 bins of equal size, test set)
+============================================================
+  MDI-25 XGBoost
+    bin 1: 13 patients  predicted 0.02  observed 0.15
+    bin 2: 13 patients  predicted 0.13  observed 0.15
+    bin 3: 12 patients  predicted 0.41  observed 0.50
+    bin 4: 13 patients  predicted 0.76  observed 0.77
+    bin 5: 13 patients  predicted 0.98  observed 0.92
+  Baseline XGBoost (38)
+    bin 1: 13 patients  predicted 0.02  observed 0.15
+    bin 2: 13 patients  predicted 0.14  observed 0.23
+    bin 3: 12 patients  predicted 0.38  observed 0.33
+    bin 4: 13 patients  predicted 0.76  observed 0.85
+    bin 5: 13 patients  predicted 0.97  observed 0.92
+
+============================================================
+3) DECISION CURVE ANALYSIS (test set)
+============================================================
+  patients with gallstones in the test set: 50%
+  MDI-25 XGBoost         net benefit above both "all" and "none" for thresholds: 0.16, 0.18-0.92, 0.96-0.99
+  Baseline XGBoost (38)  net benefit above both "all" and "none" for thresholds: 0.11-0.12, 0.15-0.99
+  at t=0.07: MDI-25 XGBoost +0.446   Ultrasound for all +0.462   Ultrasound for none +0.000
+  at t=0.50: MDI-25 XGBoost +0.297   Ultrasound for all +0.000   Ultrasound for none +0.000
+
+saved results/figures/fig_calibration_dca.png

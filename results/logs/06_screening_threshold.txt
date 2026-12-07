@@ -1,0 +1,2 @@
+target sens>=85%: thr=0.070 | DEV se=87.3 sp=41.9 | TEST se=93.8 sp=40.6 acc=67.2
+target sens>=90%: not reachable on the development-set predictions for thresholds >= 0.05
