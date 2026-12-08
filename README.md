@@ -57,7 +57,7 @@ executes it at the end of every run, so it always matches them. Edit the source 
 | SHAP figure and values | `notebooks/02_modeling.ipynb` | `results/figures/fig_shap.png`, `results/tables/shap_importance.csv` |
 | Training and inference cost | `scripts/10_efficiency_benchmark.py`, `scripts/11_fig_efficiency.py` | `results/tables/efficiency_benchmark.csv`, `results/figures/fig_efficiency.png` |
 | Selected features (MDI-25, RFE-6) and their stability across folds (Jaccard index) | `scripts/12_feature_stability.py` | `results/tables/selected_features.csv`, `feature_stability.csv` |
-| Brier score, calibration curve, decision curve | `scripts/13_calibration_decision_curve.py` | `results/tables/brier_scores.csv`, `calibration_curve.csv`, `decision_curve.csv`, `results/figures/fig_calibration_dca.png` |
+| Brier score, calibration curve, calibration intercept and slope, recalibration check, decision curve | `scripts/13_calibration_decision_curve.py` | `results/tables/brier_scores.csv`, `calibration_curve.csv`, `calibration_metrics.csv`, `decision_curve.csv`, `results/figures/fig_calibration_dca.png` |
 
 `results/figures/` holds the figures for the paper; `results/figures_extra/` holds exploratory figures
 that are not in the paper.

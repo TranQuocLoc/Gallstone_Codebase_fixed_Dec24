@@ -12,27 +12,53 @@ CHECK: same models as in the paper (test set, threshold 0.5)
   reference: always predicting 0.5 gives 0.250
 
 ============================================================
-2) CALIBRATION CURVE (5 bins of equal size, test set)
+2) CALIBRATION CURVE (5 bins of equal size, test set, 95% Wilson interval)
 ============================================================
   MDI-25 XGBoost
-    bin 1: 13 patients  predicted 0.02  observed 0.15
-    bin 2: 13 patients  predicted 0.13  observed 0.15
-    bin 3: 12 patients  predicted 0.41  observed 0.50
-    bin 4: 13 patients  predicted 0.76  observed 0.77
-    bin 5: 13 patients  predicted 0.98  observed 0.92
+    bin 1:  2 of 13 patients with gallstones   predicted 0.02  observed 0.15 [0.04-0.42]
+    bin 2:  2 of 13 patients with gallstones   predicted 0.13  observed 0.15 [0.04-0.42]
+    bin 3:  6 of 12 patients with gallstones   predicted 0.41  observed 0.50 [0.25-0.75]
+    bin 4: 10 of 13 patients with gallstones   predicted 0.76  observed 0.77 [0.50-0.92]
+    bin 5: 12 of 13 patients with gallstones   predicted 0.98  observed 0.92 [0.67-0.99]
   Baseline XGBoost (38)
-    bin 1: 13 patients  predicted 0.02  observed 0.15
-    bin 2: 13 patients  predicted 0.14  observed 0.23
-    bin 3: 12 patients  predicted 0.38  observed 0.33
-    bin 4: 13 patients  predicted 0.76  observed 0.85
-    bin 5: 13 patients  predicted 0.97  observed 0.92
+    bin 1:  2 of 13 patients with gallstones   predicted 0.02  observed 0.15 [0.04-0.42]
+    bin 2:  3 of 13 patients with gallstones   predicted 0.14  observed 0.23 [0.08-0.50]
+    bin 3:  4 of 12 patients with gallstones   predicted 0.38  observed 0.33 [0.14-0.61]
+    bin 4: 11 of 13 patients with gallstones   predicted 0.76  observed 0.85 [0.58-0.96]
+    bin 5: 12 of 13 patients with gallstones   predicted 0.97  observed 0.92 [0.67-0.99]
 
 ============================================================
-3) DECISION CURVE ANALYSIS (test set)
+3) CALIBRATION INTERCEPT AND SLOPE (test set, 95% Wald interval)
+============================================================
+  MDI-25 XGBoost         intercept +0.36 [-0.37 to +1.09]   slope 0.59 [0.29-0.88]
+                         predicted probabilities 0.002-0.999, mean 0.46 (observed fraction with gallstones 0.50)
+  Baseline XGBoost (38)  intercept +0.40 [-0.33 to +1.13]   slope 0.68 [0.34-1.01]
+                         predicted probabilities 0.004-0.999, mean 0.46 (observed fraction with gallstones 0.50)
+  ideal: intercept 0 and slope 1; a slope below 1 means the predicted probabilities are too extreme
+
+============================================================
+4) RECALIBRATION (fitted on development-set out-of-fold predictions, applied to the test set)
+============================================================
+  development set, out-of-fold (255 patients): intercept +0.26 [-0.14 to +0.66]   slope 0.52 [0.39-0.64]
+  correction fitted on these predictions: logit(p_new) = +0.067 + 0.516 * logit(p)
+  test set after the correction:            intercept +0.07 [-0.53 to +0.66]   slope 1.14 [0.56-1.71]
+  Brier 0.158 [95% CI 0.115-0.208] (before 0.161);  AUC 0.849 (before 0.849, unchanged because the order of patients is kept)
+  predicted probabilities after the correction 0.038-0.972
+  MDI-25 XGBoost recalibrated
+    bin 1:  2 of 13 patients with gallstones   predicted 0.13  observed 0.15 [0.04-0.42]
+    bin 2:  2 of 13 patients with gallstones   predicted 0.28  observed 0.15 [0.04-0.42]
+    bin 3:  6 of 12 patients with gallstones   predicted 0.47  observed 0.50 [0.25-0.75]
+    bin 4: 10 of 13 patients with gallstones   predicted 0.67  observed 0.77 [0.50-0.92]
+    bin 5: 12 of 13 patients with gallstones   predicted 0.90  observed 0.92 [0.67-0.99]
+
+============================================================
+5) DECISION CURVE ANALYSIS (test set)
 ============================================================
   patients with gallstones in the test set: 50%
-  MDI-25 XGBoost         net benefit above both "all" and "none" for thresholds: 0.16, 0.18-0.92, 0.96-0.99
-  Baseline XGBoost (38)  net benefit above both "all" and "none" for thresholds: 0.11-0.12, 0.15-0.99
+  MDI-25 XGBoost         net benefit above both "all" and "none" for thresholds 0.01-0.50 (drawn): 0.16, 0.18-0.50
+                         and 0.51-0.99 (not drawn): 0.51-0.92, 0.96-0.99
+  Baseline XGBoost (38)  net benefit above both "all" and "none" for thresholds 0.01-0.50 (drawn): 0.11-0.12, 0.15-0.50
+                         and 0.51-0.99 (not drawn): 0.51-0.99
   at t=0.07: MDI-25 XGBoost +0.446   Ultrasound for all +0.462   Ultrasound for none +0.000
   at t=0.50: MDI-25 XGBoost +0.297   Ultrasound for all +0.000   Ultrasound for none +0.000
 

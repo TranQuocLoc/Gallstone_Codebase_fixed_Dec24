@@ -1,0 +1,10 @@
+Model,Data,Measure,Value,CI_low,CI_high
+MDI-25 XGBoost,test,Calibration intercept,0.3578,-0.3746,1.0901
+MDI-25 XGBoost,test,Calibration slope,0.5872,0.2906,0.8838
+Baseline XGBoost (38),test,Calibration intercept,0.4003,-0.3298,1.1304
+Baseline XGBoost (38),test,Calibration slope,0.676,0.3396,1.0123
+MDI-25 XGBoost,development (out-of-fold),Calibration intercept,0.262,-0.1401,0.6641
+MDI-25 XGBoost,development (out-of-fold),Calibration slope,0.5158,0.3916,0.6401
+MDI-25 XGBoost recalibrated,test,Calibration intercept,0.0659,-0.5268,0.6585
+MDI-25 XGBoost recalibrated,test,Calibration slope,1.1385,0.5635,1.7135
+MDI-25 XGBoost recalibrated,test,Brier score,0.1577,0.1152,0.2075
