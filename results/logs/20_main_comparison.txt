@@ -1,0 +1,222 @@
+
+Variables: B (32); extreme values: log
+--------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              73.91  76.29       72.72  77.02  73.14  75.48   74.35   76.29
+LightGBM             73.92  75.12       73.12  76.29  74.72  75.06   75.06   75.86
+Random Forest        72.74  75.06       73.51  76.25  67.91  75.09   73.97   77.06
+Logistic Regression  78.68  81.02       77.46  79.86  76.31  78.68   78.68   80.66
+SVC                  74.69  76.69       75.09  77.46  76.71  75.12   75.51   76.68
+KNN                  65.11  66.77       64.69  67.86  73.12  76.26   76.26   78.23
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              72.32  74.39       73.48  76.71  73.87  75.63   74.66   75.83
+LightGBM             72.64  75.35       73.71  77.02  76.09  76.24   75.77   75.94
+Random Forest        73.15  75.25       73.04  77.12  71.45  76.87   75.73   77.04
+Logistic Regression  78.78  79.81       75.64  80.01  78.06  78.86   78.78   79.96
+SVC                  74.85  75.80       74.67  78.46  77.78  76.09   75.65   76.91
+KNN                  65.72  66.85       65.25  68.31  75.73  77.22   77.22   78.56
+Best selection minus best compression, any size
+         classifier selection compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost RFE-LR-14       FA-26        0.78 -5.92  7.48 0.82                4                  6
+           LightGBM  RFE-LR-5       FA-28       -1.68 -7.78  4.42 0.59                2                  8
+      Random Forest  RFE-LR-6       FA-30       -1.23 -7.97  5.51 0.72                8                  2
+Logistic Regression RFE-LR-20      PCA-24        0.59 -1.97  3.16 0.65                3                  7
+                SVC  RFE-LR-8       FA-29       -2.85 -8.19  2.50 0.29                0                 10
+                KNN  RFE-LR-3       LDA-1        2.84 -3.06  8.74 0.34                9                  1
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection   compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost     MDI-3  Kernel PCA-9        4.00 -3.25 11.24 0.28               10                  0
+           LightGBM  RFE-LR-5 Kernel PCA-10        2.46 -3.91  8.84 0.44               10                  0
+      Random Forest  RFE-LR-6 Kernel PCA-10        4.44 -1.30 10.17 0.13               10                  0
+Logistic Regression  RFE-LR-9  Kernel PCA-9        4.82 -0.25  9.89 0.06               10                  0
+                SVC  RFE-LR-8 Kernel PCA-10        4.73 -0.69 10.15 0.09               10                  0
+                KNN  RFE-LR-3         PCA-7       17.12 10.01 24.23 0.00               10                  0
+
+Variables: B (32); extreme values: unchanged
+--------------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              73.91  71.54       67.12  70.63  70.31  75.48   74.35   75.08
+LightGBM             71.55  69.51       69.91  73.45  69.89  76.25   76.25   76.25
+Random Forest        72.72  69.57       66.00  71.48  69.14  75.09   73.97   76.68
+Logistic Regression  73.88  75.85       67.52  75.46  73.08  75.95   76.69   77.92
+SVC                  65.54  65.92       63.14  73.42  72.68  75.55   76.34   76.71
+KNN                  60.34  61.14       59.92  65.43  71.48  72.74   72.74   75.51
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              72.32  69.89       67.07  72.50  70.83  75.63   74.66   75.70
+LightGBM             72.92  70.91       67.79  72.62  71.35  76.48   75.60   76.16
+Random Forest        73.30  71.16       66.85  73.71  68.34  76.68   75.73   76.88
+Logistic Regression  74.04  76.12       67.18  74.32  72.74  76.44   76.25   77.82
+SVC                  66.67  67.30       64.70  72.97  72.05  75.49   75.56   77.03
+KNN                  59.69  60.80       60.05  63.38  70.81  73.08   72.68   74.99
+Best selection minus best compression, any size
+         classifier selection compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost    MDI-15      PCA-22        5.70 -2.33 13.74 0.16                9                  1
+           LightGBM     MDI-2       FA-27        3.97 -2.43 10.36 0.22               10                  0
+      Random Forest RFE-LR-16       FA-31        2.46 -5.25 10.18 0.53               10                  0
+Logistic Regression  RFE-LR-3      PCA-19        3.23 -1.15  7.61 0.15               10                  0
+                SVC  RFE-LR-3       FA-31        4.42 -1.50 10.34 0.14               10                  0
+                KNN  RFE-LR-3       LDA-1        4.13 -2.04 10.31 0.19               10                  0
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection   compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost  RFE-LR-5        PCA-10        8.81  0.60 17.02 0.04               10                  0
+           LightGBM     MDI-2        PCA-10       12.76  5.38 20.14 0.00               10                  0
+      Random Forest  RFE-LR-5        PCA-10       11.46  3.81 19.11 0.00               10                  0
+Logistic Regression  RFE-LR-3 Kernel PCA-10       13.13  7.67 18.58 0.00               10                  0
+                SVC  RFE-LR-3  Kernel PCA-9       15.87 10.11 21.62 0.00               10                  0
+                KNN  RFE-LR-3         PCA-7       18.45 11.41 25.50 0.00               10                  0
+
+Variables: B (32); extreme values: Tukey
+----------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              74.31  73.91       75.11  75.00  75.48  75.91   74.32   74.71
+LightGBM             71.15  73.52       73.08  75.46  77.48  75.88   75.45   76.31
+Random Forest        75.51  74.71       74.22  76.29  73.09  75.89   75.51   76.28
+Logistic Regression  79.06  79.80       75.09  78.65  78.31  79.06   79.06   79.86
+SVC                  75.49  77.46       74.69  78.62  79.11  75.51   75.49   77.88
+KNN                  62.74  67.14       67.91  69.02  78.25  77.06   77.06   79.03
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              72.88  75.22       74.75  76.17  76.06  75.65   74.76   75.39
+LightGBM             72.48  75.14       74.68  77.16  76.85  76.37   75.72   75.59
+Random Forest        72.91  76.08       74.77  77.99  72.80  76.80   75.61   76.67
+Logistic Regression  78.90  79.53       75.16  80.56  78.74  78.98   78.90   79.77
+SVC                  75.36  76.08       74.14  79.49  78.66  76.20   75.40   76.99
+KNN                  62.93  67.72       67.79  68.89  76.84  76.18   76.18   77.25
+Best selection minus best compression, any size
+         classifier selection compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost    MDI-28       LDA-1       -3.02 -9.74  3.71 0.38                2                  8
+           LightGBM  RFE-LR-5       LDA-1       -3.76 -9.96  2.44 0.23                2                  8
+      Random Forest  RFE-LR-5       FA-31       -1.45 -8.28  5.38 0.67                2                  8
+Logistic Regression RFE-LR-22      PCA-19        0.47 -2.87  3.81 0.78                2                  8
+                SVC  RFE-LR-6       LDA-1       -2.62 -7.03  1.79 0.24                0                 10
+                KNN  RFE-LR-3       LDA-1        0.36 -5.70  6.43 0.91                6                  4
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection   compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost  RFE-RF-6         PCA-7        5.55 -1.12 12.22 0.10               10                  0
+           LightGBM  RFE-LR-5 Kernel PCA-10        2.94 -3.94  9.83 0.40               10                  0
+      Random Forest  RFE-LR-5        PCA-10        3.78 -3.26 10.83 0.29               10                  0
+Logistic Regression  RFE-LR-8         PCA-9        5.80  0.66 10.93 0.03               10                  0
+                SVC  RFE-LR-6  Kernel PCA-9        7.85  2.26 13.43 0.01               10                  0
+                KNN  RFE-LR-3  Kernel PCA-9       15.57  7.37 23.77 0.00               10                  0
+
+Variables: A (36); extreme values: log
+--------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              77.08  80.62       71.55  80.62  81.45  77.45   77.08   77.08
+LightGBM             74.69  75.49       72.34  79.46  83.03  77.06   77.45   77.03
+Random Forest        73.91  80.23       71.58  80.66  78.60  77.05   78.66   77.40
+Logistic Regression  83.43  83.83       77.82  83.85  81.86  83.43   83.43   84.22
+SVC                  77.06  77.06       76.62  81.42  82.25  77.83   77.48   79.80
+KNN                  64.71  66.71       65.12  73.00  82.23  76.26   76.26   77.82
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              76.16  79.08       73.71  80.68  80.78  78.90   78.22   79.49
+LightGBM             75.89  78.38       74.25  81.08  82.38  78.30   77.67   78.77
+Random Forest        74.25  79.69       73.80  80.48  77.89  78.50   78.19   78.89
+Logistic Regression  83.10  83.38       76.96  84.05  82.69  83.10   83.10   83.74
+SVC                  77.71  77.95       76.40  81.23  82.93  79.38   78.66   80.52
+KNN                  65.92  67.54       68.14  73.05  82.02  77.56   77.22   77.35
+Best selection minus best compression, any size
+         classifier selection compression  difference    low  high    p  selection_ahead  compression_ahead
+            XGBoost    MDI-13       LDA-1       -4.23 -10.79  2.33 0.20                4                  6
+           LightGBM RFE-RF-10       LDA-1       -5.69 -11.30 -0.07 0.05                0                 10
+      Random Forest RFE-RF-10       FA-32       -0.17  -6.12  5.79 0.96                1                  9
+Logistic Regression RFE-LR-30       FA-34       -0.63  -3.26  1.99 0.63                2                  6
+                SVC RFE-LR-12       LDA-1       -3.75  -8.15  0.65 0.09                0                 10
+                KNN RFE-LR-11       LDA-1       -6.13 -11.45 -0.82 0.02                0                 10
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection  compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost RFE-RF-10       PCA-10        5.61 -0.87 12.08 0.09               10                  0
+           LightGBM RFE-RF-10        PCA-6        6.15  0.07 12.23 0.05               10                  0
+      Random Forest RFE-RF-10       PCA-10        4.36 -1.42 10.15 0.14               10                  0
+Logistic Regression  RFE-LR-8       PCA-10        5.96 -0.02 11.94 0.05               10                  0
+                SVC  RFE-LR-8       PCA-10        7.62  1.71 13.52 0.01               10                  0
+                KNN  RFE-LR-7 Kernel PCA-7       13.05  6.35 19.74 0.00               10                  0
+
+Variables: A (36); extreme values: unchanged
+--------------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              77.08  73.51       70.32  75.48  71.91  77.45   77.08   78.68
+LightGBM             73.91  75.06       70.29  79.02  73.89  76.66   76.28   76.66
+Random Forest        73.91  76.65       68.72  73.11  69.54  76.69   78.26   77.83
+Logistic Regression  77.45  77.85       71.86  77.43  76.69  78.62   77.45   79.82
+SVC                  74.20  74.20       66.25  74.62  75.49  76.69   77.09   79.82
+KNN                  60.29  61.51       60.69  70.17  72.72  72.74   72.74   71.88
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              76.16  74.29       69.16  76.38  73.83  78.90   78.22   79.27
+LightGBM             74.57  75.16       69.93  77.38  74.80  78.44   77.56   78.67
+Random Forest        74.37  76.70       69.61  76.90  70.94  78.54   78.11   79.05
+Logistic Regression  77.89  78.46       70.86  78.48  76.31  78.85   78.22   79.85
+SVC                  74.35  74.55       69.08  76.53  76.14  77.23   76.20   79.61
+KNN                  61.71  62.54       62.57  70.50  74.36  73.26   72.80   74.14
+Best selection minus best compression, any size
+         classifier selection compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost RFE-LR-30       FA-28        3.90 -3.68 11.48 0.31               10                  0
+           LightGBM     MDI-6       FA-31        0.59 -7.19  8.36 0.88                8                  2
+      Random Forest RFE-RF-10      PCA-31        2.39 -4.70  9.48 0.50                9                  1
+Logistic Regression RFE-LR-11      PCA-31       -0.11 -4.57  4.35 0.96               10                  0
+                SVC  RFE-LR-9       LDA-1        3.43 -1.67  8.53 0.19                9                  1
+                KNN     MDI-2       LDA-1       -1.68 -9.36  6.01 0.67                4                  5
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection  compression  difference   low  high   p  selection_ahead  compression_ahead
+            XGBoost RFE-RF-10       PCA-10       11.71  5.25 18.17 0.0               10                  0
+           LightGBM     MDI-6        PCA-6       10.73  3.59 17.88 0.0               10                  0
+      Random Forest RFE-RF-10        PCA-7       10.22  3.57 16.86 0.0               10                  0
+Logistic Regression  RFE-LR-9       PCA-10       11.61  4.66 18.56 0.0               10                  0
+                SVC  RFE-LR-9 Kernel PCA-8       16.48 10.46 22.50 0.0               10                  0
+                KNN     MDI-2 Kernel PCA-4       17.83 10.87 24.79 0.0               10                  0
+
+Variables: A (36); extreme values: Tukey
+----------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              75.91  79.05       73.08  80.63  82.26  77.85   76.65   77.49
+LightGBM             75.11  77.88       74.23  81.83  81.88  77.06   77.89   77.45
+Random Forest        73.91  81.42       73.43  79.85  77.85  77.45   76.31   78.63
+Logistic Regression  84.22  84.22       77.05  82.65  80.69  84.22   84.22   85.42
+SVC                  76.62  77.42       76.20  82.58  82.28  78.23   77.45   80.22
+KNN                  67.45  68.65       67.55  72.58  80.26  77.06   77.06   77.43
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              75.60  79.78       75.05  79.45  81.05  78.47   78.42   79.02
+LightGBM             75.22  79.53       76.05  80.64  82.23  78.34   77.79   78.54
+Random Forest        74.58  81.71       75.33  80.49  77.66  78.34   78.11   78.66
+Logistic Regression  84.29  84.57       76.72  84.21  82.31  84.29   84.29   84.93
+SVC                  77.82  78.50       76.24  82.32  82.52  78.83   78.44   80.02
+KNN                  66.29  68.93       67.71  73.72  81.08  77.04   76.30   77.83
+Best selection minus best compression, any size
+         classifier selection compression  difference    low  high    p  selection_ahead  compression_ahead
+            XGBoost    MDI-15       LDA-1       -4.70 -10.83  1.43 0.13                1                  8
+           LightGBM RFE-RF-16       LDA-1       -6.07 -11.26 -0.89 0.02                0                 10
+      Random Forest RFE-LR-13      PCA-26       -3.26  -8.65  2.12 0.23                0                 10
+Logistic Regression RFE-LR-13      PCA-31       -2.54  -6.62  1.54 0.22                4                  3
+                SVC RFE-LR-12       FA-32       -3.19  -7.76  1.38 0.17                0                 10
+                KNN  RFE-LR-7       LDA-1       -4.69 -10.11  0.73 0.09                0                 10
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection  compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost RFE-LR-10       PCA-10        3.81 -2.74 10.37 0.25               10                  0
+           LightGBM     MDI-7       PCA-10        3.67 -2.08  9.41 0.21               10                  0
+      Random Forest     MDI-7       PCA-10        3.98 -1.98  9.94 0.19               10                  0
+Logistic Regression RFE-LR-10       PCA-10        4.36 -0.98  9.69 0.11               10                  0
+                SVC  RFE-LR-8       PCA-10        6.35  0.75 11.96 0.03               10                  0
+                KNN  RFE-LR-7 Kernel PCA-9       15.70  8.28 23.13 0.00               10                  0

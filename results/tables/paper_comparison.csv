@@ -1,0 +1,7 @@
+classifier,all variables,best compression,best selection,difference,"compression, m <= 10","selection, m <= 10","difference, m <= 10"
+XGBoost,72.3 ± 8.8,FA-26 73.1 ± 8.6,RFE-LR-14 73.8 ± 8.4,0.8 (-5.9 to 7.5),Kernel PCA-9 68.7 ± 9.2,MDI-3 72.7 ± 9.0,4.0 (-3.3 to 11.2)
+LightGBM,72.6 ± 8.9,FA-28 74.6 ± 8.8,RFE-LR-5 72.9 ± 7.9,-1.7 (-7.8 to 4.4),Kernel PCA-10 70.4 ± 9.4,RFE-LR-5 72.9 ± 7.9,2.5 (-3.9 to 8.8)
+Random Forest,73.1 ± 7.9,FA-30 76.0 ± 8.7,RFE-LR-6 74.7 ± 8.0,-1.2 (-8.0 to 5.5),Kernel PCA-10 70.3 ± 9.0,RFE-LR-6 74.7 ± 8.0,4.4 (-1.3 to 10.2)
+Logistic Regression,78.8 ± 7.8,PCA-24 78.5 ± 8.1,RFE-LR-20 79.1 ± 7.7,0.6 (-2.0 to 3.2),Kernel PCA-9 72.3 ± 8.9,RFE-LR-9 77.1 ± 7.8,4.8 (-0.3 to 9.9)
+SVC,74.8 ± 8.7,FA-29 77.6 ± 8.5,RFE-LR-8 74.8 ± 8.4,-2.8 (-8.2 to 2.5),Kernel PCA-10 70.0 ± 9.1,RFE-LR-8 74.8 ± 8.4,4.7 (-0.7 to 10.2)
+KNN,65.7 ± 8.8,LDA-1 75.7 ± 8.4,RFE-LR-3 78.6 ± 8.0,2.8 (-3.1 to 8.7),PCA-7 61.4 ± 8.7,RFE-LR-3 78.6 ± 8.0,17.1 (10.0 to 24.2)

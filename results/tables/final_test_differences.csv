@@ -1,0 +1,13 @@
+model,measure,difference,low,high
+"Logistic regression, 32 variables",accuracy,6.25,-6.25,18.75
+"Logistic regression, 32 variables",auc,0.011719,-0.064485,0.088869
+"Logistic regression, 32 variables",brier,-0.012747,-0.054019,0.03115
+"Logistic regression, 32 variables",McNemar p,0.454498,,
+"Logistic regression, 3 variables",accuracy,3.125,-7.8125,14.0625
+"Logistic regression, 3 variables",auc,-0.025879,-0.098054,0.042033
+"Logistic regression, 3 variables",brier,0.011921,-0.023798,0.047525
+"Logistic regression, 3 variables",McNemar p,0.774414,,
+"MDI-25 + XGBoost, all variables",accuracy,12.5,1.5625,23.4375
+"MDI-25 + XGBoost, all variables",auc,0.006836,-0.065431,0.082136
+"MDI-25 + XGBoost, all variables",brier,-0.011902,-0.065416,0.04749
+"MDI-25 + XGBoost, all variables",McNemar p,0.038574,,

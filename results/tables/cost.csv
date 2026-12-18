@@ -1,0 +1,16 @@
+part,classifier,method,size,variables_measured,accuracy,sd,training_ms,inference_us
+Best size,Logistic Regression,None,32,32,78.7769,7.7928,7.7448,0.4322
+Best size,Logistic Regression,PCA,24,32,78.5354,8.1397,7.9024,0.6081
+Best size,Logistic Regression,Kernel PCA,26,32,74.8462,9.7036,15.351,4.9495
+Best size,Logistic Regression,FA,28,32,78.8892,7.6792,59.2664,0.7252
+Best size,Logistic Regression,LDA,1,32,78.0585,7.303,6.1295,0.5555
+Best size,Logistic Regression,MDI,32,32,78.7769,7.7928,127.2325,0.6006
+Best size,Logistic Regression,RFE-RF,32,32,78.7769,7.7928,68.929,0.5402
+Best size,Logistic Regression,RFE-LR,20,20,79.1292,7.6788,72.751,0.5015
+Best size,XGBoost,None,32,32,72.3169,8.7503,51.9932,1.7801
+Three dimensions,Logistic Regression,PCA,3,32,59.6923,9.7425,5.2322,0.5828
+Three dimensions,Logistic Regression,Kernel PCA,3,32,56.8015,8.8628,8.084,4.995
+Three dimensions,Logistic Regression,FA,3,32,57.3508,8.8611,68.1257,0.521
+Three dimensions,Logistic Regression,LDA,1,32,78.0585,7.303,4.1834,0.4698
+Three dimensions,Logistic Regression,MDI,3,3,76.0015,8.1848,114.2579,0.4019
+Three dimensions,Logistic Regression,RFE-LR,3,3,76.4431,8.3505,114.8405,0.4005

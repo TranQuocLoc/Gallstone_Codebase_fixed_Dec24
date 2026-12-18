@@ -1,0 +1,38 @@
+model,variable,coefficient,low,high
+"Logistic regression, 32 variables",Intercept,0.119244,-0.308085,0.578212
+"Logistic regression, 32 variables",Age,0.354915,-0.398197,0.900483
+"Logistic regression, 32 variables",Gender,-0.799521,-1.564786,-0.024722
+"Logistic regression, 32 variables",Comorbidity,-0.229508,-0.827925,0.278313
+"Logistic regression, 32 variables",Coronary Artery Disease (CAD),-0.337965,-0.793688,-0.029753
+"Logistic regression, 32 variables",Hypothyroidism,-0.166744,-1.308722,0.352842
+"Logistic regression, 32 variables",Hyperlipidemia,0.856625,0.533686,1.143505
+"Logistic regression, 32 variables",Diabetes Mellitus (DM),0.600658,0.100951,1.214673
+"Logistic regression, 32 variables",Height,-0.162854,-0.745377,0.482809
+"Logistic regression, 32 variables",Weight,0.318342,-0.327641,0.685272
+"Logistic regression, 32 variables",Body Mass Index (BMI),-0.410701,-1.188084,0.1929
+"Logistic regression, 32 variables",Total Body Water (TBW),-0.540791,-1.081753,0.536736
+"Logistic regression, 32 variables",Total Body Fat Ratio (TBFR) (%),0.201469,-0.285465,0.781064
+"Logistic regression, 32 variables",Lean Mass (LM) (%),-0.554775,-1.176438,-0.052372
+"Logistic regression, 32 variables",Body Protein Content (Protein) (%),0.005765,-0.474729,0.738083
+"Logistic regression, 32 variables",Visceral Fat Rating (VFR),-0.643607,-1.330484,0.424957
+"Logistic regression, 32 variables",Muscle Mass (MM),0.073944,-0.395781,0.96023
+"Logistic regression, 32 variables",Total Fat Content (TFC),-1.01313,-1.488366,-0.167222
+"Logistic regression, 32 variables",Visceral Fat Area (VFA),1.176322,0.446656,1.816209
+"Logistic regression, 32 variables",Visceral Muscle Area (VMA) (Kg),0.051006,-0.620557,0.6085
+"Logistic regression, 32 variables",Glucose,-0.158369,-0.645132,0.327092
+"Logistic regression, 32 variables",Total Cholesterol (TC),0.130071,-0.539872,0.729819
+"Logistic regression, 32 variables",Low Density Lipoprotein (LDL),-0.470559,-1.136527,0.192416
+"Logistic regression, 32 variables",High Density Lipoprotein (HDL),0.537194,-0.019712,1.213285
+"Logistic regression, 32 variables",Triglyceride,0.328165,-0.133186,0.904301
+"Logistic regression, 32 variables",Aspartat Aminotransferaz (AST),-0.742302,-1.441297,-0.22103
+"Logistic regression, 32 variables",Alanin Aminotransferaz (ALT),0.456732,-0.193641,1.244713
+"Logistic regression, 32 variables",Alkaline Phosphatase (ALP),0.018979,-0.34197,0.397075
+"Logistic regression, 32 variables",Creatinine,0.210586,-0.672003,0.851015
+"Logistic regression, 32 variables",Glomerular Filtration Rate (GFR),0.274632,-0.797308,0.748203
+"Logistic regression, 32 variables",C-Reactive Protein (CRP),1.540725,1.16909,2.430873
+"Logistic regression, 32 variables",Hemoglobin (HGB),-0.458618,-1.263262,0.076785
+"Logistic regression, 32 variables",Vitamin D,-0.886695,-1.412525,-0.58901
+"Logistic regression, 3 variables",Intercept,0.166817,-0.161081,0.532877
+"Logistic regression, 3 variables",C-Reactive Protein (CRP),1.490916,0.99982,2.087431
+"Logistic regression, 3 variables",Vitamin D,-0.847768,-1.194297,-0.54724
+"Logistic regression, 3 variables",Hyperlipidemia,0.847612,0.5343,1.02421

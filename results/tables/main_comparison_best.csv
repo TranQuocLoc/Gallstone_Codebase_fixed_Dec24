@@ -1,0 +1,289 @@
+classifier,method,size,accuracy,mean_of_ten,variables,treatment
+XGBoost,None,32,73.9077,72.3169,B (32),log
+XGBoost,PCA,19,76.2923,74.3862,B (32),log
+XGBoost,Kernel PCA,9,72.7231,73.4831,B (32),log
+XGBoost,FA,26,77.0154,76.7092,B (32),log
+XGBoost,LDA,1,73.1385,73.8692,B (32),log
+XGBoost,MDI,15,75.4769,75.6262,B (32),log
+XGBoost,RFE-RF,26,74.3538,74.6615,B (32),log
+XGBoost,RFE-LR,14,76.2923,75.8277,B (32),log
+LightGBM,None,32,73.9231,72.6431,B (32),log
+LightGBM,PCA,13,75.1231,75.3477,B (32),log
+LightGBM,Kernel PCA,10,73.1231,73.7092,B (32),log
+LightGBM,FA,28,76.2923,77.0246,B (32),log
+LightGBM,LDA,1,74.7231,76.0892,B (32),log
+LightGBM,MDI,2,75.0615,76.2415,B (32),log
+LightGBM,RFE-RF,2,75.0615,75.7692,B (32),log
+LightGBM,RFE-LR,5,75.8615,75.9385,B (32),log
+Random Forest,None,32,72.7385,73.1462,B (32),log
+Random Forest,PCA,30,75.0615,75.2538,B (32),log
+Random Forest,Kernel PCA,29,73.5077,73.0446,B (32),log
+Random Forest,FA,30,76.2462,77.12,B (32),log
+Random Forest,LDA,1,67.9077,71.4477,B (32),log
+Random Forest,MDI,5,75.0923,76.8692,B (32),log
+Random Forest,RFE-RF,12,73.9692,75.7323,B (32),log
+Random Forest,RFE-LR,6,77.0615,77.0385,B (32),log
+Logistic Regression,None,32,78.6769,78.7769,B (32),log
+Logistic Regression,PCA,24,81.0154,79.8108,B (32),log
+Logistic Regression,Kernel PCA,26,77.4615,75.6415,B (32),log
+Logistic Regression,FA,28,79.8615,80.0077,B (32),log
+Logistic Regression,LDA,1,76.3077,78.0585,B (32),log
+Logistic Regression,MDI,32,78.6769,78.8569,B (32),log
+Logistic Regression,RFE-RF,32,78.6769,78.7769,B (32),log
+Logistic Regression,RFE-LR,20,80.6615,79.9631,B (32),log
+SVC,None,32,74.6923,74.8477,B (32),log
+SVC,PCA,18,76.6923,75.8046,B (32),log
+SVC,Kernel PCA,31,75.0923,74.6677,B (32),log
+SVC,FA,29,77.4615,78.46,B (32),log
+SVC,LDA,1,76.7077,77.7846,B (32),log
+SVC,MDI,8,75.1231,76.0892,B (32),log
+SVC,RFE-RF,4,75.5077,75.6508,B (32),log
+SVC,RFE-LR,8,76.6769,76.9092,B (32),log
+KNN,None,32,65.1077,65.7246,B (32),log
+KNN,PCA,12,66.7692,66.8492,B (32),log
+KNN,Kernel PCA,29,64.6923,65.2538,B (32),log
+KNN,FA,29,67.8615,68.3092,B (32),log
+KNN,LDA,1,73.1231,75.7277,B (32),log
+KNN,MDI,2,76.2615,77.2154,B (32),log
+KNN,RFE-RF,2,76.2615,77.2154,B (32),log
+KNN,RFE-LR,3,78.2308,78.5646,B (32),log
+XGBoost,None,32,73.9077,72.3169,B (32),unchanged
+XGBoost,PCA,22,71.5385,69.8892,B (32),unchanged
+XGBoost,Kernel PCA,30,67.1231,67.0738,B (32),unchanged
+XGBoost,FA,24,70.6308,72.4969,B (32),unchanged
+XGBoost,LDA,1,70.3077,70.8323,B (32),unchanged
+XGBoost,MDI,15,75.4769,75.6262,B (32),unchanged
+XGBoost,RFE-RF,26,74.3538,74.6615,B (32),unchanged
+XGBoost,RFE-LR,30,75.0769,75.6954,B (32),unchanged
+LightGBM,None,32,71.5538,72.9154,B (32),unchanged
+LightGBM,PCA,14,69.5077,70.9108,B (32),unchanged
+LightGBM,Kernel PCA,31,69.9077,67.7892,B (32),unchanged
+LightGBM,FA,27,73.4462,72.6215,B (32),unchanged
+LightGBM,LDA,1,69.8923,71.3508,B (32),unchanged
+LightGBM,MDI,2,76.2462,76.4754,B (32),unchanged
+LightGBM,RFE-RF,2,76.2462,75.6046,B (32),unchanged
+LightGBM,RFE-LR,3,76.2462,76.16,B (32),unchanged
+Random Forest,None,32,72.7231,73.3046,B (32),unchanged
+Random Forest,PCA,23,69.5692,71.16,B (32),unchanged
+Random Forest,Kernel PCA,31,66.0,66.8492,B (32),unchanged
+Random Forest,FA,31,71.4769,73.7062,B (32),unchanged
+Random Forest,LDA,1,69.1385,68.34,B (32),unchanged
+Random Forest,MDI,5,75.0923,76.6815,B (32),unchanged
+Random Forest,RFE-RF,12,73.9692,75.7338,B (32),unchanged
+Random Forest,RFE-LR,16,76.6769,76.8831,B (32),unchanged
+Logistic Regression,None,32,73.8769,74.0415,B (32),unchanged
+Logistic Regression,PCA,19,75.8462,76.1215,B (32),unchanged
+Logistic Regression,Kernel PCA,26,67.5231,67.1769,B (32),unchanged
+Logistic Regression,FA,28,75.4615,74.3215,B (32),unchanged
+Logistic Regression,LDA,1,73.0769,72.7369,B (32),unchanged
+Logistic Regression,MDI,2,75.9538,76.4415,B (32),unchanged
+Logistic Regression,RFE-RF,6,76.6923,76.2462,B (32),unchanged
+Logistic Regression,RFE-LR,3,77.9231,77.8246,B (32),unchanged
+SVC,None,32,65.5385,66.6708,B (32),unchanged
+SVC,PCA,13,65.9231,67.3031,B (32),unchanged
+SVC,Kernel PCA,32,63.1385,64.6969,B (32),unchanged
+SVC,FA,31,73.4154,72.9723,B (32),unchanged
+SVC,LDA,1,72.6769,72.0523,B (32),unchanged
+SVC,MDI,2,75.5538,75.4908,B (32),unchanged
+SVC,RFE-RF,4,76.3385,75.5631,B (32),unchanged
+SVC,RFE-LR,3,76.7077,77.0338,B (32),unchanged
+KNN,None,32,60.3385,59.6908,B (32),unchanged
+KNN,PCA,20,61.1385,60.8046,B (32),unchanged
+KNN,Kernel PCA,28,59.9231,60.0538,B (32),unchanged
+KNN,FA,30,65.4308,63.3754,B (32),unchanged
+KNN,LDA,1,71.4769,70.8062,B (32),unchanged
+KNN,MDI,2,72.7385,73.08,B (32),unchanged
+KNN,RFE-RF,2,72.7385,72.68,B (32),unchanged
+KNN,RFE-LR,3,75.5077,74.9862,B (32),unchanged
+XGBoost,None,32,74.3077,72.8769,B (32),Tukey
+XGBoost,PCA,16,73.9077,75.2169,B (32),Tukey
+XGBoost,Kernel PCA,23,75.1077,74.7538,B (32),Tukey
+XGBoost,FA,23,75.0,76.1692,B (32),Tukey
+XGBoost,LDA,1,75.4769,76.06,B (32),Tukey
+XGBoost,MDI,28,75.9077,75.6538,B (32),Tukey
+XGBoost,RFE-RF,6,74.3231,74.7646,B (32),Tukey
+XGBoost,RFE-LR,30,74.7077,75.3923,B (32),Tukey
+LightGBM,None,32,71.1538,72.4769,B (32),Tukey
+LightGBM,PCA,32,73.5231,75.14,B (32),Tukey
+LightGBM,Kernel PCA,17,73.0769,74.6754,B (32),Tukey
+LightGBM,FA,30,75.4615,77.1615,B (32),Tukey
+LightGBM,LDA,1,77.4769,76.8538,B (32),Tukey
+LightGBM,MDI,4,75.8769,76.3692,B (32),Tukey
+LightGBM,RFE-RF,2,75.4462,75.7246,B (32),Tukey
+LightGBM,RFE-LR,5,76.3077,75.5862,B (32),Tukey
+Random Forest,None,32,75.5077,72.9062,B (32),Tukey
+Random Forest,PCA,27,74.7077,76.0846,B (32),Tukey
+Random Forest,Kernel PCA,20,74.2154,74.7708,B (32),Tukey
+Random Forest,FA,31,76.2923,77.9923,B (32),Tukey
+Random Forest,LDA,1,73.0923,72.7954,B (32),Tukey
+Random Forest,MDI,15,75.8923,76.7985,B (32),Tukey
+Random Forest,RFE-RF,32,75.5077,75.6108,B (32),Tukey
+Random Forest,RFE-LR,5,76.2769,76.6723,B (32),Tukey
+Logistic Regression,None,32,79.0615,78.8985,B (32),Tukey
+Logistic Regression,PCA,19,79.8,79.5292,B (32),Tukey
+Logistic Regression,Kernel PCA,27,75.0923,75.1646,B (32),Tukey
+Logistic Regression,FA,28,78.6462,80.5585,B (32),Tukey
+Logistic Regression,LDA,1,78.3077,78.7354,B (32),Tukey
+Logistic Regression,MDI,32,79.0615,78.98,B (32),Tukey
+Logistic Regression,RFE-RF,32,79.0615,78.8985,B (32),Tukey
+Logistic Regression,RFE-LR,22,79.8615,79.7677,B (32),Tukey
+SVC,None,32,75.4923,75.3631,B (32),Tukey
+SVC,PCA,18,77.4615,76.0831,B (32),Tukey
+SVC,Kernel PCA,19,74.6923,74.1354,B (32),Tukey
+SVC,FA,28,78.6154,79.4877,B (32),Tukey
+SVC,LDA,1,79.1077,78.6585,B (32),Tukey
+SVC,MDI,28,75.5077,76.2031,B (32),Tukey
+SVC,RFE-RF,32,75.4923,75.4,B (32),Tukey
+SVC,RFE-LR,6,77.8769,76.9938,B (32),Tukey
+KNN,None,32,62.7385,62.9292,B (32),Tukey
+KNN,PCA,15,67.1385,67.7231,B (32),Tukey
+KNN,Kernel PCA,28,67.9077,67.7908,B (32),Tukey
+KNN,FA,30,69.0154,68.8923,B (32),Tukey
+KNN,LDA,1,78.2462,76.84,B (32),Tukey
+KNN,MDI,2,77.0615,76.1815,B (32),Tukey
+KNN,RFE-RF,2,77.0615,76.1815,B (32),Tukey
+KNN,RFE-LR,3,79.0308,77.2492,B (32),Tukey
+XGBoost,None,36,77.0769,76.1569,A (36),log
+XGBoost,PCA,27,80.6154,79.08,A (36),log
+XGBoost,Kernel PCA,17,71.5538,73.7092,A (36),log
+XGBoost,FA,30,80.6154,80.6846,A (36),log
+XGBoost,LDA,1,81.4462,80.7846,A (36),log
+XGBoost,MDI,13,77.4462,78.8985,A (36),log
+XGBoost,RFE-RF,36,77.0769,78.22,A (36),log
+XGBoost,RFE-LR,36,77.0769,79.4862,A (36),log
+LightGBM,None,36,74.6923,75.8862,A (36),log
+LightGBM,PCA,33,75.4923,78.3846,A (36),log
+LightGBM,Kernel PCA,27,72.3385,74.2538,A (36),log
+LightGBM,FA,32,79.4615,81.0769,A (36),log
+LightGBM,LDA,1,83.0308,82.3754,A (36),log
+LightGBM,MDI,6,77.0615,78.3,A (36),log
+LightGBM,RFE-RF,10,77.4462,77.6708,A (36),log
+LightGBM,RFE-LR,8,77.0308,78.7662,A (36),log
+Random Forest,None,36,73.9077,74.2508,A (36),log
+Random Forest,PCA,25,80.2308,79.6938,A (36),log
+Random Forest,Kernel PCA,17,71.5846,73.8,A (36),log
+Random Forest,FA,32,80.6615,80.4769,A (36),log
+Random Forest,LDA,1,78.6,77.8877,A (36),log
+Random Forest,MDI,7,77.0462,78.5031,A (36),log
+Random Forest,RFE-RF,10,78.6615,78.1908,A (36),log
+Random Forest,RFE-LR,5,77.4,78.8892,A (36),log
+Logistic Regression,None,36,83.4308,83.0954,A (36),log
+Logistic Regression,PCA,31,83.8308,83.3754,A (36),log
+Logistic Regression,Kernel PCA,23,77.8154,76.9569,A (36),log
+Logistic Regression,FA,34,83.8462,84.0492,A (36),log
+Logistic Regression,LDA,1,81.8615,82.6923,A (36),log
+Logistic Regression,MDI,36,83.4308,83.0954,A (36),log
+Logistic Regression,RFE-RF,36,83.4308,83.0954,A (36),log
+Logistic Regression,RFE-LR,30,84.2154,83.7385,A (36),log
+SVC,None,36,77.0615,77.7077,A (36),log
+SVC,PCA,27,77.0615,77.9462,A (36),log
+SVC,Kernel PCA,36,76.6154,76.4031,A (36),log
+SVC,FA,33,81.4154,81.2338,A (36),log
+SVC,LDA,1,82.2462,82.9262,A (36),log
+SVC,MDI,34,77.8308,79.3754,A (36),log
+SVC,RFE-RF,16,77.4769,78.6615,A (36),log
+SVC,RFE-LR,12,79.8,80.5231,A (36),log
+KNN,None,36,64.7077,65.9154,A (36),log
+KNN,PCA,28,66.7077,67.5431,A (36),log
+KNN,Kernel PCA,31,65.1231,68.14,A (36),log
+KNN,FA,33,73.0,73.0492,A (36),log
+KNN,LDA,1,82.2308,82.0231,A (36),log
+KNN,MDI,2,76.2615,77.5569,A (36),log
+KNN,RFE-RF,2,76.2615,77.2154,A (36),log
+KNN,RFE-LR,11,77.8154,77.3523,A (36),log
+XGBoost,None,36,77.0769,76.1569,A (36),unchanged
+XGBoost,PCA,34,73.5077,74.2892,A (36),unchanged
+XGBoost,Kernel PCA,24,70.3231,69.16,A (36),unchanged
+XGBoost,FA,28,75.4769,76.3815,A (36),unchanged
+XGBoost,LDA,1,71.9077,73.8277,A (36),unchanged
+XGBoost,MDI,13,77.4462,78.8985,A (36),unchanged
+XGBoost,RFE-RF,36,77.0769,78.22,A (36),unchanged
+XGBoost,RFE-LR,30,78.6769,79.2692,A (36),unchanged
+LightGBM,None,36,73.9077,74.5708,A (36),unchanged
+LightGBM,PCA,34,75.0615,75.1631,A (36),unchanged
+LightGBM,Kernel PCA,22,70.2923,69.9308,A (36),unchanged
+LightGBM,FA,31,79.0154,77.3754,A (36),unchanged
+LightGBM,LDA,1,73.8923,74.7954,A (36),unchanged
+LightGBM,MDI,6,76.6615,78.4354,A (36),unchanged
+LightGBM,RFE-RF,12,76.2769,77.5631,A (36),unchanged
+LightGBM,RFE-LR,14,76.6615,78.6677,A (36),unchanged
+Random Forest,None,36,73.9077,74.3723,A (36),unchanged
+Random Forest,PCA,31,76.6462,76.7031,A (36),unchanged
+Random Forest,Kernel PCA,22,68.7231,69.6108,A (36),unchanged
+Random Forest,FA,31,73.1077,76.9031,A (36),unchanged
+Random Forest,LDA,1,69.5385,70.9431,A (36),unchanged
+Random Forest,MDI,11,76.6923,78.5446,A (36),unchanged
+Random Forest,RFE-RF,10,78.2615,78.1138,A (36),unchanged
+Random Forest,RFE-LR,9,77.8308,79.0538,A (36),unchanged
+Logistic Regression,None,36,77.4462,77.8938,A (36),unchanged
+Logistic Regression,PCA,31,77.8462,78.4554,A (36),unchanged
+Logistic Regression,Kernel PCA,35,71.8615,70.8646,A (36),unchanged
+Logistic Regression,FA,31,77.4308,78.4785,A (36),unchanged
+Logistic Regression,LDA,1,76.6923,76.3062,A (36),unchanged
+Logistic Regression,MDI,33,78.6154,78.8477,A (36),unchanged
+Logistic Regression,RFE-RF,36,77.4462,78.2169,A (36),unchanged
+Logistic Regression,RFE-LR,11,79.8154,79.8508,A (36),unchanged
+SVC,None,36,74.2,74.3523,A (36),unchanged
+SVC,PCA,34,74.2,74.5538,A (36),unchanged
+SVC,Kernel PCA,35,66.2462,69.0785,A (36),unchanged
+SVC,FA,34,74.6154,76.5338,A (36),unchanged
+SVC,LDA,1,75.4923,76.1415,A (36),unchanged
+SVC,MDI,3,76.6923,77.2323,A (36),unchanged
+SVC,RFE-RF,4,77.0923,76.1985,A (36),unchanged
+SVC,RFE-LR,9,79.8154,79.6138,A (36),unchanged
+KNN,None,36,60.2923,61.7077,A (36),unchanged
+KNN,PCA,24,61.5077,62.5446,A (36),unchanged
+KNN,Kernel PCA,34,60.6923,62.5738,A (36),unchanged
+KNN,FA,32,70.1692,70.5031,A (36),unchanged
+KNN,LDA,1,72.7231,74.3554,A (36),unchanged
+KNN,MDI,2,72.7385,73.2646,A (36),unchanged
+KNN,RFE-RF,2,72.7385,72.8,A (36),unchanged
+KNN,RFE-LR,10,71.8769,74.1369,A (36),unchanged
+XGBoost,None,36,75.9077,75.6046,A (36),Tukey
+XGBoost,PCA,29,79.0462,79.7769,A (36),Tukey
+XGBoost,Kernel PCA,35,73.0769,75.0523,A (36),Tukey
+XGBoost,FA,30,80.6308,79.4538,A (36),Tukey
+XGBoost,LDA,1,82.2615,81.0462,A (36),Tukey
+XGBoost,MDI,15,77.8462,78.4723,A (36),Tukey
+XGBoost,RFE-RF,10,76.6462,78.42,A (36),Tukey
+XGBoost,RFE-LR,27,77.4923,79.0169,A (36),Tukey
+LightGBM,None,36,75.1077,75.2154,A (36),Tukey
+LightGBM,PCA,26,77.8769,79.5308,A (36),Tukey
+LightGBM,Kernel PCA,28,74.2308,76.0492,A (36),Tukey
+LightGBM,FA,25,81.8308,80.6415,A (36),Tukey
+LightGBM,LDA,1,81.8769,82.2338,A (36),Tukey
+LightGBM,MDI,11,77.0615,78.3431,A (36),Tukey
+LightGBM,RFE-RF,16,77.8923,77.7938,A (36),Tukey
+LightGBM,RFE-LR,12,77.4462,78.5354,A (36),Tukey
+Random Forest,None,36,73.9077,74.5754,A (36),Tukey
+Random Forest,PCA,26,81.4154,81.7092,A (36),Tukey
+Random Forest,Kernel PCA,20,73.4308,75.3262,A (36),Tukey
+Random Forest,FA,29,79.8462,80.4908,A (36),Tukey
+Random Forest,LDA,1,77.8462,77.6569,A (36),Tukey
+Random Forest,MDI,7,77.4462,78.3415,A (36),Tukey
+Random Forest,RFE-RF,10,76.3077,78.1062,A (36),Tukey
+Random Forest,RFE-LR,13,78.6308,78.66,A (36),Tukey
+Logistic Regression,None,36,84.2154,84.2908,A (36),Tukey
+Logistic Regression,PCA,31,84.2154,84.5677,A (36),Tukey
+Logistic Regression,Kernel PCA,22,77.0462,76.7246,A (36),Tukey
+Logistic Regression,FA,32,82.6462,84.2123,A (36),Tukey
+Logistic Regression,LDA,1,80.6923,82.3123,A (36),Tukey
+Logistic Regression,MDI,36,84.2154,84.2908,A (36),Tukey
+Logistic Regression,RFE-RF,36,84.2154,84.2908,A (36),Tukey
+Logistic Regression,RFE-LR,13,85.4154,84.9262,A (36),Tukey
+SVC,None,36,76.6154,77.8231,A (36),Tukey
+SVC,PCA,26,77.4154,78.5031,A (36),Tukey
+SVC,Kernel PCA,30,76.2,76.24,A (36),Tukey
+SVC,FA,32,82.5846,82.3185,A (36),Tukey
+SVC,LDA,1,82.2769,82.5185,A (36),Tukey
+SVC,MDI,22,78.2308,78.8262,A (36),Tukey
+SVC,RFE-RF,26,77.4462,78.4369,A (36),Tukey
+SVC,RFE-LR,12,80.2154,80.0215,A (36),Tukey
+KNN,None,36,67.4462,66.2877,A (36),Tukey
+KNN,PCA,28,68.6462,68.9338,A (36),Tukey
+KNN,Kernel PCA,15,67.5538,67.7108,A (36),Tukey
+KNN,FA,29,72.5846,73.7246,A (36),Tukey
+KNN,LDA,1,80.2615,81.0815,A (36),Tukey
+KNN,MDI,2,77.0615,77.0385,A (36),Tukey
+KNN,RFE-RF,2,77.0615,76.3,A (36),Tukey
+KNN,RFE-LR,7,77.4308,77.8308,A (36),Tukey

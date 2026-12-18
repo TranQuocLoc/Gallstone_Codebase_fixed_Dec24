@@ -1,0 +1,7 @@
+classifier,selection,selection_acc,components,components_acc,repeated_diff,repeated_low,repeated_high,repeated_p,ahead,behind,min_gap_rechosen
+XGBoost,RFE-10,77.6308,PCA-6,66.2,13.4369,5.9744,20.8994,0.0005,10,0,9.1538
+LightGBM,MDI-10,78.0154,PCA-8,65.8154,12.7062,4.9131,20.4992,0.0017,10,0,8.5846
+Random Forest,MDI-9,80.0462,PCA-8,67.0308,12.9446,5.5853,20.3039,0.0007,10,0,9.7538
+Logistic Regression,MDI-3,76.0923,PCA-9,68.9538,8.6692,2.0822,15.2562,0.0104,10,0,4.6923
+SVC,MDI-4,76.0923,KPCA-9,64.6308,13.8862,7.1531,20.6192,0.0001,10,0,11.4615
+KNN,MDI-2,73.7077,FA-5,60.7692,14.2062,6.8016,21.6107,0.0002,10,0,12.1231

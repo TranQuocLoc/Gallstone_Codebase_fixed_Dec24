@@ -1,0 +1,7 @@
+variables,model,auc
+All 38,Logistic Regression,0.6761
+All 38,Random Forest,0.6549
+A (36),Logistic Regression,0.665
+A (36),Random Forest,0.6605
+B (32),Logistic Regression,0.513
+B (32),Random Forest,0.5407

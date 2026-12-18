@@ -1,0 +1,20 @@
+repetition 1/10 (fold seed 42) done
+repetition 2/10 (fold seed 1) done
+repetition 3/10 (fold seed 2) done
+repetition 4/10 (fold seed 3) done
+repetition 5/10 (fold seed 4) done
+repetition 6/10 (fold seed 5) done
+repetition 7/10 (fold seed 6) done
+repetition 8/10 (fold seed 7) done
+repetition 9/10 (fold seed 8) done
+repetition 10/10 (fold seed 9) done
+
+Mean accuracy (%) over 10 repetitions of 10-fold CV, configurations fixed as in the main analysis:
+  Baseline (XGB)   mean  76.87  range  73.71- 80.02  (fold seed 42: 77.25)
+  MDI-25 (XGB)     mean  78.05  range  74.57- 81.63  (fold seed 42: 81.63)   vs baseline +1.18 pts, corrected t = +0.612, p = 0.542
+  RFE-6 (RF)       mean  76.93  range  74.11- 79.26  (fold seed 42: 78.86)   vs baseline +0.06 pts, corrected t = +0.027, p = 0.978
+  PCA-24 (LR)      mean  74.93  range  72.62- 76.14  (fold seed 42: 75.68)   vs baseline -1.94 pts, corrected t = -0.591, p = 0.556
+  FA-25 (LR)       mean  75.28  range  72.52- 76.82  (fold seed 42: 76.82)   vs baseline -1.58 pts, corrected t = -0.472, p = 0.638
+  KPCA-37 (LR)     mean  69.93  range  66.29- 71.80  (fold seed 42: 71.71)   vs baseline -6.94 pts, corrected t = -2.141, p = 0.035
+  LDA-1 (SVC)      mean  75.83  range  74.03- 76.91  (fold seed 42: 76.02)   vs baseline -1.04 pts, corrected t = -0.326, p = 0.745
+saved results/tables/repeated_cv.csv, results/tables/repeated_cv_perfold.csv

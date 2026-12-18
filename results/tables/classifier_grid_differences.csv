@@ -1,0 +1,7 @@
+classifier,selection,compression,original_diff,original_low,original_high,original_p,repeated_diff,repeated_low,repeated_high,repeated_p,ahead,level,behind,mean_gap_rechosen
+XGBoost,MDI-25,FA-36,5.1231,-3.583,13.8291,0.2159,4.2723,-2.716,11.2606,0.228,10,0,0,3.7092
+LightGBM,MDI-10,FA-32,0.7538,-8.3978,9.9055,0.8563,3.0508,-3.8404,9.9419,0.3818,10,0,0,2.5385
+Random Forest,MDI-9,FA-36,4.3385,-5.8766,14.5535,0.3618,4.1523,-3.0239,11.3285,0.2537,10,0,0,3.3615
+Logistic Regression,MDI-37,FA-25,0.4615,-7.2803,8.2034,0.8957,1.8031,-3.377,6.9831,0.4914,4,2,4,-0.0692
+SVC,MDI-4,LDA-1,0.0769,-7.3492,7.503,0.9818,-0.7323,-6.745,5.2804,0.8095,7,0,3,0.2708
+KNN,MDI-2,LDA-1,-0.3538,-10.1808,9.4731,0.9369,-3.0431,-9.567,3.4809,0.3569,2,0,8,-0.7477

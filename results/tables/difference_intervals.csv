@@ -1,0 +1,15 @@
+Where,Measure,Config,Difference,CI_low,CI_high,p
+"CV, original folds",accuracy,FA-25 (LR),-0.4308,-8.1372,7.2757,0.9022
+"CV, original folds",accuracy,KPCA-37 (LR),-5.5385,-13.9359,2.8589,0.1699
+"CV, original folds",accuracy,LDA-1 (SVC),-1.2308,-9.5565,7.0949,0.7457
+"CV, original folds",accuracy,MDI-25 (XGB),4.3846,-1.2886,10.0578,0.1143
+"CV, original folds",accuracy,PCA-24 (LR),-1.5692,-12.5253,9.3868,0.7533
+"CV, original folds",accuracy,RFE-6 (RF),1.6154,-4.5105,7.7413,0.5655
+"CV, ten fold assignments",accuracy,FA-25 (LR),-1.5846,-8.2526,5.0834,0.6383
+"CV, ten fold assignments",accuracy,KPCA-37 (LR),-6.9415,-13.3762,-0.5068,0.0348
+"CV, ten fold assignments",accuracy,LDA-1 (SVC),-1.0385,-7.3546,5.2777,0.7449
+"CV, ten fold assignments",accuracy,MDI-25 (XGB),1.1846,-2.6592,5.0284,0.5423
+"CV, ten fold assignments",accuracy,PCA-24 (LR),-1.9431,-8.4675,4.5813,0.5559
+"CV, ten fold assignments",accuracy,RFE-6 (RF),0.0631,-4.5691,4.6952,0.9785
+Test set,accuracy,MDI-25 (XGB),0.0,-7.8125,9.375,
+Test set,AUC,MDI-25 (XGB),-0.0215,-0.0667,0.0229,

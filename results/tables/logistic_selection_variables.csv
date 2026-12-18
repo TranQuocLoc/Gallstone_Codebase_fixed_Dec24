@@ -1,0 +1,69 @@
+variables,variable,kept_down_to_size,"chosen_%, highest accuracy","chosen_%, one standard error"
+B (32),C-Reactive Protein (CRP),1,100,100
+B (32),Vitamin D,2,100,96
+B (32),Hyperlipidemia,3,100,96
+B (32),Total Fat Content (TFC),4,98,55
+B (32),Lean Mass (LM) (%),5,88,35
+B (32),Visceral Fat Area (VFA),6,97,47
+B (32),Aspartat Aminotransferaz (AST),7,95,43
+B (32),Diabetes Mellitus (DM),8,84,21
+B (32),Visceral Fat Rating (VFR),9,73,15
+B (32),Gender,10,84,21
+B (32),High Density Lipoprotein (HDL),11,77,21
+B (32),Total Body Water (TBW),12,85,23
+B (32),Alanin Aminotransferaz (ALT),13,78,17
+B (32),Hemoglobin (HGB),14,77,14
+B (32),Coronary Artery Disease (CAD),15,71,10
+B (32),Low Density Lipoprotein (LDL),16,67,7
+B (32),Triglyceride,17,59,4
+B (32),Comorbidity,18,58,4
+B (32),Body Mass Index (BMI),19,59,7
+B (32),Weight,20,47,5
+B (32),Age,21,50,3
+B (32),Glomerular Filtration Rate (GFR),22,42,2
+B (32),Creatinine,23,33,1
+B (32),Total Body Fat Ratio (TBFR) (%),24,35,0
+B (32),Hypothyroidism,25,24,3
+B (32),Glucose,26,25,1
+B (32),Height,27,21,0
+B (32),Total Cholesterol (TC),28,31,2
+B (32),Muscle Mass (MM),29,13,2
+B (32),Visceral Muscle Area (VMA) (Kg),30,10,0
+B (32),Alkaline Phosphatase (ALP),31,7,0
+B (32),Body Protein Content (Protein) (%),32,14,0
+A (36),C-Reactive Protein (CRP),1,100,100
+A (36),Bone Mass (BM),2,100,100
+A (36),Intracellular Water (ICW),3,96,88
+A (36),Hyperlipidemia,4,100,94
+A (36),Vitamin D,5,100,86
+A (36),Gender,6,99,84
+A (36),Lean Mass (LM) (%),7,99,81
+A (36),Extracellular Fluid/Total Body Water (ECF/TBW),8,100,83
+A (36),Aspartat Aminotransferaz (AST),9,91,52
+A (36),Total Body Fat Ratio (TBFR) (%),10,92,39
+A (36),Total Fat Content (TFC),11,85,34
+A (36),High Density Lipoprotein (HDL),12,79,31
+A (36),Diabetes Mellitus (DM),13,76,25
+A (36),Body Protein Content (Protein) (%),14,81,27
+A (36),Hemoglobin (HGB),15,69,20
+A (36),Extracellular Water (ECW),16,54,6
+A (36),Height,17,53,12
+A (36),Age,18,64,17
+A (36),Hypothyroidism,19,56,15
+A (36),Coronary Artery Disease (CAD),20,57,10
+A (36),Alanin Aminotransferaz (ALT),21,44,5
+A (36),Body Mass Index (BMI),22,59,18
+A (36),Glomerular Filtration Rate (GFR),23,43,6
+A (36),Creatinine,24,34,1
+A (36),Low Density Lipoprotein (LDL),25,41,3
+A (36),Triglyceride,26,39,3
+A (36),Visceral Fat Area (VFA),27,31,3
+A (36),Visceral Fat Rating (VFR),28,17,2
+A (36),Weight,29,17,0
+A (36),Muscle Mass (MM),30,15,2
+A (36),Visceral Muscle Area (VMA) (Kg),31,16,1
+A (36),Comorbidity,32,14,0
+A (36),Alkaline Phosphatase (ALP),33,6,0
+A (36),Total Body Water (TBW),34,6,0
+A (36),Total Cholesterol (TC),35,8,0
+A (36),Glucose,36,9,0

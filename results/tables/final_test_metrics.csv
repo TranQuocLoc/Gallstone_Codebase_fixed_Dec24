@@ -1,0 +1,29 @@
+model,measure,value,low,high
+"Logistic regression, 32 variables",accuracy,81.25,71.875,90.625
+"Logistic regression, 32 variables",sensitivity,81.25,67.422481,93.754735
+"Logistic regression, 32 variables",specificity,81.25,66.666667,93.94385
+"Logistic regression, 32 variables",auc,0.897461,0.809804,0.968259
+"Logistic regression, 32 variables",brier,0.127791,0.086793,0.173715
+"Logistic regression, 32 variables",slope,0.956826,0.513011,2.677934
+"Logistic regression, 32 variables",intercept,0.129889,-0.525903,0.757358
+"Logistic regression, 3 variables",accuracy,78.125,68.75,87.5
+"Logistic regression, 3 variables",sensitivity,71.875,55.555556,86.956522
+"Logistic regression, 3 variables",specificity,84.375,70.0,96.554598
+"Logistic regression, 3 variables",auc,0.859863,0.769598,0.942164
+"Logistic regression, 3 variables",brier,0.152459,0.111862,0.194327
+"Logistic regression, 3 variables",slope,1.300824,0.819482,2.358981
+"Logistic regression, 3 variables",intercept,0.153067,-0.420182,0.65986
+"XGBoost, 32 variables",accuracy,75.0,64.0625,84.375
+"XGBoost, 32 variables",sensitivity,75.0,60.0,88.89881
+"XGBoost, 32 variables",specificity,75.0,59.375,89.655172
+"XGBoost, 32 variables",auc,0.885742,0.801733,0.952275
+"XGBoost, 32 variables",brier,0.140537,0.091926,0.191596
+"XGBoost, 32 variables",slope,0.811834,0.5548,1.402793
+"XGBoost, 32 variables",intercept,0.148814,-0.671135,0.918941
+"MDI-25 + XGBoost, all variables",accuracy,87.5,79.6875,95.3125
+"MDI-25 + XGBoost, all variables",sensitivity,81.25,66.666667,93.75
+"MDI-25 + XGBoost, all variables",specificity,93.75,83.870968,100.0
+"MDI-25 + XGBoost, all variables",auc,0.892578,0.80154,0.963729
+"MDI-25 + XGBoost, all variables",brier,0.128636,0.07344,0.192358
+"MDI-25 + XGBoost, all variables",slope,0.790612,0.493124,1.539102
+"MDI-25 + XGBoost, all variables",intercept,0.532917,-0.269442,1.369417

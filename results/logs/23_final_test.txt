@@ -1,0 +1,92 @@
+
+64 test patients, 32 with gallstones; 252 development patients
+--------------------------------------------------------------
+                            model     measure  value    low    high
+Logistic regression, 32 variables    accuracy 81.250 71.875  90.625
+Logistic regression, 32 variables sensitivity 81.250 67.422  93.755
+Logistic regression, 32 variables specificity 81.250 66.667  93.944
+Logistic regression, 32 variables         auc  0.897  0.810   0.968
+Logistic regression, 32 variables       brier  0.128  0.087   0.174
+Logistic regression, 32 variables       slope  0.957  0.513   2.678
+Logistic regression, 32 variables   intercept  0.130 -0.526   0.757
+ Logistic regression, 3 variables    accuracy 78.125 68.750  87.500
+ Logistic regression, 3 variables sensitivity 71.875 55.556  86.957
+ Logistic regression, 3 variables specificity 84.375 70.000  96.555
+ Logistic regression, 3 variables         auc  0.860  0.770   0.942
+ Logistic regression, 3 variables       brier  0.152  0.112   0.194
+ Logistic regression, 3 variables       slope  1.301  0.819   2.359
+ Logistic regression, 3 variables   intercept  0.153 -0.420   0.660
+            XGBoost, 32 variables    accuracy 75.000 64.062  84.375
+            XGBoost, 32 variables sensitivity 75.000 60.000  88.899
+            XGBoost, 32 variables specificity 75.000 59.375  89.655
+            XGBoost, 32 variables         auc  0.886  0.802   0.952
+            XGBoost, 32 variables       brier  0.141  0.092   0.192
+            XGBoost, 32 variables       slope  0.812  0.555   1.403
+            XGBoost, 32 variables   intercept  0.149 -0.671   0.919
+  MDI-25 + XGBoost, all variables    accuracy 87.500 79.688  95.312
+  MDI-25 + XGBoost, all variables sensitivity 81.250 66.667  93.750
+  MDI-25 + XGBoost, all variables specificity 93.750 83.871 100.000
+  MDI-25 + XGBoost, all variables         auc  0.893  0.802   0.964
+  MDI-25 + XGBoost, all variables       brier  0.129  0.073   0.192
+  MDI-25 + XGBoost, all variables       slope  0.791  0.493   1.539
+  MDI-25 + XGBoost, all variables   intercept  0.533 -0.269   1.369
+
+Difference from XGBoost, 32 variables
+-------------------------------------
+Logistic regression, 32 variables: right alone 10, XGBoost, 32 variables right alone 6, McNemar p = 0.454
+Logistic regression, 3 variables: right alone 7, XGBoost, 32 variables right alone 5, McNemar p = 0.774
+MDI-25 + XGBoost, all variables: right alone 10, XGBoost, 32 variables right alone 2, McNemar p = 0.039
+                            model   measure  difference    low   high
+Logistic regression, 32 variables  accuracy       6.250 -6.250 18.750
+Logistic regression, 32 variables       auc       0.012 -0.064  0.089
+Logistic regression, 32 variables     brier      -0.013 -0.054  0.031
+Logistic regression, 32 variables McNemar p       0.454    NaN    NaN
+ Logistic regression, 3 variables  accuracy       3.125 -7.812 14.062
+ Logistic regression, 3 variables       auc      -0.026 -0.098  0.042
+ Logistic regression, 3 variables     brier       0.012 -0.024  0.048
+ Logistic regression, 3 variables McNemar p       0.774    NaN    NaN
+  MDI-25 + XGBoost, all variables  accuracy      12.500  1.562 23.438
+  MDI-25 + XGBoost, all variables       auc       0.007 -0.065  0.082
+  MDI-25 + XGBoost, all variables     brier      -0.012 -0.065  0.047
+  MDI-25 + XGBoost, all variables McNemar p       0.039    NaN    NaN
+
+AUC against the healthy group, by recording of the gallstone patients
+---------------------------------------------------------------------
+                            model    recorded  patients   auc
+Logistic regression, 32 variables       alike        11 0.872
+Logistic regression, 32 variables differently        21 0.911
+ Logistic regression, 3 variables       alike        11 0.822
+ Logistic regression, 3 variables differently        21 0.879
+            XGBoost, 32 variables       alike        11 0.841
+            XGBoost, 32 variables differently        21 0.909
+  MDI-25 + XGBoost, all variables       alike        11 0.716
+  MDI-25 + XGBoost, all variables differently        21 0.985
+
+Net benefit
+-----------
+ threshold  Refer all  Logistic regression, 32 variables  Logistic regression, 3 variables  XGBoost, 32 variables  MDI-25 + XGBoost, all variables
+      0.05      0.474                              0.465                             0.474                  0.468                            0.468
+      0.10      0.444                              0.448                             0.432                  0.458                            0.444
+      0.15      0.412                              0.416                             0.413                  0.446                            0.386
+      0.20      0.375                              0.387                             0.398                  0.434                            0.375
+      0.30      0.286                              0.373                             0.379                  0.386                            0.346
+      0.40      0.167                              0.328                             0.297                  0.312                            0.375
+      0.50      0.000                              0.312                             0.281                  0.250                            0.375
+Logistic regression, 32 variables: above both default strategies at every threshold after 0.08
+Logistic regression, 3 variables: above both default strategies at every threshold after 0.14
+XGBoost, 32 variables: above both default strategies at every threshold after 0.06
+MDI-25 + XGBoost, all variables: above both default strategies at every threshold after 0.20
+
+Test results of 200 refits without 3 random development patients
+----------------------------------------------------------------
+model           Logistic regression, 32 variables  Logistic regression, 3 variables  XGBoost, 32 variables  MDI-25 + XGBoost, all variables
+accuracy min                               78.125                            75.000                 68.750                           71.875
+accuracy 2.5%                              79.688                            76.562                 71.875                           76.562
+accuracy 50%                               81.250                            78.125                 76.562                           82.812
+accuracy 97.5%                             84.375                            79.688                 82.812                           85.938
+accuracy max                               85.938                            79.688                 85.938                           89.062
+auc min                                     0.887                             0.858                  0.824                            0.838
+auc 2.5%                                    0.889                             0.859                  0.837                            0.852
+auc 50%                                     0.896                             0.860                  0.865                            0.883
+auc 97.5%                                   0.904                             0.862                  0.899                            0.910
+auc max                                     0.906                             0.863                  0.910                            0.916

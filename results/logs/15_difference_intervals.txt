@@ -1,0 +1,22 @@
+
+CV, original folds (10 paired fold accuracies), percentage points:
+  FA-25 (LR)     accuracy difference  -0.431   95% CI  -8.137 to  +7.276   p = 0.902
+  KPCA-37 (LR)   accuracy difference  -5.538   95% CI -13.936 to  +2.859   p = 0.170
+  LDA-1 (SVC)    accuracy difference  -1.231   95% CI  -9.556 to  +7.095   p = 0.746
+  MDI-25 (XGB)   accuracy difference  +4.385   95% CI  -1.289 to +10.058   p = 0.114
+  PCA-24 (LR)    accuracy difference  -1.569   95% CI -12.525 to  +9.387   p = 0.753
+  RFE-6 (RF)     accuracy difference  +1.615   95% CI  -4.511 to  +7.741   p = 0.566
+
+CV, ten fold assignments (100 paired fold accuracies), percentage points:
+  FA-25 (LR)     accuracy difference  -1.585   95% CI  -8.253 to  +5.083   p = 0.638
+  KPCA-37 (LR)   accuracy difference  -6.942   95% CI -13.376 to  -0.507   p = 0.035
+  LDA-1 (SVC)    accuracy difference  -1.038   95% CI  -7.355 to  +5.278   p = 0.745
+  MDI-25 (XGB)   accuracy difference  +1.185   95% CI  -2.659 to  +5.028   p = 0.542
+  PCA-24 (LR)    accuracy difference  -1.943   95% CI  -8.467 to  +4.581   p = 0.556
+  RFE-6 (RF)     accuracy difference  +0.063   95% CI  -4.569 to  +4.695   p = 0.978
+
+Held-out test set (64 patients), paired bootstrap:
+  MDI-25 (XGB)   accuracy difference  +0.000   95% CI  -7.812 to  +9.375
+  MDI-25 (XGB)   AUC      difference  -0.021   95% CI  -0.067 to  +0.023
+  patients classified differently by the two models: 8 of 64 (only MDI-25 right: 4, only baseline right: 4)
+saved results/tables/difference_intervals.csv
