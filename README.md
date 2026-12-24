@@ -45,7 +45,7 @@ The analysis has two parts:
 
 - **First analysis** (`02_modeling.ipynb`, scripts `03` to `17`): all 38 variables as recorded, 255 development
   patients. Its final model, XGBoost on 25 variables selected by MDI, was evaluated on the test set.
-- **Main analysis** (scripts `18` to `26`), planned after the first one. Three records that repeat another
+- **Main analysis** (scripts `18` to `29`), planned after the first one. Three records that repeat another
   patient are dropped (252 development patients), five skewed blood tests are log-transformed, and 32 variables
   are used: hepatic fat (graded by ultrasonography), Obesity (%) (a second version of BMI) and four
   bioimpedance variables recorded inconsistently are left out. Cross-validation is repeated with ten fold
@@ -82,26 +82,34 @@ The analysis has two parts:
 | What the first principal components keep of each variable | `scripts/21_component_content.py` | `results/tables/component_content.csv` |
 | Number of variables for logistic regression, nested cross-validation | `scripts/22_logistic_selection.py` | `results/tables/logistic_selection_*.csv` |
 | Evaluation on the test set, coefficients with intervals, and refits without three random patients | `scripts/23_final_test.py` | `results/tables/final_test_*.csv`, `final_model_coefficients.csv` |
-| Figures of the main analysis | `scripts/24_figures.py` | `results/figures/fig_recording.pdf`, `fig_dimensions.pdf`, `fig_components.pdf`, `fig_coefficients.pdf`, `fig_final_test.pdf` |
-| Summary tables of the paper (comparison of the strategies, logistic regression against the other classifiers, test results) | `scripts/25_paper_tables.py` | `results/tables/paper_*.csv` |
+| Stability of the selection (Jaccard index), how often each variable is kept, and the accuracy with the three variables of RFE-RF | `scripts/24_selection_stability.py` | `results/tables/selection_stability.csv`, `selection_frequency.csv`, `rfe_rf_three_perfold.csv` |
+| Decision thresholds chosen on the development set | `scripts/25_thresholds.py` | `results/tables/thresholds.csv` |
 | Accuracy, training time and inference time of logistic regression with every method (machine-dependent, run with `--timing`) | `scripts/26_cost.py` | `results/tables/cost.csv` |
+| Tables of the paper | `scripts/27_paper_tables.py` | `results/tables/paper_*.csv` |
+| Figures of the main analysis, in the layout of the earlier version | `scripts/28_figures.py` | `results/figures/fig_odds_ratios.pdf`, `fig_recording.pdf`, `fig_accuracy_vs_m.pdf`, `fig_pca_tsne.pdf`, `fig_confusion_roc.pdf`, `fig_thresholds.pdf`, `fig_calibration_benefit.pdf`, `fig_shap.pdf`, `fig_efficiency.pdf`; `results/tables/shap_main_model.csv` |
+| The six classifiers on all 32 variables (accuracy, AUC, sensitivity, F1) | `scripts/29_baseline_classifiers.py` | `results/tables/baseline_classifiers_32.csv` |
+| The six classifiers with and without the nine bioimpedance variables | `scripts/29_baseline_classifiers.py` | `results/tables/bioimpedance_value.csv` |
 
 `results/figures/` holds the figures for the paper; `results/figures_extra/` holds exploratory figures
 that are not in the paper.
 
+Three previews of the first analysis, `fig_odds_ratios.png`, `fig_shap.png` and `fig_efficiency.png`, have the same
+names as figures of the main analysis. `run_all.py` draws the main analysis last, so the files in the folder are those of
+the main analysis. The first versions can be seen in `notebooks/00_full_analysis.ipynb`.
+
 ## Training and inference times
 
 Times depend on the computer and on what else is running, so they change from run to run.
-`results/tables/efficiency_benchmark.csv` holds the values reported in the paper (measured in June 2026 on an
-AMD Ryzen 7 8745HS laptop, 8 cores, 24 GB RAM, no GPU). `python run_all.py --timing` replaces this file with
-new measurements. For stable numbers, plug in the charger, set the power mode to best performance and close
-other programs before measuring.
+`results/tables/cost.csv` holds the values reported in the paper (measured in December 2026 on an AMD Ryzen 7
+8745HS laptop, 8 cores, 24 GB RAM, no GPU, plugged in), and `efficiency_benchmark.csv` those of the first
+analysis (June 2026). `python run_all.py --timing` replaces both files with new measurements. For stable
+numbers, plug in the charger and close other programs before measuring.
 
 ## Folder layout
 
     data/                 dataset
     notebooks/            00_full_analysis (everything in one file), 01_eda, 02_modeling
-    scripts/              03 to 26, run in numerical order by run_all.py; common.py and grid.py are shared modules
+    scripts/              03 to 29, run in numerical order by run_all.py; common.py and grid.py are shared modules
     results/tables/       CSV results
     results/figures/      figures used in the paper
     results/figures_extra/

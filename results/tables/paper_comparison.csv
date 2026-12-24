@@ -1,7 +1,91 @@
-classifier,all variables,best compression,best selection,difference,"compression, m <= 10","selection, m <= 10","difference, m <= 10"
-XGBoost,72.3 ± 8.8,FA-26 73.1 ± 8.6,RFE-LR-14 73.8 ± 8.4,0.8 (-5.9 to 7.5),Kernel PCA-9 68.7 ± 9.2,MDI-3 72.7 ± 9.0,4.0 (-3.3 to 11.2)
-LightGBM,72.6 ± 8.9,FA-28 74.6 ± 8.8,RFE-LR-5 72.9 ± 7.9,-1.7 (-7.8 to 4.4),Kernel PCA-10 70.4 ± 9.4,RFE-LR-5 72.9 ± 7.9,2.5 (-3.9 to 8.8)
-Random Forest,73.1 ± 7.9,FA-30 76.0 ± 8.7,RFE-LR-6 74.7 ± 8.0,-1.2 (-8.0 to 5.5),Kernel PCA-10 70.3 ± 9.0,RFE-LR-6 74.7 ± 8.0,4.4 (-1.3 to 10.2)
-Logistic Regression,78.8 ± 7.8,PCA-24 78.5 ± 8.1,RFE-LR-20 79.1 ± 7.7,0.6 (-2.0 to 3.2),Kernel PCA-9 72.3 ± 8.9,RFE-LR-9 77.1 ± 7.8,4.8 (-0.3 to 9.9)
-SVC,74.8 ± 8.7,FA-29 77.6 ± 8.5,RFE-LR-8 74.8 ± 8.4,-2.8 (-8.2 to 2.5),Kernel PCA-10 70.0 ± 9.1,RFE-LR-8 74.8 ± 8.4,4.7 (-0.7 to 10.2)
-KNN,65.7 ± 8.8,LDA-1 75.7 ± 8.4,RFE-LR-3 78.6 ± 8.0,2.8 (-3.1 to 8.7),PCA-7 61.4 ± 8.7,RFE-LR-3 78.6 ± 8.0,17.1 (10.0 to 24.2)
+block,method,classifier,size,mean,sd,text
+best size,None,XGBoost,32,72.3169,1.6874,72.3 ± 1.7
+best size,None,LightGBM,32,72.6431,1.7561,72.6 ± 1.8
+best size,None,Random Forest,32,73.1462,1.5144,73.1 ± 1.5
+best size,None,Logistic Regression,32,78.7769,0.5865,78.8 ± 0.6
+best size,None,SVC,32,74.8477,0.9434,74.8 ± 0.9
+best size,None,KNN,32,65.7246,1.9108,65.7 ± 1.9
+best size,PCA,XGBoost,19,72.2908,2.3621,72.3 ± 2.4
+best size,PCA,LightGBM,13,72.2738,1.2712,72.3 ± 1.3
+best size,PCA,Random Forest,30,73.7923,2.1198,73.8 ± 2.1
+best size,PCA,Logistic Regression,24,78.5354,1.2011,78.5 ± 1.2
+best size,PCA,SVC,18,75.2077,1.2126,75.2 ± 1.2
+best size,PCA,KNN,12,64.9785,1.8621,65.0 ± 1.9
+best size,Kernel PCA,XGBoost,9,68.6785,2.5581,68.7 ± 2.6
+best size,Kernel PCA,LightGBM,10,70.42,1.565,70.4 ± 1.6
+best size,Kernel PCA,Random Forest,29,70.82,1.624,70.8 ± 1.6
+best size,Kernel PCA,Logistic Regression,26,74.8462,1.6664,74.8 ± 1.7
+best size,Kernel PCA,SVC,31,73.6708,1.3638,73.7 ± 1.4
+best size,Kernel PCA,KNN,29,63.9462,1.615,63.9 ± 1.6
+best size,FA,XGBoost,26,73.0646,2.4597,73.1 ± 2.5
+best size,FA,LightGBM,28,74.5646,1.5365,74.6 ± 1.5
+best size,FA,Random Forest,30,75.9631,2.1836,76.0 ± 2.2
+best size,FA,Logistic Regression,28,78.8892,0.8257,78.9 ± 0.8
+best size,FA,SVC,29,77.62,0.9955,77.6 ± 1.0
+best size,FA,KNN,29,67.2631,1.1271,67.3 ± 1.1
+best size,LDA,XGBoost,1,73.8692,2.4847,73.9 ± 2.5
+best size,LDA,LightGBM,1,76.0892,1.514,76.1 ± 1.5
+best size,LDA,Random Forest,1,71.4477,2.9392,71.4 ± 2.9
+best size,LDA,Logistic Regression,1,78.0585,1.1616,78.1 ± 1.2
+best size,LDA,SVC,1,77.7846,0.953,77.8 ± 1.0
+best size,LDA,KNN,1,75.7277,2.1036,75.7 ± 2.1
+best size,MDI,XGBoost,15,73.0308,2.4905,73.0 ± 2.5
+best size,MDI,LightGBM,2,75.0108,0.9091,75.0 ± 0.9
+best size,MDI,Random Forest,5,74.8615,1.1517,74.9 ± 1.2
+best size,MDI,Logistic Regression,32,78.7769,0.5865,78.8 ± 0.6
+best size,MDI,SVC,8,73.9523,1.6511,74.0 ± 1.7
+best size,MDI,KNN,2,77.2154,0.6853,77.2 ± 0.7
+best size,RFE-RF,XGBoost,26,72.4,1.5363,72.4 ± 1.5
+best size,RFE-RF,LightGBM,2,75.0108,0.9091,75.0 ± 0.9
+best size,RFE-RF,Random Forest,12,73.9938,1.2419,74.0 ± 1.2
+best size,RFE-RF,Logistic Regression,32,78.7769,0.5865,78.8 ± 0.6
+best size,RFE-RF,SVC,4,73.1938,1.2856,73.2 ± 1.3
+best size,RFE-RF,KNN,2,77.2154,0.6853,77.2 ± 0.7
+best size,RFE-LR,XGBoost,14,73.8462,1.467,73.8 ± 1.5
+best size,RFE-LR,LightGBM,5,72.8846,1.9536,72.9 ± 2.0
+best size,RFE-LR,Random Forest,6,74.7292,1.4889,74.7 ± 1.5
+best size,RFE-LR,Logistic Regression,20,79.1292,0.7247,79.1 ± 0.7
+best size,RFE-LR,SVC,8,74.7738,1.1808,74.8 ± 1.2
+best size,RFE-LR,KNN,3,78.5646,0.6727,78.6 ± 0.7
+three dimensions,PCA,XGBoost,3,52.1431,1.9805,52.1 ± 2.0
+three dimensions,PCA,LightGBM,3,55.72,1.757,55.7 ± 1.8
+three dimensions,PCA,Random Forest,3,51.0508,1.3573,51.1 ± 1.4
+three dimensions,PCA,Logistic Regression,3,59.6923,0.8234,59.7 ± 0.8
+three dimensions,PCA,SVC,3,57.1631,1.0937,57.2 ± 1.1
+three dimensions,PCA,KNN,3,50.1369,0.9767,50.1 ± 1.0
+three dimensions,Kernel PCA,XGBoost,3,55.5246,2.5949,55.5 ± 2.6
+three dimensions,Kernel PCA,LightGBM,3,57.3492,2.4963,57.3 ± 2.5
+three dimensions,Kernel PCA,Random Forest,3,58.6923,2.0896,58.7 ± 2.1
+three dimensions,Kernel PCA,Logistic Regression,3,56.8015,1.0553,56.8 ± 1.1
+three dimensions,Kernel PCA,SVC,3,56.1769,1.4972,56.2 ± 1.5
+three dimensions,Kernel PCA,KNN,3,54.46,2.1561,54.5 ± 2.2
+three dimensions,FA,XGBoost,3,49.9169,2.8144,49.9 ± 2.8
+three dimensions,FA,LightGBM,3,52.6954,2.0577,52.7 ± 2.1
+three dimensions,FA,Random Forest,3,50.3969,1.5625,50.4 ± 1.6
+three dimensions,FA,Logistic Regression,3,57.3508,0.9072,57.4 ± 0.9
+three dimensions,FA,SVC,3,57.9123,0.5898,57.9 ± 0.6
+three dimensions,FA,KNN,3,54.0908,0.9715,54.1 ± 1.0
+three dimensions,LDA,XGBoost,1,73.8692,2.4847,73.9 ± 2.5
+three dimensions,LDA,LightGBM,1,76.0892,1.514,76.1 ± 1.5
+three dimensions,LDA,Random Forest,1,71.4477,2.9392,71.4 ± 2.9
+three dimensions,LDA,Logistic Regression,1,78.0585,1.1616,78.1 ± 1.2
+three dimensions,LDA,SVC,1,77.7846,0.953,77.8 ± 1.0
+three dimensions,LDA,KNN,1,75.7277,2.1036,75.7 ± 2.1
+three dimensions,MDI,XGBoost,3,72.6738,1.9275,72.7 ± 1.9
+three dimensions,MDI,LightGBM,3,74.2277,2.1565,74.2 ± 2.2
+three dimensions,MDI,Random Forest,3,73.9123,2.3157,73.9 ± 2.3
+three dimensions,MDI,Logistic Regression,3,76.0015,0.8069,76.0 ± 0.8
+three dimensions,MDI,SVC,3,75.0062,1.0521,75.0 ± 1.1
+three dimensions,MDI,KNN,3,73.88,1.7144,73.9 ± 1.7
+three dimensions,RFE-RF,XGBoost,3,71.4815,1.7776,71.5 ± 1.8
+three dimensions,RFE-RF,LightGBM,3,73.8185,1.1037,73.8 ± 1.1
+three dimensions,RFE-RF,Random Forest,3,74.2585,1.7725,74.3 ± 1.8
+three dimensions,RFE-RF,Logistic Regression,3,74.2662,0.881,74.3 ± 0.9
+three dimensions,RFE-RF,SVC,3,73.2015,0.7234,73.2 ± 0.7
+three dimensions,RFE-RF,KNN,3,71.6477,2.3664,71.6 ± 2.4
+three dimensions,RFE-LR,XGBoost,3,72.4785,0.7932,72.5 ± 0.8
+three dimensions,RFE-LR,LightGBM,3,74.8954,0.981,74.9 ± 1.0
+three dimensions,RFE-LR,Random Forest,3,72.9046,0.6495,72.9 ± 0.6
+three dimensions,RFE-LR,Logistic Regression,3,76.4431,0.6781,76.4 ± 0.7
+three dimensions,RFE-LR,SVC,3,74.7077,0.505,74.7 ± 0.5
+three dimensions,RFE-LR,KNN,3,78.5646,0.6727,78.6 ± 0.7

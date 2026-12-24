@@ -1,0 +1,27 @@
+
+Six classifiers on all 32 variables, mean and SD of ten repetitions of 10-fold cross-validation
+-----------------------------------------------------------------------------------------------
+                     accuracy mean  accuracy std  auc mean  auc std  sensitivity mean  sensitivity std  f1 mean  f1 std
+classifier                                                                                                             
+XGBoost                     72.317         1.687     0.795    0.011            68.596            2.091   72.070   1.704
+LightGBM                    72.643         1.756     0.792    0.012            68.769            1.599   72.385   1.748
+Random Forest               73.146         1.514     0.796    0.013            68.840            2.371   72.891   1.522
+Logistic Regression         78.777         0.586     0.845    0.008            74.564            1.180   78.565   0.636
+SVC                         74.848         0.943     0.830    0.006            71.500            1.583   74.622   0.917
+KNN                         65.725         1.911     0.704    0.019            51.045            2.622   64.701   2.042
+
+All 32 variables minus the 23 without bioimpedance, corrected 95 % interval
+---------------------------------------------------------------------------
+         classifier  measure   with  without  difference    low  high     p
+            XGBoost accuracy 72.317   69.500       2.817 -1.900 7.534 0.239
+            XGBoost      auc  0.795    0.769       0.025 -0.010 0.060 0.155
+           LightGBM accuracy 72.643   71.017       1.626 -2.955 6.208 0.483
+           LightGBM      auc  0.792    0.781       0.011 -0.022 0.045 0.502
+      Random Forest accuracy 73.146   73.537      -0.391 -4.730 3.948 0.859
+      Random Forest      auc  0.796    0.797      -0.001 -0.036 0.033 0.940
+Logistic Regression accuracy 78.777   78.458       0.318 -2.710 3.347 0.835
+Logistic Regression      auc  0.845    0.853      -0.008 -0.029 0.014 0.470
+                SVC accuracy 74.848   74.962      -0.114 -3.228 3.001 0.942
+                SVC      auc  0.830    0.829       0.000 -0.019 0.020 0.970
+                KNN accuracy 65.725   68.477      -2.752 -8.091 2.586 0.309
+                KNN      auc  0.704    0.743      -0.039 -0.088 0.009 0.108

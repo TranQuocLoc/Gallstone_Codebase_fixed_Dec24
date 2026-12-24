@@ -1,0 +1,2 @@
+First two components: 21.8 % and 20.2 % of the variance
+Mean absolute SHAP value: C-Reactive Protein (CRP) 1.05, Visceral Fat Area (VFA) 1.02, Total Fat Content (TFC) 0.80, Gender 0.80, Vitamin D 0.69, Aspartat Aminotransferaz (AST) 0.64, Diabetes Mellitus (DM) 0.51, Visceral Fat Rating (VFR) 0.45, Total Body Water (TBW) 0.43, Lean Mass (LM) (%) 0.42, Alanin Aminotransferaz (ALT) 0.38, Low Density Lipoprotein (LDL) 0.37

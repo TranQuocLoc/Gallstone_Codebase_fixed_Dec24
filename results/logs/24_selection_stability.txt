@@ -1,0 +1,63 @@
+
+Jaccard index between folds, mean over ten fold assignments
+-----------------------------------------------------------
+method  size  pairs  jaccard  lowest  highest  chance  in_every_fold  in_any_fold
+   MDI     3    450    0.793   0.500    1.000   0.058              2            9
+   MDI    10    450    0.599   0.333    1.000   0.192              3           22
+   MDI    20    450    0.748   0.538    1.000   0.458              5           26
+RFE-RF     3    450    0.692   0.500    1.000   0.058              2           10
+RFE-RF    10    450    0.575   0.250    0.818   0.192              2           22
+RFE-RF    20    450    0.744   0.600    0.905   0.458              5           26
+RFE-LR     3    450    0.990   0.500    1.000   0.058              2            4
+RFE-LR    10    450    0.620   0.333    1.000   0.192              5           26
+RFE-LR    20    450    0.742   0.481    1.000   0.458              8           31
+
+Number of the 100 training parts in which each variable is kept
+---------------------------------------------------------------
+                                    MDI, 3  MDI, 10  MDI, 20  RFE-RF, 3  RFE-RF, 10  RFE-RF, 20  RFE-LR, 3  RFE-LR, 10  RFE-LR, 20
+variable                                                                                                                          
+Hyperlipidemia                           0        0        0          0           0           0        100         100         100
+C-Reactive Protein (CRP)               100      100      100        100         100         100        100         100         100
+Vitamin D                              100      100      100        100         100         100         99         100         100
+Aspartat Aminotransferaz (AST)          76      100      100          3          99         100          1          84          99
+Coronary Artery Disease (CAD)            0        0        0          0           0           0          0           7          91
+Age                                      0        0       29          0           0          27          0           2          51
+Comorbidity                              0        0        0          0           0           0          0          15          59
+Gender                                   0        0        0          0           0           0          0          59         100
+Weight                                   0        0       14          0           0          24          0           5          49
+Body Mass Index (BMI)                    0        7       71          0          20          79          0           7          66
+Total Body Water (TBW)                   0       20       77          1          32          95          0          55          91
+Total Body Fat Ratio (TBFR) (%)          1       59       98          9          58          93          0           0          28
+Lean Mass (LM) (%)                       3       84       99         56          82          99          0          75         100
+Hypothyroidism                           0        0        0          0           0           0          0           2          21
+Diabetes Mellitus (DM)                   0        0        0          0           0           0          0          55          98
+Height                                   0        9       75          0           2          74          0           0          12
+Muscle Mass (MM)                         0        7       71          0           6          65          0           4          10
+Visceral Fat Rating (VFR)                0        0       31          0           0          20          0          27          87
+Body Protein Content (Protein) (%)       5       92      100         23          87         100          0           0           5
+Total Fat Content (TFC)                  0       27       93          0          16          77          0         100         100
+Total Cholesterol (TC)                   0        0       45          0           2          59          0           3          15
+Visceral Fat Area (VFA)                  0       19       85          0          22          84          0         100         100
+Visceral Muscle Area (VMA) (Kg)         13       95      100          4          88         100          0           0           1
+Glucose                                  0        2       64          0           4          56          0           0          12
+Triglyceride                             0        1       38          0           1          36          0           1          76
+High Density Lipoprotein (HDL)           1       52       98          0          42          92          0          49         100
+Low Density Lipoprotein (LDL)            0       13       76          0          16          82          0           3          91
+Alanin Aminotransferaz (ALT)             0        2       53          0           0          56          0          31          95
+Creatinine                               0       68       99          2          64          99          0           1          21
+Alkaline Phosphatase (ALP)               0       29       90          0          29          89          0           0           0
+Glomerular Filtration Rate (GFR)         0       60       99          0          68          99          0           1          28
+Hemoglobin (HGB)                         1       54       95          2          62          95          0          14          94
+MDI, 3 variables on the whole development set: Aspartat Aminotransferaz (AST), C-Reactive Protein (CRP), Vitamin D
+RFE-RF, 3 variables on the whole development set: Total Body Fat Ratio (TBFR) (%), C-Reactive Protein (CRP), Vitamin D
+RFE-LR, 3 variables on the whole development set: Hyperlipidemia, C-Reactive Protein (CRP), Vitamin D
+
+Accuracy (%) with the three variables kept by RFE-RF, mean over 100 folds
+-------------------------------------------------------------------------
+classifier
+XGBoost                71.5
+LightGBM               73.8
+Random Forest          74.3
+Logistic Regression    74.3
+SVC                    73.2
+KNN                    71.6

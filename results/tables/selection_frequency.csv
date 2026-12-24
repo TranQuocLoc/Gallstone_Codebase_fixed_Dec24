@@ -1,0 +1,33 @@
+variable,"MDI, 3","MDI, 3, development set","MDI, 10","MDI, 10, development set","MDI, 20","MDI, 20, development set","RFE-RF, 3","RFE-RF, 3, development set","RFE-RF, 10","RFE-RF, 10, development set","RFE-RF, 20","RFE-RF, 20, development set","RFE-LR, 3","RFE-LR, 3, development set","RFE-LR, 10","RFE-LR, 10, development set","RFE-LR, 20","RFE-LR, 20, development set"
+Age,0,False,0,False,29,False,0,False,0,False,27,False,0,False,2,False,51,False
+Gender,0,False,0,False,0,False,0,False,0,False,0,False,0,False,59,True,100,True
+Comorbidity,0,False,0,False,0,False,0,False,0,False,0,False,0,False,15,False,59,True
+Coronary Artery Disease (CAD),0,False,0,False,0,False,0,False,0,False,0,False,0,False,7,False,91,True
+Hypothyroidism,0,False,0,False,0,False,0,False,0,False,0,False,0,False,2,False,21,False
+Hyperlipidemia,0,False,0,False,0,False,0,False,0,False,0,False,100,True,100,True,100,True
+Diabetes Mellitus (DM),0,False,0,False,0,False,0,False,0,False,0,False,0,False,55,True,98,True
+Height,0,False,9,False,75,True,0,False,2,False,74,True,0,False,0,False,12,False
+Weight,0,False,0,False,14,False,0,False,0,False,24,True,0,False,5,False,49,True
+Body Mass Index (BMI),0,False,7,False,71,False,0,False,20,False,79,True,0,False,7,False,66,True
+Total Body Water (TBW),0,False,20,False,77,True,1,False,32,False,95,True,0,False,55,False,91,True
+Total Body Fat Ratio (TBFR) (%),1,False,59,True,98,True,9,True,58,True,93,True,0,False,0,False,28,False
+Lean Mass (LM) (%),3,False,84,True,99,True,56,False,82,True,99,True,0,False,75,True,100,True
+Body Protein Content (Protein) (%),5,False,92,True,100,True,23,False,87,True,100,True,0,False,0,False,5,False
+Visceral Fat Rating (VFR),0,False,0,False,31,False,0,False,0,False,20,False,0,False,27,True,87,True
+Muscle Mass (MM),0,False,7,False,71,True,0,False,6,False,65,True,0,False,4,False,10,False
+Total Fat Content (TFC),0,False,27,False,93,True,0,False,16,False,77,True,0,False,100,True,100,True
+Visceral Fat Area (VFA),0,False,19,False,85,True,0,False,22,False,84,False,0,False,100,True,100,True
+Visceral Muscle Area (VMA) (Kg),13,False,95,True,100,True,4,False,88,True,100,True,0,False,0,False,1,False
+Glucose,0,False,2,False,64,True,0,False,4,False,56,True,0,False,0,False,12,False
+Total Cholesterol (TC),0,False,0,False,45,True,0,False,2,False,59,True,0,False,3,False,15,False
+Low Density Lipoprotein (LDL),0,False,13,False,76,True,0,False,16,False,82,False,0,False,3,False,91,True
+High Density Lipoprotein (HDL),1,False,52,True,98,True,0,False,42,False,92,True,0,False,49,False,100,True
+Triglyceride,0,False,1,False,38,False,0,False,1,False,36,False,0,False,1,False,76,True
+Aspartat Aminotransferaz (AST),76,True,100,True,100,True,3,False,99,True,100,True,1,False,84,True,99,True
+Alanin Aminotransferaz (ALT),0,False,2,False,53,False,0,False,0,False,56,False,0,False,31,False,95,True
+Alkaline Phosphatase (ALP),0,False,29,False,90,True,0,False,29,False,89,True,0,False,0,False,0,False
+Creatinine,0,False,68,True,99,True,2,False,64,True,99,True,0,False,1,False,21,False
+Glomerular Filtration Rate (GFR),0,False,60,True,99,True,0,False,68,True,99,True,0,False,1,False,28,False
+C-Reactive Protein (CRP),100,True,100,True,100,True,100,True,100,True,100,True,100,True,100,True,100,True
+Hemoglobin (HGB),1,False,54,False,95,True,2,False,62,True,95,True,0,False,14,False,94,True
+Vitamin D,100,True,100,True,100,True,100,True,100,True,100,True,99,True,100,True,100,True

@@ -1,0 +1,13 @@
+variable,mean_abs_shap
+C-Reactive Protein (CRP),1.0454862834912162
+Visceral Fat Area (VFA),1.022803142045147
+Total Fat Content (TFC),0.8040629283965933
+Gender,0.8025194780488762
+Vitamin D,0.68690677094642
+Aspartat Aminotransferaz (AST),0.6420117455150199
+Diabetes Mellitus (DM),0.5098681582342379
+Visceral Fat Rating (VFR),0.44641177711026536
+Total Body Water (TBW),0.4335089218638719
+Lean Mass (LM) (%),0.42197858089087464
+Alanin Aminotransferaz (ALT),0.38197554331593503
+Low Density Lipoprotein (LDL),0.36709315398657727

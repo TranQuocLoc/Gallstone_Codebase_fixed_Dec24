@@ -1,0 +1,601 @@
+variables,treatment,fold_seed,fold,method,size,classifier,accuracy
+B (32),log,42,0,RFE-RF,3,XGBoost,61.538462
+B (32),log,42,0,RFE-RF,3,LightGBM,61.538462
+B (32),log,42,0,RFE-RF,3,Random Forest,61.538462
+B (32),log,42,0,RFE-RF,3,Logistic Regression,53.846154
+B (32),log,42,0,RFE-RF,3,SVC,57.692308
+B (32),log,42,0,RFE-RF,3,KNN,57.692308
+B (32),log,42,1,RFE-RF,3,XGBoost,69.230769
+B (32),log,42,1,RFE-RF,3,LightGBM,65.384615
+B (32),log,42,1,RFE-RF,3,Random Forest,61.538462
+B (32),log,42,1,RFE-RF,3,Logistic Regression,61.538462
+B (32),log,42,1,RFE-RF,3,SVC,61.538462
+B (32),log,42,1,RFE-RF,3,KNN,61.538462
+B (32),log,42,2,RFE-RF,3,XGBoost,80.0
+B (32),log,42,2,RFE-RF,3,LightGBM,80.0
+B (32),log,42,2,RFE-RF,3,Random Forest,72.0
+B (32),log,42,2,RFE-RF,3,Logistic Regression,76.0
+B (32),log,42,2,RFE-RF,3,SVC,80.0
+B (32),log,42,2,RFE-RF,3,KNN,80.0
+B (32),log,42,3,RFE-RF,3,XGBoost,72.0
+B (32),log,42,3,RFE-RF,3,LightGBM,80.0
+B (32),log,42,3,RFE-RF,3,Random Forest,76.0
+B (32),log,42,3,RFE-RF,3,Logistic Regression,84.0
+B (32),log,42,3,RFE-RF,3,SVC,80.0
+B (32),log,42,3,RFE-RF,3,KNN,80.0
+B (32),log,42,4,RFE-RF,3,XGBoost,76.0
+B (32),log,42,4,RFE-RF,3,LightGBM,76.0
+B (32),log,42,4,RFE-RF,3,Random Forest,76.0
+B (32),log,42,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,42,4,RFE-RF,3,SVC,80.0
+B (32),log,42,4,RFE-RF,3,KNN,76.0
+B (32),log,42,5,RFE-RF,3,XGBoost,56.0
+B (32),log,42,5,RFE-RF,3,LightGBM,68.0
+B (32),log,42,5,RFE-RF,3,Random Forest,64.0
+B (32),log,42,5,RFE-RF,3,Logistic Regression,76.0
+B (32),log,42,5,RFE-RF,3,SVC,76.0
+B (32),log,42,5,RFE-RF,3,KNN,68.0
+B (32),log,42,6,RFE-RF,3,XGBoost,72.0
+B (32),log,42,6,RFE-RF,3,LightGBM,68.0
+B (32),log,42,6,RFE-RF,3,Random Forest,68.0
+B (32),log,42,6,RFE-RF,3,Logistic Regression,68.0
+B (32),log,42,6,RFE-RF,3,SVC,60.0
+B (32),log,42,6,RFE-RF,3,KNN,68.0
+B (32),log,42,7,RFE-RF,3,XGBoost,84.0
+B (32),log,42,7,RFE-RF,3,LightGBM,88.0
+B (32),log,42,7,RFE-RF,3,Random Forest,84.0
+B (32),log,42,7,RFE-RF,3,Logistic Regression,88.0
+B (32),log,42,7,RFE-RF,3,SVC,84.0
+B (32),log,42,7,RFE-RF,3,KNN,80.0
+B (32),log,42,8,RFE-RF,3,XGBoost,68.0
+B (32),log,42,8,RFE-RF,3,LightGBM,68.0
+B (32),log,42,8,RFE-RF,3,Random Forest,60.0
+B (32),log,42,8,RFE-RF,3,Logistic Regression,64.0
+B (32),log,42,8,RFE-RF,3,SVC,72.0
+B (32),log,42,8,RFE-RF,3,KNN,68.0
+B (32),log,42,9,RFE-RF,3,XGBoost,80.0
+B (32),log,42,9,RFE-RF,3,LightGBM,92.0
+B (32),log,42,9,RFE-RF,3,Random Forest,84.0
+B (32),log,42,9,RFE-RF,3,Logistic Regression,88.0
+B (32),log,42,9,RFE-RF,3,SVC,88.0
+B (32),log,42,9,RFE-RF,3,KNN,76.0
+B (32),log,1,0,RFE-RF,3,XGBoost,73.076923
+B (32),log,1,0,RFE-RF,3,LightGBM,76.923077
+B (32),log,1,0,RFE-RF,3,Random Forest,76.923077
+B (32),log,1,0,RFE-RF,3,Logistic Regression,76.923077
+B (32),log,1,0,RFE-RF,3,SVC,69.230769
+B (32),log,1,0,RFE-RF,3,KNN,76.923077
+B (32),log,1,1,RFE-RF,3,XGBoost,65.384615
+B (32),log,1,1,RFE-RF,3,LightGBM,69.230769
+B (32),log,1,1,RFE-RF,3,Random Forest,65.384615
+B (32),log,1,1,RFE-RF,3,Logistic Regression,69.230769
+B (32),log,1,1,RFE-RF,3,SVC,69.230769
+B (32),log,1,1,RFE-RF,3,KNN,57.692308
+B (32),log,1,2,RFE-RF,3,XGBoost,84.0
+B (32),log,1,2,RFE-RF,3,LightGBM,84.0
+B (32),log,1,2,RFE-RF,3,Random Forest,84.0
+B (32),log,1,2,RFE-RF,3,Logistic Regression,76.0
+B (32),log,1,2,RFE-RF,3,SVC,80.0
+B (32),log,1,2,RFE-RF,3,KNN,76.0
+B (32),log,1,3,RFE-RF,3,XGBoost,68.0
+B (32),log,1,3,RFE-RF,3,LightGBM,68.0
+B (32),log,1,3,RFE-RF,3,Random Forest,68.0
+B (32),log,1,3,RFE-RF,3,Logistic Regression,72.0
+B (32),log,1,3,RFE-RF,3,SVC,68.0
+B (32),log,1,3,RFE-RF,3,KNN,64.0
+B (32),log,1,4,RFE-RF,3,XGBoost,72.0
+B (32),log,1,4,RFE-RF,3,LightGBM,80.0
+B (32),log,1,4,RFE-RF,3,Random Forest,80.0
+B (32),log,1,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,1,4,RFE-RF,3,SVC,84.0
+B (32),log,1,4,RFE-RF,3,KNN,80.0
+B (32),log,1,5,RFE-RF,3,XGBoost,76.0
+B (32),log,1,5,RFE-RF,3,LightGBM,84.0
+B (32),log,1,5,RFE-RF,3,Random Forest,80.0
+B (32),log,1,5,RFE-RF,3,Logistic Regression,80.0
+B (32),log,1,5,RFE-RF,3,SVC,84.0
+B (32),log,1,5,RFE-RF,3,KNN,88.0
+B (32),log,1,6,RFE-RF,3,XGBoost,56.0
+B (32),log,1,6,RFE-RF,3,LightGBM,80.0
+B (32),log,1,6,RFE-RF,3,Random Forest,72.0
+B (32),log,1,6,RFE-RF,3,Logistic Regression,72.0
+B (32),log,1,6,RFE-RF,3,SVC,72.0
+B (32),log,1,6,RFE-RF,3,KNN,80.0
+B (32),log,1,7,RFE-RF,3,XGBoost,64.0
+B (32),log,1,7,RFE-RF,3,LightGBM,64.0
+B (32),log,1,7,RFE-RF,3,Random Forest,64.0
+B (32),log,1,7,RFE-RF,3,Logistic Regression,68.0
+B (32),log,1,7,RFE-RF,3,SVC,68.0
+B (32),log,1,7,RFE-RF,3,KNN,72.0
+B (32),log,1,8,RFE-RF,3,XGBoost,68.0
+B (32),log,1,8,RFE-RF,3,LightGBM,72.0
+B (32),log,1,8,RFE-RF,3,Random Forest,72.0
+B (32),log,1,8,RFE-RF,3,Logistic Regression,80.0
+B (32),log,1,8,RFE-RF,3,SVC,68.0
+B (32),log,1,8,RFE-RF,3,KNN,64.0
+B (32),log,1,9,RFE-RF,3,XGBoost,68.0
+B (32),log,1,9,RFE-RF,3,LightGBM,72.0
+B (32),log,1,9,RFE-RF,3,Random Forest,76.0
+B (32),log,1,9,RFE-RF,3,Logistic Regression,76.0
+B (32),log,1,9,RFE-RF,3,SVC,72.0
+B (32),log,1,9,RFE-RF,3,KNN,64.0
+B (32),log,2,0,RFE-RF,3,XGBoost,65.384615
+B (32),log,2,0,RFE-RF,3,LightGBM,84.615385
+B (32),log,2,0,RFE-RF,3,Random Forest,76.923077
+B (32),log,2,0,RFE-RF,3,Logistic Regression,69.230769
+B (32),log,2,0,RFE-RF,3,SVC,69.230769
+B (32),log,2,0,RFE-RF,3,KNN,53.846154
+B (32),log,2,1,RFE-RF,3,XGBoost,73.076923
+B (32),log,2,1,RFE-RF,3,LightGBM,69.230769
+B (32),log,2,1,RFE-RF,3,Random Forest,65.384615
+B (32),log,2,1,RFE-RF,3,Logistic Regression,69.230769
+B (32),log,2,1,RFE-RF,3,SVC,65.384615
+B (32),log,2,1,RFE-RF,3,KNN,80.769231
+B (32),log,2,2,RFE-RF,3,XGBoost,68.0
+B (32),log,2,2,RFE-RF,3,LightGBM,76.0
+B (32),log,2,2,RFE-RF,3,Random Forest,76.0
+B (32),log,2,2,RFE-RF,3,Logistic Regression,80.0
+B (32),log,2,2,RFE-RF,3,SVC,80.0
+B (32),log,2,2,RFE-RF,3,KNN,80.0
+B (32),log,2,3,RFE-RF,3,XGBoost,68.0
+B (32),log,2,3,RFE-RF,3,LightGBM,64.0
+B (32),log,2,3,RFE-RF,3,Random Forest,72.0
+B (32),log,2,3,RFE-RF,3,Logistic Regression,68.0
+B (32),log,2,3,RFE-RF,3,SVC,72.0
+B (32),log,2,3,RFE-RF,3,KNN,68.0
+B (32),log,2,4,RFE-RF,3,XGBoost,80.0
+B (32),log,2,4,RFE-RF,3,LightGBM,76.0
+B (32),log,2,4,RFE-RF,3,Random Forest,76.0
+B (32),log,2,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,2,4,RFE-RF,3,SVC,76.0
+B (32),log,2,4,RFE-RF,3,KNN,72.0
+B (32),log,2,5,RFE-RF,3,XGBoost,68.0
+B (32),log,2,5,RFE-RF,3,LightGBM,72.0
+B (32),log,2,5,RFE-RF,3,Random Forest,72.0
+B (32),log,2,5,RFE-RF,3,Logistic Regression,60.0
+B (32),log,2,5,RFE-RF,3,SVC,68.0
+B (32),log,2,5,RFE-RF,3,KNN,64.0
+B (32),log,2,6,RFE-RF,3,XGBoost,72.0
+B (32),log,2,6,RFE-RF,3,LightGBM,68.0
+B (32),log,2,6,RFE-RF,3,Random Forest,76.0
+B (32),log,2,6,RFE-RF,3,Logistic Regression,80.0
+B (32),log,2,6,RFE-RF,3,SVC,76.0
+B (32),log,2,6,RFE-RF,3,KNN,64.0
+B (32),log,2,7,RFE-RF,3,XGBoost,72.0
+B (32),log,2,7,RFE-RF,3,LightGBM,72.0
+B (32),log,2,7,RFE-RF,3,Random Forest,72.0
+B (32),log,2,7,RFE-RF,3,Logistic Regression,76.0
+B (32),log,2,7,RFE-RF,3,SVC,68.0
+B (32),log,2,7,RFE-RF,3,KNN,76.0
+B (32),log,2,8,RFE-RF,3,XGBoost,80.0
+B (32),log,2,8,RFE-RF,3,LightGBM,76.0
+B (32),log,2,8,RFE-RF,3,Random Forest,76.0
+B (32),log,2,8,RFE-RF,3,Logistic Regression,68.0
+B (32),log,2,8,RFE-RF,3,SVC,72.0
+B (32),log,2,8,RFE-RF,3,KNN,68.0
+B (32),log,2,9,RFE-RF,3,XGBoost,72.0
+B (32),log,2,9,RFE-RF,3,LightGBM,84.0
+B (32),log,2,9,RFE-RF,3,Random Forest,80.0
+B (32),log,2,9,RFE-RF,3,Logistic Regression,72.0
+B (32),log,2,9,RFE-RF,3,SVC,84.0
+B (32),log,2,9,RFE-RF,3,KNN,68.0
+B (32),log,3,0,RFE-RF,3,XGBoost,69.230769
+B (32),log,3,0,RFE-RF,3,LightGBM,65.384615
+B (32),log,3,0,RFE-RF,3,Random Forest,69.230769
+B (32),log,3,0,RFE-RF,3,Logistic Regression,76.923077
+B (32),log,3,0,RFE-RF,3,SVC,73.076923
+B (32),log,3,0,RFE-RF,3,KNN,73.076923
+B (32),log,3,1,RFE-RF,3,XGBoost,76.923077
+B (32),log,3,1,RFE-RF,3,LightGBM,73.076923
+B (32),log,3,1,RFE-RF,3,Random Forest,80.769231
+B (32),log,3,1,RFE-RF,3,Logistic Regression,73.076923
+B (32),log,3,1,RFE-RF,3,SVC,73.076923
+B (32),log,3,1,RFE-RF,3,KNN,76.923077
+B (32),log,3,2,RFE-RF,3,XGBoost,80.0
+B (32),log,3,2,RFE-RF,3,LightGBM,76.0
+B (32),log,3,2,RFE-RF,3,Random Forest,84.0
+B (32),log,3,2,RFE-RF,3,Logistic Regression,80.0
+B (32),log,3,2,RFE-RF,3,SVC,72.0
+B (32),log,3,2,RFE-RF,3,KNN,80.0
+B (32),log,3,3,RFE-RF,3,XGBoost,80.0
+B (32),log,3,3,RFE-RF,3,LightGBM,84.0
+B (32),log,3,3,RFE-RF,3,Random Forest,80.0
+B (32),log,3,3,RFE-RF,3,Logistic Regression,72.0
+B (32),log,3,3,RFE-RF,3,SVC,76.0
+B (32),log,3,3,RFE-RF,3,KNN,88.0
+B (32),log,3,4,RFE-RF,3,XGBoost,84.0
+B (32),log,3,4,RFE-RF,3,LightGBM,76.0
+B (32),log,3,4,RFE-RF,3,Random Forest,88.0
+B (32),log,3,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,3,4,RFE-RF,3,SVC,80.0
+B (32),log,3,4,RFE-RF,3,KNN,84.0
+B (32),log,3,5,RFE-RF,3,XGBoost,72.0
+B (32),log,3,5,RFE-RF,3,LightGBM,72.0
+B (32),log,3,5,RFE-RF,3,Random Forest,72.0
+B (32),log,3,5,RFE-RF,3,Logistic Regression,60.0
+B (32),log,3,5,RFE-RF,3,SVC,56.0
+B (32),log,3,5,RFE-RF,3,KNN,72.0
+B (32),log,3,6,RFE-RF,3,XGBoost,80.0
+B (32),log,3,6,RFE-RF,3,LightGBM,80.0
+B (32),log,3,6,RFE-RF,3,Random Forest,76.0
+B (32),log,3,6,RFE-RF,3,Logistic Regression,76.0
+B (32),log,3,6,RFE-RF,3,SVC,80.0
+B (32),log,3,6,RFE-RF,3,KNN,84.0
+B (32),log,3,7,RFE-RF,3,XGBoost,68.0
+B (32),log,3,7,RFE-RF,3,LightGBM,76.0
+B (32),log,3,7,RFE-RF,3,Random Forest,80.0
+B (32),log,3,7,RFE-RF,3,Logistic Regression,80.0
+B (32),log,3,7,RFE-RF,3,SVC,76.0
+B (32),log,3,7,RFE-RF,3,KNN,68.0
+B (32),log,3,8,RFE-RF,3,XGBoost,76.0
+B (32),log,3,8,RFE-RF,3,LightGBM,72.0
+B (32),log,3,8,RFE-RF,3,Random Forest,76.0
+B (32),log,3,8,RFE-RF,3,Logistic Regression,76.0
+B (32),log,3,8,RFE-RF,3,SVC,76.0
+B (32),log,3,8,RFE-RF,3,KNN,68.0
+B (32),log,3,9,RFE-RF,3,XGBoost,60.0
+B (32),log,3,9,RFE-RF,3,LightGBM,68.0
+B (32),log,3,9,RFE-RF,3,Random Forest,68.0
+B (32),log,3,9,RFE-RF,3,Logistic Regression,68.0
+B (32),log,3,9,RFE-RF,3,SVC,68.0
+B (32),log,3,9,RFE-RF,3,KNN,64.0
+B (32),log,4,0,RFE-RF,3,XGBoost,76.923077
+B (32),log,4,0,RFE-RF,3,LightGBM,88.461538
+B (32),log,4,0,RFE-RF,3,Random Forest,88.461538
+B (32),log,4,0,RFE-RF,3,Logistic Regression,84.615385
+B (32),log,4,0,RFE-RF,3,SVC,84.615385
+B (32),log,4,0,RFE-RF,3,KNN,80.769231
+B (32),log,4,1,RFE-RF,3,XGBoost,65.384615
+B (32),log,4,1,RFE-RF,3,LightGBM,53.846154
+B (32),log,4,1,RFE-RF,3,Random Forest,57.692308
+B (32),log,4,1,RFE-RF,3,Logistic Regression,50.0
+B (32),log,4,1,RFE-RF,3,SVC,53.846154
+B (32),log,4,1,RFE-RF,3,KNN,61.538462
+B (32),log,4,2,RFE-RF,3,XGBoost,68.0
+B (32),log,4,2,RFE-RF,3,LightGBM,76.0
+B (32),log,4,2,RFE-RF,3,Random Forest,72.0
+B (32),log,4,2,RFE-RF,3,Logistic Regression,76.0
+B (32),log,4,2,RFE-RF,3,SVC,76.0
+B (32),log,4,2,RFE-RF,3,KNN,76.0
+B (32),log,4,3,RFE-RF,3,XGBoost,60.0
+B (32),log,4,3,RFE-RF,3,LightGBM,64.0
+B (32),log,4,3,RFE-RF,3,Random Forest,68.0
+B (32),log,4,3,RFE-RF,3,Logistic Regression,68.0
+B (32),log,4,3,RFE-RF,3,SVC,68.0
+B (32),log,4,3,RFE-RF,3,KNN,64.0
+B (32),log,4,4,RFE-RF,3,XGBoost,84.0
+B (32),log,4,4,RFE-RF,3,LightGBM,84.0
+B (32),log,4,4,RFE-RF,3,Random Forest,88.0
+B (32),log,4,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,4,4,RFE-RF,3,SVC,80.0
+B (32),log,4,4,RFE-RF,3,KNN,84.0
+B (32),log,4,5,RFE-RF,3,XGBoost,72.0
+B (32),log,4,5,RFE-RF,3,LightGBM,72.0
+B (32),log,4,5,RFE-RF,3,Random Forest,76.0
+B (32),log,4,5,RFE-RF,3,Logistic Regression,68.0
+B (32),log,4,5,RFE-RF,3,SVC,68.0
+B (32),log,4,5,RFE-RF,3,KNN,68.0
+B (32),log,4,6,RFE-RF,3,XGBoost,68.0
+B (32),log,4,6,RFE-RF,3,LightGBM,64.0
+B (32),log,4,6,RFE-RF,3,Random Forest,60.0
+B (32),log,4,6,RFE-RF,3,Logistic Regression,68.0
+B (32),log,4,6,RFE-RF,3,SVC,72.0
+B (32),log,4,6,RFE-RF,3,KNN,68.0
+B (32),log,4,7,RFE-RF,3,XGBoost,72.0
+B (32),log,4,7,RFE-RF,3,LightGBM,96.0
+B (32),log,4,7,RFE-RF,3,Random Forest,88.0
+B (32),log,4,7,RFE-RF,3,Logistic Regression,92.0
+B (32),log,4,7,RFE-RF,3,SVC,88.0
+B (32),log,4,7,RFE-RF,3,KNN,84.0
+B (32),log,4,8,RFE-RF,3,XGBoost,80.0
+B (32),log,4,8,RFE-RF,3,LightGBM,76.0
+B (32),log,4,8,RFE-RF,3,Random Forest,72.0
+B (32),log,4,8,RFE-RF,3,Logistic Regression,88.0
+B (32),log,4,8,RFE-RF,3,SVC,84.0
+B (32),log,4,8,RFE-RF,3,KNN,72.0
+B (32),log,4,9,RFE-RF,3,XGBoost,60.0
+B (32),log,4,9,RFE-RF,3,LightGBM,68.0
+B (32),log,4,9,RFE-RF,3,Random Forest,72.0
+B (32),log,4,9,RFE-RF,3,Logistic Regression,76.0
+B (32),log,4,9,RFE-RF,3,SVC,72.0
+B (32),log,4,9,RFE-RF,3,KNN,76.0
+B (32),log,5,0,RFE-RF,3,XGBoost,65.384615
+B (32),log,5,0,RFE-RF,3,LightGBM,73.076923
+B (32),log,5,0,RFE-RF,3,Random Forest,65.384615
+B (32),log,5,0,RFE-RF,3,Logistic Regression,76.923077
+B (32),log,5,0,RFE-RF,3,SVC,61.538462
+B (32),log,5,0,RFE-RF,3,KNN,65.384615
+B (32),log,5,1,RFE-RF,3,XGBoost,61.538462
+B (32),log,5,1,RFE-RF,3,LightGBM,69.230769
+B (32),log,5,1,RFE-RF,3,Random Forest,76.923077
+B (32),log,5,1,RFE-RF,3,Logistic Regression,73.076923
+B (32),log,5,1,RFE-RF,3,SVC,76.923077
+B (32),log,5,1,RFE-RF,3,KNN,73.076923
+B (32),log,5,2,RFE-RF,3,XGBoost,72.0
+B (32),log,5,2,RFE-RF,3,LightGBM,72.0
+B (32),log,5,2,RFE-RF,3,Random Forest,76.0
+B (32),log,5,2,RFE-RF,3,Logistic Regression,64.0
+B (32),log,5,2,RFE-RF,3,SVC,68.0
+B (32),log,5,2,RFE-RF,3,KNN,80.0
+B (32),log,5,3,RFE-RF,3,XGBoost,68.0
+B (32),log,5,3,RFE-RF,3,LightGBM,76.0
+B (32),log,5,3,RFE-RF,3,Random Forest,76.0
+B (32),log,5,3,RFE-RF,3,Logistic Regression,76.0
+B (32),log,5,3,RFE-RF,3,SVC,76.0
+B (32),log,5,3,RFE-RF,3,KNN,80.0
+B (32),log,5,4,RFE-RF,3,XGBoost,76.0
+B (32),log,5,4,RFE-RF,3,LightGBM,72.0
+B (32),log,5,4,RFE-RF,3,Random Forest,68.0
+B (32),log,5,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,5,4,RFE-RF,3,SVC,80.0
+B (32),log,5,4,RFE-RF,3,KNN,72.0
+B (32),log,5,5,RFE-RF,3,XGBoost,64.0
+B (32),log,5,5,RFE-RF,3,LightGBM,68.0
+B (32),log,5,5,RFE-RF,3,Random Forest,60.0
+B (32),log,5,5,RFE-RF,3,Logistic Regression,60.0
+B (32),log,5,5,RFE-RF,3,SVC,64.0
+B (32),log,5,5,RFE-RF,3,KNN,60.0
+B (32),log,5,6,RFE-RF,3,XGBoost,76.0
+B (32),log,5,6,RFE-RF,3,LightGBM,80.0
+B (32),log,5,6,RFE-RF,3,Random Forest,84.0
+B (32),log,5,6,RFE-RF,3,Logistic Regression,84.0
+B (32),log,5,6,RFE-RF,3,SVC,84.0
+B (32),log,5,6,RFE-RF,3,KNN,80.0
+B (32),log,5,7,RFE-RF,3,XGBoost,76.0
+B (32),log,5,7,RFE-RF,3,LightGBM,80.0
+B (32),log,5,7,RFE-RF,3,Random Forest,84.0
+B (32),log,5,7,RFE-RF,3,Logistic Regression,84.0
+B (32),log,5,7,RFE-RF,3,SVC,80.0
+B (32),log,5,7,RFE-RF,3,KNN,88.0
+B (32),log,5,8,RFE-RF,3,XGBoost,76.0
+B (32),log,5,8,RFE-RF,3,LightGBM,76.0
+B (32),log,5,8,RFE-RF,3,Random Forest,80.0
+B (32),log,5,8,RFE-RF,3,Logistic Regression,72.0
+B (32),log,5,8,RFE-RF,3,SVC,72.0
+B (32),log,5,8,RFE-RF,3,KNN,76.0
+B (32),log,5,9,RFE-RF,3,XGBoost,60.0
+B (32),log,5,9,RFE-RF,3,LightGBM,76.0
+B (32),log,5,9,RFE-RF,3,Random Forest,72.0
+B (32),log,5,9,RFE-RF,3,Logistic Regression,68.0
+B (32),log,5,9,RFE-RF,3,SVC,68.0
+B (32),log,5,9,RFE-RF,3,KNN,68.0
+B (32),log,6,0,RFE-RF,3,XGBoost,73.076923
+B (32),log,6,0,RFE-RF,3,LightGBM,73.076923
+B (32),log,6,0,RFE-RF,3,Random Forest,76.923077
+B (32),log,6,0,RFE-RF,3,Logistic Regression,69.230769
+B (32),log,6,0,RFE-RF,3,SVC,61.538462
+B (32),log,6,0,RFE-RF,3,KNN,73.076923
+B (32),log,6,1,RFE-RF,3,XGBoost,65.384615
+B (32),log,6,1,RFE-RF,3,LightGBM,76.923077
+B (32),log,6,1,RFE-RF,3,Random Forest,73.076923
+B (32),log,6,1,RFE-RF,3,Logistic Regression,76.923077
+B (32),log,6,1,RFE-RF,3,SVC,76.923077
+B (32),log,6,1,RFE-RF,3,KNN,61.538462
+B (32),log,6,2,RFE-RF,3,XGBoost,68.0
+B (32),log,6,2,RFE-RF,3,LightGBM,72.0
+B (32),log,6,2,RFE-RF,3,Random Forest,76.0
+B (32),log,6,2,RFE-RF,3,Logistic Regression,72.0
+B (32),log,6,2,RFE-RF,3,SVC,68.0
+B (32),log,6,2,RFE-RF,3,KNN,76.0
+B (32),log,6,3,RFE-RF,3,XGBoost,76.0
+B (32),log,6,3,RFE-RF,3,LightGBM,72.0
+B (32),log,6,3,RFE-RF,3,Random Forest,76.0
+B (32),log,6,3,RFE-RF,3,Logistic Regression,72.0
+B (32),log,6,3,RFE-RF,3,SVC,76.0
+B (32),log,6,3,RFE-RF,3,KNN,68.0
+B (32),log,6,4,RFE-RF,3,XGBoost,92.0
+B (32),log,6,4,RFE-RF,3,LightGBM,92.0
+B (32),log,6,4,RFE-RF,3,Random Forest,88.0
+B (32),log,6,4,RFE-RF,3,Logistic Regression,96.0
+B (32),log,6,4,RFE-RF,3,SVC,96.0
+B (32),log,6,4,RFE-RF,3,KNN,84.0
+B (32),log,6,5,RFE-RF,3,XGBoost,52.0
+B (32),log,6,5,RFE-RF,3,LightGBM,60.0
+B (32),log,6,5,RFE-RF,3,Random Forest,64.0
+B (32),log,6,5,RFE-RF,3,Logistic Regression,60.0
+B (32),log,6,5,RFE-RF,3,SVC,56.0
+B (32),log,6,5,RFE-RF,3,KNN,60.0
+B (32),log,6,6,RFE-RF,3,XGBoost,68.0
+B (32),log,6,6,RFE-RF,3,LightGBM,72.0
+B (32),log,6,6,RFE-RF,3,Random Forest,68.0
+B (32),log,6,6,RFE-RF,3,Logistic Regression,84.0
+B (32),log,6,6,RFE-RF,3,SVC,80.0
+B (32),log,6,6,RFE-RF,3,KNN,72.0
+B (32),log,6,7,RFE-RF,3,XGBoost,72.0
+B (32),log,6,7,RFE-RF,3,LightGBM,76.0
+B (32),log,6,7,RFE-RF,3,Random Forest,76.0
+B (32),log,6,7,RFE-RF,3,Logistic Regression,60.0
+B (32),log,6,7,RFE-RF,3,SVC,60.0
+B (32),log,6,7,RFE-RF,3,KNN,72.0
+B (32),log,6,8,RFE-RF,3,XGBoost,72.0
+B (32),log,6,8,RFE-RF,3,LightGBM,68.0
+B (32),log,6,8,RFE-RF,3,Random Forest,68.0
+B (32),log,6,8,RFE-RF,3,Logistic Regression,72.0
+B (32),log,6,8,RFE-RF,3,SVC,72.0
+B (32),log,6,8,RFE-RF,3,KNN,72.0
+B (32),log,6,9,RFE-RF,3,XGBoost,76.0
+B (32),log,6,9,RFE-RF,3,LightGBM,68.0
+B (32),log,6,9,RFE-RF,3,Random Forest,80.0
+B (32),log,6,9,RFE-RF,3,Logistic Regression,80.0
+B (32),log,6,9,RFE-RF,3,SVC,76.0
+B (32),log,6,9,RFE-RF,3,KNN,68.0
+B (32),log,7,0,RFE-RF,3,XGBoost,69.230769
+B (32),log,7,0,RFE-RF,3,LightGBM,69.230769
+B (32),log,7,0,RFE-RF,3,Random Forest,69.230769
+B (32),log,7,0,RFE-RF,3,Logistic Regression,61.538462
+B (32),log,7,0,RFE-RF,3,SVC,65.384615
+B (32),log,7,0,RFE-RF,3,KNN,65.384615
+B (32),log,7,1,RFE-RF,3,XGBoost,80.769231
+B (32),log,7,1,RFE-RF,3,LightGBM,84.615385
+B (32),log,7,1,RFE-RF,3,Random Forest,88.461538
+B (32),log,7,1,RFE-RF,3,Logistic Regression,92.307692
+B (32),log,7,1,RFE-RF,3,SVC,84.615385
+B (32),log,7,1,RFE-RF,3,KNN,84.615385
+B (32),log,7,2,RFE-RF,3,XGBoost,68.0
+B (32),log,7,2,RFE-RF,3,LightGBM,68.0
+B (32),log,7,2,RFE-RF,3,Random Forest,60.0
+B (32),log,7,2,RFE-RF,3,Logistic Regression,76.0
+B (32),log,7,2,RFE-RF,3,SVC,80.0
+B (32),log,7,2,RFE-RF,3,KNN,56.0
+B (32),log,7,3,RFE-RF,3,XGBoost,64.0
+B (32),log,7,3,RFE-RF,3,LightGBM,68.0
+B (32),log,7,3,RFE-RF,3,Random Forest,72.0
+B (32),log,7,3,RFE-RF,3,Logistic Regression,76.0
+B (32),log,7,3,RFE-RF,3,SVC,76.0
+B (32),log,7,3,RFE-RF,3,KNN,68.0
+B (32),log,7,4,RFE-RF,3,XGBoost,80.0
+B (32),log,7,4,RFE-RF,3,LightGBM,80.0
+B (32),log,7,4,RFE-RF,3,Random Forest,84.0
+B (32),log,7,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,7,4,RFE-RF,3,SVC,76.0
+B (32),log,7,4,RFE-RF,3,KNN,80.0
+B (32),log,7,5,RFE-RF,3,XGBoost,76.0
+B (32),log,7,5,RFE-RF,3,LightGBM,68.0
+B (32),log,7,5,RFE-RF,3,Random Forest,76.0
+B (32),log,7,5,RFE-RF,3,Logistic Regression,76.0
+B (32),log,7,5,RFE-RF,3,SVC,76.0
+B (32),log,7,5,RFE-RF,3,KNN,72.0
+B (32),log,7,6,RFE-RF,3,XGBoost,64.0
+B (32),log,7,6,RFE-RF,3,LightGBM,76.0
+B (32),log,7,6,RFE-RF,3,Random Forest,68.0
+B (32),log,7,6,RFE-RF,3,Logistic Regression,76.0
+B (32),log,7,6,RFE-RF,3,SVC,72.0
+B (32),log,7,6,RFE-RF,3,KNN,64.0
+B (32),log,7,7,RFE-RF,3,XGBoost,60.0
+B (32),log,7,7,RFE-RF,3,LightGBM,68.0
+B (32),log,7,7,RFE-RF,3,Random Forest,76.0
+B (32),log,7,7,RFE-RF,3,Logistic Regression,64.0
+B (32),log,7,7,RFE-RF,3,SVC,60.0
+B (32),log,7,7,RFE-RF,3,KNN,64.0
+B (32),log,7,8,RFE-RF,3,XGBoost,68.0
+B (32),log,7,8,RFE-RF,3,LightGBM,72.0
+B (32),log,7,8,RFE-RF,3,Random Forest,68.0
+B (32),log,7,8,RFE-RF,3,Logistic Regression,72.0
+B (32),log,7,8,RFE-RF,3,SVC,72.0
+B (32),log,7,8,RFE-RF,3,KNN,64.0
+B (32),log,7,9,RFE-RF,3,XGBoost,72.0
+B (32),log,7,9,RFE-RF,3,LightGBM,64.0
+B (32),log,7,9,RFE-RF,3,Random Forest,68.0
+B (32),log,7,9,RFE-RF,3,Logistic Regression,68.0
+B (32),log,7,9,RFE-RF,3,SVC,60.0
+B (32),log,7,9,RFE-RF,3,KNN,60.0
+B (32),log,8,0,RFE-RF,3,XGBoost,73.076923
+B (32),log,8,0,RFE-RF,3,LightGBM,76.923077
+B (32),log,8,0,RFE-RF,3,Random Forest,76.923077
+B (32),log,8,0,RFE-RF,3,Logistic Regression,84.615385
+B (32),log,8,0,RFE-RF,3,SVC,88.461538
+B (32),log,8,0,RFE-RF,3,KNN,73.076923
+B (32),log,8,1,RFE-RF,3,XGBoost,65.384615
+B (32),log,8,1,RFE-RF,3,LightGBM,69.230769
+B (32),log,8,1,RFE-RF,3,Random Forest,69.230769
+B (32),log,8,1,RFE-RF,3,Logistic Regression,69.230769
+B (32),log,8,1,RFE-RF,3,SVC,69.230769
+B (32),log,8,1,RFE-RF,3,KNN,73.076923
+B (32),log,8,2,RFE-RF,3,XGBoost,60.0
+B (32),log,8,2,RFE-RF,3,LightGBM,76.0
+B (32),log,8,2,RFE-RF,3,Random Forest,80.0
+B (32),log,8,2,RFE-RF,3,Logistic Regression,72.0
+B (32),log,8,2,RFE-RF,3,SVC,76.0
+B (32),log,8,2,RFE-RF,3,KNN,76.0
+B (32),log,8,3,RFE-RF,3,XGBoost,92.0
+B (32),log,8,3,RFE-RF,3,LightGBM,88.0
+B (32),log,8,3,RFE-RF,3,Random Forest,88.0
+B (32),log,8,3,RFE-RF,3,Logistic Regression,92.0
+B (32),log,8,3,RFE-RF,3,SVC,80.0
+B (32),log,8,3,RFE-RF,3,KNN,84.0
+B (32),log,8,4,RFE-RF,3,XGBoost,72.0
+B (32),log,8,4,RFE-RF,3,LightGBM,72.0
+B (32),log,8,4,RFE-RF,3,Random Forest,68.0
+B (32),log,8,4,RFE-RF,3,Logistic Regression,80.0
+B (32),log,8,4,RFE-RF,3,SVC,80.0
+B (32),log,8,4,RFE-RF,3,KNN,72.0
+B (32),log,8,5,RFE-RF,3,XGBoost,84.0
+B (32),log,8,5,RFE-RF,3,LightGBM,76.0
+B (32),log,8,5,RFE-RF,3,Random Forest,80.0
+B (32),log,8,5,RFE-RF,3,Logistic Regression,68.0
+B (32),log,8,5,RFE-RF,3,SVC,68.0
+B (32),log,8,5,RFE-RF,3,KNN,76.0
+B (32),log,8,6,RFE-RF,3,XGBoost,68.0
+B (32),log,8,6,RFE-RF,3,LightGBM,64.0
+B (32),log,8,6,RFE-RF,3,Random Forest,72.0
+B (32),log,8,6,RFE-RF,3,Logistic Regression,68.0
+B (32),log,8,6,RFE-RF,3,SVC,60.0
+B (32),log,8,6,RFE-RF,3,KNN,60.0
+B (32),log,8,7,RFE-RF,3,XGBoost,68.0
+B (32),log,8,7,RFE-RF,3,LightGBM,72.0
+B (32),log,8,7,RFE-RF,3,Random Forest,72.0
+B (32),log,8,7,RFE-RF,3,Logistic Regression,80.0
+B (32),log,8,7,RFE-RF,3,SVC,80.0
+B (32),log,8,7,RFE-RF,3,KNN,68.0
+B (32),log,8,8,RFE-RF,3,XGBoost,80.0
+B (32),log,8,8,RFE-RF,3,LightGBM,76.0
+B (32),log,8,8,RFE-RF,3,Random Forest,84.0
+B (32),log,8,8,RFE-RF,3,Logistic Regression,68.0
+B (32),log,8,8,RFE-RF,3,SVC,60.0
+B (32),log,8,8,RFE-RF,3,KNN,68.0
+B (32),log,8,9,RFE-RF,3,XGBoost,80.0
+B (32),log,8,9,RFE-RF,3,LightGBM,76.0
+B (32),log,8,9,RFE-RF,3,Random Forest,72.0
+B (32),log,8,9,RFE-RF,3,Logistic Regression,72.0
+B (32),log,8,9,RFE-RF,3,SVC,72.0
+B (32),log,8,9,RFE-RF,3,KNN,60.0
+B (32),log,9,0,RFE-RF,3,XGBoost,69.230769
+B (32),log,9,0,RFE-RF,3,LightGBM,73.076923
+B (32),log,9,0,RFE-RF,3,Random Forest,73.076923
+B (32),log,9,0,RFE-RF,3,Logistic Regression,65.384615
+B (32),log,9,0,RFE-RF,3,SVC,65.384615
+B (32),log,9,0,RFE-RF,3,KNN,61.538462
+B (32),log,9,1,RFE-RF,3,XGBoost,76.923077
+B (32),log,9,1,RFE-RF,3,LightGBM,80.769231
+B (32),log,9,1,RFE-RF,3,Random Forest,80.769231
+B (32),log,9,1,RFE-RF,3,Logistic Regression,80.769231
+B (32),log,9,1,RFE-RF,3,SVC,69.230769
+B (32),log,9,1,RFE-RF,3,KNN,69.230769
+B (32),log,9,2,RFE-RF,3,XGBoost,68.0
+B (32),log,9,2,RFE-RF,3,LightGBM,68.0
+B (32),log,9,2,RFE-RF,3,Random Forest,68.0
+B (32),log,9,2,RFE-RF,3,Logistic Regression,76.0
+B (32),log,9,2,RFE-RF,3,SVC,72.0
+B (32),log,9,2,RFE-RF,3,KNN,64.0
+B (32),log,9,3,RFE-RF,3,XGBoost,80.0
+B (32),log,9,3,RFE-RF,3,LightGBM,68.0
+B (32),log,9,3,RFE-RF,3,Random Forest,72.0
+B (32),log,9,3,RFE-RF,3,Logistic Regression,68.0
+B (32),log,9,3,RFE-RF,3,SVC,72.0
+B (32),log,9,3,RFE-RF,3,KNN,76.0
+B (32),log,9,4,RFE-RF,3,XGBoost,56.0
+B (32),log,9,4,RFE-RF,3,LightGBM,64.0
+B (32),log,9,4,RFE-RF,3,Random Forest,64.0
+B (32),log,9,4,RFE-RF,3,Logistic Regression,60.0
+B (32),log,9,4,RFE-RF,3,SVC,56.0
+B (32),log,9,4,RFE-RF,3,KNN,64.0
+B (32),log,9,5,RFE-RF,3,XGBoost,64.0
+B (32),log,9,5,RFE-RF,3,LightGBM,64.0
+B (32),log,9,5,RFE-RF,3,Random Forest,76.0
+B (32),log,9,5,RFE-RF,3,Logistic Regression,72.0
+B (32),log,9,5,RFE-RF,3,SVC,68.0
+B (32),log,9,5,RFE-RF,3,KNN,60.0
+B (32),log,9,6,RFE-RF,3,XGBoost,68.0
+B (32),log,9,6,RFE-RF,3,LightGBM,64.0
+B (32),log,9,6,RFE-RF,3,Random Forest,60.0
+B (32),log,9,6,RFE-RF,3,Logistic Regression,64.0
+B (32),log,9,6,RFE-RF,3,SVC,72.0
+B (32),log,9,6,RFE-RF,3,KNN,72.0
+B (32),log,9,7,RFE-RF,3,XGBoost,76.0
+B (32),log,9,7,RFE-RF,3,LightGBM,80.0
+B (32),log,9,7,RFE-RF,3,Random Forest,84.0
+B (32),log,9,7,RFE-RF,3,Logistic Regression,84.0
+B (32),log,9,7,RFE-RF,3,SVC,88.0
+B (32),log,9,7,RFE-RF,3,KNN,88.0
+B (32),log,9,8,RFE-RF,3,XGBoost,88.0
+B (32),log,9,8,RFE-RF,3,LightGBM,88.0
+B (32),log,9,8,RFE-RF,3,Random Forest,96.0
+B (32),log,9,8,RFE-RF,3,Logistic Regression,92.0
+B (32),log,9,8,RFE-RF,3,SVC,92.0
+B (32),log,9,8,RFE-RF,3,KNN,88.0
+B (32),log,9,9,RFE-RF,3,XGBoost,64.0
+B (32),log,9,9,RFE-RF,3,LightGBM,72.0
+B (32),log,9,9,RFE-RF,3,Random Forest,68.0
+B (32),log,9,9,RFE-RF,3,Logistic Regression,84.0
+B (32),log,9,9,RFE-RF,3,SVC,76.0
+B (32),log,9,9,RFE-RF,3,KNN,60.0

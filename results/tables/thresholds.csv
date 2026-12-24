@@ -1,0 +1,9 @@
+model,rule,threshold,dev_sensitivity,dev_specificity,dev_accuracy,sensitivity,sensitivity_low,sensitivity_high,specificity,specificity_low,specificity_high,accuracy,accuracy_low,accuracy_high,referred
+"Logistic regression, 32 variables",default,0.5,74.7967,82.1705,78.5714,81.25,67.4225,93.7547,81.25,66.6667,93.9439,81.25,71.875,90.625,50.0
+"Logistic regression, 32 variables",Youden,0.5188,74.7967,84.4961,79.7619,81.25,67.4225,93.7547,84.375,71.4192,96.4286,82.8125,73.4375,90.625,48.4375
+"Logistic regression, 32 variables",sensitivity 85 %,0.3,85.3659,59.6899,72.2222,90.625,80.0,100.0,62.5,45.4545,78.125,76.5625,67.1875,85.9375,64.0625
+"Logistic regression, 32 variables",sensitivity 90 %,0.205,91.0569,51.938,71.0317,90.625,80.0,100.0,46.875,29.0323,63.3333,68.75,57.8125,79.6875,71.875
+"Logistic regression, 3 variables",default,0.5,69.9187,83.7209,76.9841,71.875,55.5556,86.9565,84.375,70.0,96.5546,78.125,68.75,87.5,43.75
+"Logistic regression, 3 variables",Youden,0.3867,81.3008,75.969,78.5714,78.125,63.3289,91.6667,68.75,51.8487,84.375,73.4375,62.5,84.375,54.6875
+"Logistic regression, 3 variables",sensitivity 85 %,0.295,85.3659,62.0155,73.4127,90.625,80.0,100.0,62.5,45.1613,78.5768,76.5625,65.625,85.9375,64.0625
+"Logistic regression, 3 variables",sensitivity 90 %,0.23,90.2439,48.8372,69.0476,93.75,84.8485,100.0,50.0,31.4286,66.6667,71.875,60.9375,82.8125,71.875
