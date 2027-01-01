@@ -1,5 +1,6 @@
-"""Paper figure: ROC curve with three operating points and the sensitivity-specificity trade-off.
+"""Threshold figure.
 
+ROC curve with three operating points, and the sensitivity-specificity trade-off.
 Operating points: default 0.50, Youden-optimal threshold and screening threshold (development-set
 sensitivity >= 85 %), both chosen on development-set out-of-fold probabilities.
 Output: results/figures/fig_threshold.png

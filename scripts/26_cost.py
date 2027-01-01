@@ -1,5 +1,6 @@
-"""Accuracy and cost of logistic regression with every compression and selection method.
+"""Accuracy and cost.
 
+Logistic regression with every compression and selection method.
 Two sizes per method: the best size on the first fold assignment (script 20) and three dimensions.
 Accuracy is the mean and SD over the 100 folds of script 20. Training time is the whole pipeline
 (logarithm and scaling, reduction, classifier) fitted on the 252 development patients, median of 5 runs;

@@ -1,9 +1,10 @@
-"""Repeated cross-validation: does the ranking of the seven configurations depend on one fold assignment?
+"""Repeated cross-validation.
 
+Checks how far the ranking of the seven configurations depends on one fold assignment.
 The development/test split is the same as in every other script (stratified 80:20, seed 42) and the test
 set is not used. The 10-fold cross-validation on the 255 development patients is repeated with 10
 different fold assignments (fold seeds 42, 1, 2, ..., 9), keeping each configuration fixed at the size
-chosen in the main analysis (scripts/04_accuracy_vs_dimension.py):
+chosen in scripts/04_accuracy_vs_dimension.py:
   Baseline XGBoost (38 features), MDI-25 + XGBoost, RFE-6 + Random Forest, PCA-24 + LR, FA-25 + LR,
   KPCA-37 + LR, LDA-1 + SVC.
 Scaling, reduction and selection are fitted on the training part of each fold only (as in script 04).
@@ -47,7 +48,7 @@ REDUCER={'PCA':lambda k:PCA(n_components=k,random_state=SEED),
          'FA':lambda k:FactorAnalysis(n_components=k,max_iter=200,random_state=SEED),
          'KPCA':lambda k:KernelPCA(n_components=k,kernel='rbf',random_state=SEED),
          'LDA':lambda k:LDA(n_components=k)}
-# configuration name: (strategy, size, classifier) -- sizes and classifiers as chosen in the main analysis
+# configuration name: (strategy, size, classifier), sizes and classifiers as chosen in script 04
 FIXED={'Baseline (XGB)':('Baseline',P,'XGB'),'MDI-25 (XGB)':('MDI',25,'XGB'),'RFE-6 (RF)':('RFE',6,'RF'),
        'PCA-24 (LR)':('PCA',24,'LR'),'FA-25 (LR)':('FA',25,'LR'),'KPCA-37 (LR)':('KPCA',37,'LR'),
        'LDA-1 (SVC)':('LDA',1,'SVC')}

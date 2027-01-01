@@ -1,9 +1,10 @@
-"""Screening (high-sensitivity) decision threshold for the final MDI-25 + XGBoost model.
+"""Screening threshold.
 
+High-sensitivity decision threshold for MDI-25 + XGBoost, the final model of the first analysis.
 The threshold is chosen on development-set out-of-fold probabilities, then applied once to the test set.
 Rule: on a grid of 181 thresholds from 0.05 to 0.95, take the HIGHEST threshold whose development-set
 sensitivity still reaches the target. Sensitivity can only fall as the threshold rises, so this is the
-most specific threshold that meets the target. Paper: target 85 % -> threshold 0.07, test sensitivity
+most specific threshold that meets the target. Result: target 85 % -> threshold 0.07, test sensitivity
 93.8 %, specificity 40.6 %.
 Printed values are saved by run_all.py in results/logs/06_screening_threshold.txt
 """

@@ -1,6 +1,7 @@
-"""Paper figure: cross-validated accuracy, training time and inference time of every scenario.
+"""Efficiency figure.
 
-Input : results/tables/efficiency_benchmark.csv (values used in the paper, measured in June 2026;
+Cross-validated accuracy, training time and inference time of every scenario.
+Input : results/tables/efficiency_benchmark.csv (measured in June 2026;
         re-measure with scripts/10_efficiency_benchmark.py)
 Output: results/figures/fig_efficiency.png
 """

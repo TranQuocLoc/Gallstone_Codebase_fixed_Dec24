@@ -1,6 +1,6 @@
-"""Does the result depend on which classifier is paired with each strategy?
+"""Classifier grid.
 
-In the main comparison every strategy is paired with one classifier. Here the four compression and the two
+In script 04 every strategy is paired with one classifier. Here the four compression and the two
 selection methods are each combined with all six classifiers of script 03, on the same development set, the
 same folds and the same sizes as script 04 (PCA, FA, KPCA, MDI: 1..38; RFE: 11 sizes; LDA: 1 component), with
 scaling, reduction and selection fitted on the training part of each fold only. The test set is not used.
@@ -11,7 +11,7 @@ scaling, reduction and selection fitted on the training part of each fold only. 
      the 95 % interval of the corrected repeated k-fold t-test (Nadeau and Bengio 2003), df = 99.
   3) The same comparison when method and size are chosen again in every fold assignment: how often selection
      is ahead, level or behind.
-  4) Small sizes only (m <= 10, the limit already used in the paper for PCA, FA and KPCA): the best selected
+  4) Small sizes only (m <= 10, the limit already used for PCA, FA and KPCA): the best selected
      subset minus the best set of components of the three methods that do not use the class labels, with the
      interval of part 2 and the counts of part 3. LDA has a single size and uses the labels, so it is not included.
 Accuracies are the best over many sizes and therefore optimistic. Compression is tried at more sizes (115) than

@@ -1,7 +1,7 @@
-"""Decision thresholds of the two logistic models.
+"""Decision thresholds.
 
-Every threshold comes from the development set: the predictions of the held-out folds in the first fold
-assignment. The rules are those of the first analysis (scripts 05 and 06):
+Every threshold of the two logistic models comes from the development set, from the predictions of the held-out
+folds in the first fold assignment. The rules are those of the first analysis (scripts 05 and 06):
   default       0.5
   Youden        largest sum of sensitivity and specificity
   sensitivity   highest of 181 thresholds from 0.05 to 0.95 that still reaches a sensitivity of 85 % or 90 %

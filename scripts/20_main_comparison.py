@@ -1,5 +1,6 @@
-"""Compression versus selection on imaging-free variables.
+"""Main comparison.
 
+Compression versus selection on variables that do not require ultrasound.
 Set A leaves out hepatic fat accumulation, which is graded by ultrasonography, and Obesity (%), which is BMI
 under a formula that differs between patients. Set B, the main one, also leaves out the body-composition
 variables that follow the recording (script 19). The logarithm of the skewed blood tests is the main treatment.

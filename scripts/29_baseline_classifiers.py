@@ -1,5 +1,6 @@
-"""The six classifiers on all 32 variables of the main set, and without its nine bioimpedance variables.
+"""Baseline classifiers, 32 variables.
 
+The six classifiers on all 32 variables of the main set, and without its nine bioimpedance variables.
 Accuracy, AUC, sensitivity and weighted F1 in every fold of the ten fold assignments, then the mean and the SD of
 the ten repetitions. SVC has no probabilities, so its AUC uses the decision function.
 Output: results/tables/baseline_classifiers_32.csv, bioimpedance_value.csv

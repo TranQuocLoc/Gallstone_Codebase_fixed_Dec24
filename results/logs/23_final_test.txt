@@ -53,14 +53,14 @@ Logistic regression, 32 variables McNemar p       0.454    NaN    NaN
 AUC against the healthy group, by recording of the gallstone patients
 ---------------------------------------------------------------------
                             model    recorded  patients   auc
-Logistic regression, 32 variables       alike        11 0.872
-Logistic regression, 32 variables differently        21 0.911
- Logistic regression, 3 variables       alike        11 0.822
- Logistic regression, 3 variables differently        21 0.879
-            XGBoost, 32 variables       alike        11 0.841
-            XGBoost, 32 variables differently        21 0.909
-  MDI-25 + XGBoost, all variables       alike        11 0.716
-  MDI-25 + XGBoost, all variables differently        21 0.985
+Logistic regression, 32 variables       alike        16 0.881
+Logistic regression, 32 variables differently        16 0.914
+ Logistic regression, 3 variables       alike        16 0.833
+ Logistic regression, 3 variables differently        16 0.887
+            XGBoost, 32 variables       alike        16 0.871
+            XGBoost, 32 variables differently        16 0.900
+  MDI-25 + XGBoost, all variables       alike        16 0.799
+  MDI-25 + XGBoost, all variables differently        16 0.986
 
 Net benefit
 -----------

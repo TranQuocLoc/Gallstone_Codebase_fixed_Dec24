@@ -1,4 +1,4 @@
-"""How stable is the selection across the training parts?
+"""Selection stability.
 
 Every selection method keeps 3, 10 and 20 of the 32 variables in each training part of the ten fold
 assignments. Two subsets are compared by the Jaccard index, the number of shared variables divided by the

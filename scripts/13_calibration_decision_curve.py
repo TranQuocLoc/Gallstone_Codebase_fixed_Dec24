@@ -1,5 +1,6 @@
-"""Calibration and decision curve of the final MDI-25 + XGBoost model on the held-out test set.
+"""Calibration and decision curve.
 
+MDI-25 + XGBoost, the final model of the first analysis, on the held-out test set.
   1) Brier score = mean of (predicted probability - true outcome)^2. 0 is perfect; a model that always
      predicts 0.5 scores 0.25. It reflects both how well the model separates the two groups and how
      well its probabilities are calibrated. 95 % bootstrap interval from 2000 resamples of the test set.
@@ -19,8 +20,8 @@
      predicted). The logistic regression of the outcome on the log-odds of these out-of-fold
      probabilities gives the correction  logit(p_new) = a + b * logit(p),  which is applied unchanged
      to the test probabilities of the final model. It keeps the order of the patients, so the AUC does
-     not change. This only checks whether the probabilities can be corrected: the model reported in
-     the paper, its test results and the decision curve below use the original probabilities.
+     not change. This only checks whether the probabilities can be corrected: the model itself,
+     its test results and the decision curve below use the original probabilities.
   5) Decision curve analysis: net benefit of sending a patient to ultrasound when the predicted
      probability is at or above a threshold t, compared with ultrasound for all and for none:
          net benefit = TP/N - FP/N * t/(1-t)
@@ -69,7 +70,7 @@ models={'MDI-25 XGBoost':xgb().fit(a[:,sel25],y_tr).predict_proba(b[:,sel25])[:,
         'Baseline XGBoost (38)':xgb().fit(a,y_tr).predict_proba(b)[:,1]}
 mdi='MDI-25 XGBoost'; rec='MDI-25 XGBoost recalibrated'
 
-print('='*60); print('CHECK: same models as in the paper (test set, threshold 0.5)'); print('='*60)
+print('='*60); print('CHECK: same models as in script 05 (test set, threshold 0.5)'); print('='*60)
 for m,pr in models.items():
     print(f'  {m:22s} acc={accuracy_score(y_te,(pr>=0.5).astype(int))*100:.2f}%  AUC={roc_auc_score(y_te,pr):.3f}')
 

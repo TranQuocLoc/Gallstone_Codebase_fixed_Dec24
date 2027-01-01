@@ -1,11 +1,11 @@
-"""Hyperparameter tuning column, statistical test, test-set confidence intervals, decision threshold,
-permutation importance. All model choices use the development set only; the test set is used for
-evaluation.
+"""Tuning and statistics.
+
+All model choices use the development set only; the test set is used for evaluation.
 
   1) Nested cross-validation (inner 5-fold grid search inside each outer fold) for the "tuned" column
      -> results/tables/tuned_results.csv
   2) Per-fold accuracy of MDI-25 + XGBoost and of the full-feature XGBoost baseline on identical folds
-  3) Nadeau-Bengio corrected paired t-test on those fold accuracies (p = 0.11 in the paper)
+  3) Nadeau-Bengio corrected paired t-test on those fold accuracies (p = 0.11)
   4) Held-out test accuracy and AUC with 95 % bootstrap confidence intervals (2000 resamples)
   5) Youden-optimal decision threshold chosen on development-set out-of-fold probabilities
   6) Permutation importance of the final model -> results/tables/permutation_importance.csv

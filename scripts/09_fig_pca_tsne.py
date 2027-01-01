@@ -1,5 +1,6 @@
-"""Paper figures: 2-D PCA and t-SNE views of all 319 patients (descriptive only, not used by any model).
+"""PCA and t-SNE figures.
 
+Two-dimensional views of all 319 patients (descriptive only, not used by any model).
 Outputs: results/figures/fig_pca_2d.png, results/figures/fig_tsne_2d.png
 """
 import warnings; warnings.filterwarnings('ignore')

@@ -1,7 +1,7 @@
-"""How many variables does logistic regression need?
+"""Number of variables.
 
 Recursive elimination by the smallest logistic coefficient (Guyon et al., 2002, used a linear classifier in the
-same way), on the imaging-free sets A and B. In the nested estimate the size is chosen inside every training
+same way), on sets A and B (script 20). In the nested estimate the size is chosen inside every training
 part by 10-fold cross-validation, so the outer folds judge the whole procedure.
   highest accuracy      the size with the highest accuracy, the smallest if several tie
   one standard error    the smallest size within one standard error of the highest accuracy

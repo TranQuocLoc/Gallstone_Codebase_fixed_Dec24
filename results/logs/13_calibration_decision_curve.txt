@@ -1,5 +1,5 @@
 ============================================================
-CHECK: same models as in the paper (test set, threshold 0.5)
+CHECK: same models as in script 05 (test set, threshold 0.5)
 ============================================================
   MDI-25 XGBoost         acc=79.69%  AUC=0.849
   Baseline XGBoost (38)  acc=79.69%  AUC=0.870

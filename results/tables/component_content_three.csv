@@ -1,0 +1,33 @@
+variable,PCA,Kernel PCA,FA
+Age,56.6023,17.6251,65.9554
+Gender,85.9102,79.4154,87.0068
+Comorbidity,36.9012,38.5139,9.6369
+Coronary Artery Disease (CAD),4.8236,9.4265,1.9507
+Hypothyroidism,2.5676,7.2389,1.7049
+Hyperlipidemia,4.1804,6.8719,2.7963
+Diabetes Mellitus (DM),36.2738,23.4935,14.3159
+Height,79.0334,67.7562,79.5908
+Weight,94.5403,68.8039,99.8707
+Body Mass Index (BMI),91.203,66.82,89.1168
+Total Body Water (TBW),86.78,70.8196,90.154
+Total Body Fat Ratio (TBFR) (%),94.7213,81.8678,99.9782
+Lean Mass (LM) (%),94.1707,81.2251,99.6943
+Body Protein Content (Protein) (%),58.9961,40.6988,49.7535
+Visceral Fat Rating (VFR),81.2931,60.9095,99.963
+Muscle Mass (MM),88.8515,73.8599,92.9938
+Total Fat Content (TFC),93.7985,69.6817,93.8398
+Visceral Fat Area (VFA),92.1286,62.8772,93.1061
+Visceral Muscle Area (VMA) (Kg),76.7888,67.4753,75.1174
+Glucose,36.3687,21.3933,12.0763
+Total Cholesterol (TC),20.1677,1.8601,1.3358
+Low Density Lipoprotein (LDL),14.8386,3.6811,0.6007
+High Density Lipoprotein (HDL),21.6082,13.2954,15.6482
+Triglyceride,35.0591,22.3555,14.6922
+Aspartat Aminotransferaz (AST),18.9373,14.5661,8.4436
+Alanin Aminotransferaz (ALT),37.539,36.4833,24.05
+Alkaline Phosphatase (ALP),5.1398,3.9537,2.6017
+Creatinine,55.5409,39.2979,41.2887
+Glomerular Filtration Rate (GFR),38.4269,12.4288,21.3082
+C-Reactive Protein (CRP),7.822,4.1408,5.8009
+Hemoglobin (HGB),57.492,49.3485,42.5177
+Vitamin D,5.3561,2.741,5.1193

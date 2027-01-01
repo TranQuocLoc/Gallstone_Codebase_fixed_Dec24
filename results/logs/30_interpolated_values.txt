@@ -1,0 +1,126 @@
+
+Values on a straight line between their neighbours
+--------------------------------------------------
+                        variable  healthy  gallstones  total
+                       Vitamin D       68           2     70
+ Visceral Muscle Area (VMA) (Kg)        0          36     36
+Glomerular Filtration Rate (GFR)        1          13     14
+        C-Reactive Protein (CRP)        2           6      8
+  High Density Lipoprotein (HDL)        0           3      3
+      Alkaline Phosphatase (ALP)        0           3      3
+                      Creatinine        1           2      3
+                     Obesity (%)        0           2      2
+                         Glucose        0           2      2
+                    Triglyceride        0           2      2
+    Alanin Aminotransferaz (ALT)        0           2      2
+                Hemoglobin (HGB)        0           2      2
+                  Bone Mass (BM)        0           1      1
+          Total Cholesterol (TC)        0           1      1
+   Low Density Lipoprotein (LDL)        0           1      1
+  Aspartat Aminotransferaz (AST)        0           1      1
+Total 151
+With the records of each group shuffled 40 times: mean 0.88, largest 3
+Largest difference after emptying and interpolating again: 3.3e-08
+Vitamin D without them: median 24.4 (93 healthy) and 16.8 (156 gallstones), d = 0.66, p = 9.7e-07
+
+Variables: C (28); extreme values: log
+--------------------------------------
+Best accuracy (%), original folds
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              68.00  73.51       68.71  69.52  73.08  73.42   73.17   73.42
+LightGBM             66.43  72.31       69.45  71.91  75.52  73.14   71.11   73.06
+Random Forest        72.35  73.49       70.28  71.91  68.69  73.43   74.72   74.60
+Logistic Regression  77.12  77.12       73.88  77.46  75.14  77.12   77.12   78.31
+SVC                  70.32  71.51       70.77  74.26  75.54  77.91   75.48   76.29
+KNN                  64.32  65.54       65.46  60.69  73.54  71.12   70.37   76.62
+Best accuracy (%), mean of ten fold assignments
+method                None    PCA  Kernel PCA     FA    LDA    MDI  RFE-RF  RFE-LR
+classifier                                                                        
+XGBoost              69.24  73.19       70.12  72.51  73.25  74.26   71.24   74.39
+LightGBM             68.48  73.51       71.42  72.98  76.01  73.80   71.01   73.59
+Random Forest        70.22  72.99       71.86  73.01  70.56  74.22   73.13   74.94
+Logistic Regression  77.52  78.05       74.20  77.95  76.34  78.01   77.85   78.56
+SVC                  72.33  73.04       72.31  74.24  76.73  75.89   74.83   75.78
+KNN                  63.28  66.48       65.81  63.22  74.96  73.73   70.33   74.70
+Best selection minus best compression, any size
+         classifier selection compression  difference    low  high    p  selection_ahead  compression_ahead
+            XGBoost     MDI-1      PCA-20        3.00  -4.19 10.19 0.41                5                  5
+           LightGBM     MDI-9       LDA-1       -6.26 -13.27  0.75 0.08                0                 10
+      Random Forest RFE-RF-16      PCA-12       -0.29  -6.42  5.83 0.92                9                  1
+Logistic Regression RFE-LR-17       FA-23        0.68  -3.23  4.58 0.73                7                  2
+                SVC     MDI-5       LDA-1       -2.61  -8.31  3.08 0.36                5                  5
+                KNN  RFE-LR-2       LDA-1       -0.78  -8.37  6.81 0.84                4                  6
+Best selection minus best unsupervised compression, at most 10 dimensions
+         classifier selection   compression  difference   low  high    p  selection_ahead  compression_ahead
+            XGBoost     MDI-1 Kernel PCA-10        7.26  0.63 13.90 0.03               10                  0
+           LightGBM     MDI-9 Kernel PCA-10        0.75 -6.63  8.13 0.84               10                  0
+      Random Forest  RFE-LR-2        PCA-10        7.83  0.57 15.09 0.03               10                  0
+Logistic Regression RFE-LR-10  Kernel PCA-9        5.78 -0.27 11.83 0.06               10                  0
+                SVC     MDI-5 Kernel PCA-10        6.34 -0.04 12.72 0.05               10                  0
+                KNN  RFE-LR-2         PCA-8       14.05  6.16 21.93 0.00               10                  0
+
+Three dimensions minus all variables
+------------------------------------
+    method  size          classifier  difference    low   high    p  p_holm
+       PCA     3             XGBoost      -17.09 -26.37  -7.82 0.00    0.01
+       PCA     3            LightGBM      -13.48 -22.03  -4.93 0.00    0.07
+       PCA     3       Random Forest      -16.06 -24.69  -7.44 0.00    0.01
+       PCA     3 Logistic Regression      -17.95 -25.19 -10.70 0.00    0.00
+       PCA     3                 SVC      -15.05 -21.35  -8.75 0.00    0.00
+       PCA     3                 KNN      -11.91 -20.20  -3.62 0.01    0.14
+Kernel PCA     3             XGBoost      -16.91 -25.81  -8.02 0.00    0.01
+Kernel PCA     3            LightGBM      -13.82 -22.61  -5.04 0.00    0.07
+Kernel PCA     3       Random Forest      -19.41 -27.22 -11.60 0.00    0.00
+Kernel PCA     3 Logistic Regression      -20.28 -27.27 -13.30 0.00    0.00
+Kernel PCA     3                 SVC      -15.88 -22.24  -9.52 0.00    0.00
+Kernel PCA     3                 KNN       -9.57 -18.05  -1.09 0.03    0.63
+        FA     3             XGBoost      -19.46 -27.98 -10.93 0.00    0.00
+        FA     3            LightGBM      -13.82 -21.57  -6.06 0.00    0.02
+        FA     3       Random Forest      -20.84 -29.14 -12.53 0.00    0.00
+        FA     3 Logistic Regression      -20.21 -27.19 -13.23 0.00    0.00
+        FA     3                 SVC      -14.54 -20.56  -8.51 0.00    0.00
+        FA     3                 KNN       -9.78 -18.04  -1.53 0.02    0.51
+       LDA     1             XGBoost        4.01  -2.63  10.66 0.23    1.00
+       LDA     1            LightGBM        7.53   1.09  13.97 0.02    0.54
+       LDA     1       Random Forest        0.34  -6.01   6.69 0.92    1.00
+       LDA     1 Logistic Regression       -1.19  -4.82   2.45 0.52    1.00
+       LDA     1                 SVC        4.40  -1.38  10.19 0.13    1.00
+       LDA     1                 KNN       11.68   4.14  19.23 0.00    0.07
+       MDI     3             XGBoost       -0.40  -6.57   5.77 0.90    1.00
+       MDI     3            LightGBM        1.86  -4.31   8.03 0.55    1.00
+       MDI     3       Random Forest       -0.54  -7.02   5.94 0.87    1.00
+       MDI     3 Logistic Regression       -2.14  -6.86   2.57 0.37    1.00
+       MDI     3                 SVC        1.58  -4.01   7.17 0.58    1.00
+       MDI     3                 KNN        7.50   0.21  14.80 0.04    0.97
+    RFE-RF     3             XGBoost       -1.60  -8.21   5.01 0.63    1.00
+    RFE-RF     3            LightGBM        1.52  -4.40   7.44 0.61    1.00
+    RFE-RF     3       Random Forest       -1.10  -6.57   4.36 0.69    1.00
+    RFE-RF     3 Logistic Regression       -4.84  -9.99   0.31 0.06    1.00
+    RFE-RF     3                 SVC       -1.07  -6.62   4.49 0.70    1.00
+    RFE-RF     3                 KNN        4.92  -2.80  12.64 0.21    1.00
+    RFE-LR     3             XGBoost        0.17  -6.00   6.34 0.96    1.00
+    RFE-LR     3            LightGBM        1.22  -4.75   7.20 0.69    1.00
+    RFE-LR     3       Random Forest       -1.80  -8.56   4.96 0.60    1.00
+    RFE-LR     3 Logistic Regression       -2.72  -7.32   1.88 0.24    1.00
+    RFE-LR     3                 SVC        1.12  -4.26   6.50 0.68    1.00
+    RFE-LR     3                 KNN        8.00  -0.16  16.15 0.05    1.00
+
+Logistic regression with all variables and with three kept by RFE-LR
+--------------------------------------------------------------------
+Accuracy 77.5 % and 74.8 %
+AUC, all: 0.832
+AUC, three: 0.806
+Training parts (of 100) in which RFE-LR kept the variable among three
+variable
+C-Reactive Protein (CRP)          100
+Hyperlipidemia                     84
+Aspartat Aminotransferaz (AST)     45
+Visceral Fat Area (VFA)            23
+Total Fat Content (TFC)            17
+Lean Mass (LM) (%)                 14
+Body Mass Index (BMI)               7
+Total Body Water (TBW)              6
+High Density Lipoprotein (HDL)      2
+Alanin Aminotransferaz (ALT)        1
+Hypothyroidism                      1

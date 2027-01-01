@@ -1,11 +1,13 @@
-"""Three properties of the dataset that can mislead a model.
+"""Data quality.
 
+Properties of the dataset that can mislead a model:
 1. Records that repeat another patient.
 2. Obesity (%) is BMI under a formula, and the formula is not the same for all patients. Two versions of
    one measurement should add nothing to each other.
 3. Body composition was recorded differently for many gallstone patients. A variable related to the disease
    should be shifted in both gallstone groups; one shifted only in the patients recorded differently
    follows the recording. Shifts are adjusted for sex, age, height and weight.
+4. C-reactive protein is exactly zero in many patients, without an explanation in the file.
 
 Parts 2 and 3 use models on the development set only.
 Output: results/tables/duplicate_records.csv, recording_shift.csv, recording_auc.csv, recording_predictability.csv
@@ -48,6 +50,11 @@ def recording_counts(outcome):
     table = pd.DataFrame({name: [flag[outcome == group].sum() for group in (0, 1)]
                           for name, flag in rows.items()}, index=["healthy", "gallstones"])
     print(table.to_string())
+
+
+def zero_values(values, outcome):
+    for group, name in enumerate(("healthy", "gallstones")):
+        print(f"{name}: {(values[outcome == group] == 0).sum()} of {(outcome == group).sum()}")
 
 
 def cross_validated_auc(variables, outcome, differently, model, seed):
@@ -140,6 +147,8 @@ def main():
     heading("Recording of body composition, all patients")
     recording_counts(outcome)
     print(f"Correlation of Obesity and BMI: {variables[OBESITY].corr(variables[BMI]):.2f}")
+    heading("C-reactive protein equal to zero, all patients")
+    zero_values(variables[CRP], outcome)
 
     development, _ = split_rows(outcome)
     differently = np.logical_or(*recorded_differently())[development]
@@ -148,7 +157,7 @@ def main():
     auc_by_recording(variables, outcome, differently)
     heading("Adjusted shift from the healthy group (standard deviations)")
     adjusted_shifts(variables, outcome, differently)
-    heading("Can the recording be predicted from the variables?")
+    heading("Prediction of the recording (AUC)")
     recording_predictability(variables, outcome, differently)
 
 

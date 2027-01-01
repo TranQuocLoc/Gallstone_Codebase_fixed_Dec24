@@ -1,7 +1,8 @@
-"""Training time and inference time of the best configuration of every scenario.
+"""Computing time.
 
+Training time and inference time of the best configuration of every scenario.
 Times depend on the computer and on what else is running, so this step is NOT part of the default
-run (run_all.py runs it only with --timing). The values in the paper were measured in June 2026 on an
+run (run_all.py runs it only with --timing). The saved values were measured in June 2026 on an
 AMD Ryzen 7 8745HS laptop (8 cores, 24 GB RAM, no GPU).
 Before measuring: plug in the charger, set Windows power mode to "Best performance", close other
 programs and let the computer idle for a few minutes.
@@ -11,7 +12,7 @@ Training time  : whole pipeline (scaling + reduction/selection + classifier) fit
 Inference time : batch-amortized per-sample prediction time on the test set repeated 800 times;
                  median of 7 runs.
 Input : results/tables/scenario_comparison.csv (accuracy column, written by notebooks/02_modeling.ipynb)
-Output: results/tables/efficiency_benchmark.csv (replaces the file used in the paper)
+Output: results/tables/efficiency_benchmark.csv (replaces the saved file)
 """
 import warnings; warnings.filterwarnings('ignore')
 import time

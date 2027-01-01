@@ -1,5 +1,6 @@
-"""Tables of the paper, from the results of scripts 18 to 25.
+"""Paper tables.
 
+Built from the results of scripts 18 to 25.
 Accuracies are the mean and standard deviation of the ten repetitions of 10-fold cross-validation, at the size
 chosen on the first assignment, as in the comparisons of scripts 18 and 20. Numbers are rounded half up.
 Output: results/tables/paper_{univariate_odds_ratios,comparison,differences,minus_all,logistic_minus_others,
@@ -13,10 +14,9 @@ import statsmodels.api as sm
 from statsmodels.stats.multitest import multipletests
 
 from common import CATEGORICAL, CLASSIFIERS, LR, TABLES, corrected_interval, handle_extremes, heading, load_data
-from grid import METHODS, NONE
+from grid import METHODS, NONE, THREE, minus_all_variables
 
 MAIN, COMPACT = "Logistic regression, 32 variables", "Logistic regression, 3 variables"
-THREE = 3
 
 
 def rounded(value, digits=1):
@@ -68,24 +68,6 @@ def comparison_table(results, best):
                 rows.append({"block": block, "method": method, "classifier": classifier, "size": size,
                              "mean": mean, "sd": sd, "text": f"{rounded(mean)} ± {rounded(sd)}"})
     return pd.DataFrame(rows)
-
-
-def minus_all_variables(results):
-    """What the reduction to three dimensions (one for LDA) costs, compared with all 32 variables."""
-    folds = {key: part["accuracy"].to_numpy() for key, part in results.sort_values(["fold_seed", "fold"]).groupby(
-        ["classifier", "method", "size"])}
-    rows = []
-    for method in METHODS:
-        size = 1 if method == "LDA" else THREE
-        for classifier in CLASSIFIERS:
-            if (classifier, method, size) in folds:
-                mean, low, high, p = corrected_interval(
-                    folds[classifier, method, size] - folds[classifier, NONE, results["size"].max()])
-                rows.append({"method": method, "size": size, "classifier": classifier, "difference": mean,
-                             "low": low, "high": high, "p": p})
-    table = pd.DataFrame(rows)
-    table["p_holm"] = multipletests(table["p"], method="holm")[1]
-    return table
 
 
 def logistic_minus_others(results):

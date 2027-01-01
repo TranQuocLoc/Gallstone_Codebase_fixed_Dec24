@@ -1,5 +1,6 @@
-"""Why does PCA need many components on these data, and how far does one set of folds decide the ranking?
+"""Limits of compression.
 
+The reason PCA needs many components on these data, and the influence of one set of folds on the ranking.
   1) What PCA keeps. In the training part of each of the 10 folds (seed 42), the share of each variable's
      variance that the first m components reproduce (its communality) is computed and averaged over the
      folds. It is reported for C-reactive protein and vitamin D (the two strongest predictors), as the
@@ -20,7 +21,7 @@
      often each configuration ranks first.
 Development set only; the test set is not used.
 Outputs: results/tables/pca_retained_variance.csv, pca_two_variables_check.csv, fold_assignment_spread.csv
-Printed values are saved by run_all.py in results/logs/16_why_compression_fails.txt
+Printed values are saved by run_all.py in results/logs/16_limits_of_compression.txt
 """
 import warnings; warnings.filterwarnings('ignore')
 from pathlib import Path

@@ -6,6 +6,7 @@ from sklearn.decomposition import PCA, FactorAnalysis, KernelPCA
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.feature_selection import RFE
+from statsmodels.stats.multitest import multipletests
 
 from common import (
     CLASSIFIERS, FOLD_SEEDS, SEED, corrected_interval, eliminate_by_coefficient, folds, heading,
@@ -18,6 +19,7 @@ COMPRESSION = [*UNSUPERVISED, "LDA"]
 SELECTION = ["MDI", "RFE-RF", "RFE-LR"]
 METHODS = [NONE, *COMPRESSION, *SELECTION]
 SMALL = 10
+THREE = 3
 REDUCERS = {
     "PCA": lambda m: PCA(n_components=m, random_state=SEED),
     "Kernel PCA": lambda m: KernelPCA(n_components=m, kernel="rbf", random_state=SEED),
@@ -38,7 +40,7 @@ def reduced_versions(train, outcome, valid):
     order = np.argsort(forest.feature_importances_)[::-1]
     for size in range(1, n_variables + 1):
         yield "MDI", size, train[:, order[:size]], valid[:, order[:size]]
-    for size in sorted({2, 4, 6, 8, 10, 12, 16, 20, 26, 32, n_variables}):
+    for size in sorted(s for s in {2, 4, 6, 8, 10, 12, 16, 20, 26, 32, n_variables} if s <= n_variables):
         selector = RFE(RandomForestClassifier(n_estimators=50, random_state=SEED),
                        n_features_to_select=size, step=2).fit(train, outcome)
         yield "RFE-RF", size, selector.transform(train), selector.transform(valid)
@@ -132,6 +134,25 @@ class Summary:
                 "compression_ahead": int((gaps < -1e-9).sum()),
             })
         return pd.DataFrame(rows)
+
+
+def minus_all_variables(results):
+    """What the reduction to three dimensions (one for LDA) costs, compared with all variables."""
+    folds = {key: part["accuracy"].to_numpy() for key, part in results.sort_values(["fold_seed", "fold"]).groupby(
+        ["classifier", "method", "size"])}
+    n_variables = results.loc[results["method"] == NONE, "size"].max()
+    rows = []
+    for method in METHODS:
+        size = 1 if method == "LDA" else THREE
+        for classifier in CLASSIFIERS:
+            if (classifier, method, size) in folds:
+                mean, low, high, p = corrected_interval(
+                    folds[classifier, method, size] - folds[classifier, NONE, n_variables])
+                rows.append({"method": method, "size": size, "classifier": classifier, "difference": mean,
+                             "low": low, "high": high, "p": p})
+    table = pd.DataFrame(rows)
+    table["p_holm"] = multipletests(table["p"], method="holm")[1]
+    return table
 
 
 def summarize(results, prefix, tables):

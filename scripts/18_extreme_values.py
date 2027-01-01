@@ -1,6 +1,7 @@
-"""Does the treatment of extreme values change the comparison of compression and selection?
+"""Extreme values.
 
-All 38 variables, five treatments. The logarithm of the five skewed blood tests is the main one.
+Compression versus selection on all 38 variables under five treatments of extreme values.
+The logarithm of the five skewed blood tests is the main one.
 Output: results/tables/extreme_values_*.csv
 """
 from common import TABLES, load_data, split_rows, variable_sets

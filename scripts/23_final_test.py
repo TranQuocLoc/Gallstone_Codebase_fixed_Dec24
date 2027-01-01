@@ -1,5 +1,6 @@
-"""Evaluation on the 64 held-out patients, with every model fitted once on the development set.
+"""Final test.
 
+Evaluation on the 64 held-out patients, with every model fitted once on the development set.
 Main model: logistic regression on the 32 variables of set B, without selection or tuning.
 Compact model: logistic regression on C-reactive protein, vitamin D and hyperlipidemia.
 Comparators: XGBoost on set B; XGBoost on the 25 variables ranked first by MDI among all 38, untransformed,

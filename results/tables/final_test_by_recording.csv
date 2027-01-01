@@ -1,9 +1,9 @@
 model,recorded,patients,auc
-"Logistic regression, 32 variables",alike,11,0.872159
-"Logistic regression, 32 variables",differently,21,0.910714
-"Logistic regression, 3 variables",alike,11,0.822443
-"Logistic regression, 3 variables",differently,21,0.879464
-"XGBoost, 32 variables",alike,11,0.840909
-"XGBoost, 32 variables",differently,21,0.909226
-"MDI-25 + XGBoost, all variables",alike,11,0.715909
-"MDI-25 + XGBoost, all variables",differently,21,0.985119
+"Logistic regression, 32 variables",alike,16,0.880859
+"Logistic regression, 32 variables",differently,16,0.914062
+"Logistic regression, 3 variables",alike,16,0.833008
+"Logistic regression, 3 variables",differently,16,0.886719
+"XGBoost, 32 variables",alike,16,0.871094
+"XGBoost, 32 variables",differently,16,0.900391
+"MDI-25 + XGBoost, all variables",alike,16,0.798828
+"MDI-25 + XGBoost, all variables",differently,16,0.986328

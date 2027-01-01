@@ -1,5 +1,6 @@
-"""Six classifiers on all 38 features (baseline comparison table in the paper).
+"""Baseline classifiers, 38 variables.
 
+Six classifiers on all 38 features.
 Stratified 10-fold cross-validation on the development set (80 % of the data); the scaler is
 fitted inside each fold through a Pipeline. SD is the population SD across the 10 folds.
 Output: results/tables/baseline_classifiers.csv

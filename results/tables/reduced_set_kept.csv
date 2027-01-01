@@ -1,0 +1,12 @@
+variable,training_parts
+C-Reactive Protein (CRP),100
+Hyperlipidemia,84
+Aspartat Aminotransferaz (AST),45
+Visceral Fat Area (VFA),23
+Total Fat Content (TFC),17
+Lean Mass (LM) (%),14
+Body Mass Index (BMI),7
+Total Body Water (TBW),6
+High Density Lipoprotein (HDL),2
+Alanin Aminotransferaz (ALT),1
+Hypothyroidism,1

@@ -1,5 +1,6 @@
-"""Paper figure: univariate odds ratios per +1 SD (12 features with the smallest p-values).
+"""Odds-ratio figure.
 
+Univariate odds ratios per +1 SD (12 features with the smallest p-values).
 Input : results/tables/odds_ratios.csv (written by notebooks/01_eda.ipynb)
 Output: results/figures/fig_odds_ratios.png
 """

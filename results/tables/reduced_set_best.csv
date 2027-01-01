@@ -1,0 +1,49 @@
+classifier,method,size,accuracy,mean_of_ten,variables,treatment
+XGBoost,None,28,68.0,69.2369,C (28),log
+XGBoost,PCA,20,73.5077,73.1938,C (28),log
+XGBoost,Kernel PCA,26,68.7077,70.12,C (28),log
+XGBoost,FA,25,69.5231,72.5108,C (28),log
+XGBoost,LDA,1,73.0769,73.2492,C (28),log
+XGBoost,MDI,1,73.4154,74.2646,C (28),log
+XGBoost,RFE-RF,20,73.1692,71.2369,C (28),log
+XGBoost,RFE-LR,1,73.4154,74.3877,C (28),log
+LightGBM,None,28,66.4308,68.4785,C (28),log
+LightGBM,PCA,21,72.3077,73.5123,C (28),log
+LightGBM,Kernel PCA,22,69.4462,71.4246,C (28),log
+LightGBM,FA,25,71.9077,72.9846,C (28),log
+LightGBM,LDA,1,75.5231,76.0062,C (28),log
+LightGBM,MDI,9,73.1385,73.8031,C (28),log
+LightGBM,RFE-RF,6,71.1077,71.0123,C (28),log
+LightGBM,RFE-LR,2,73.0615,73.5908,C (28),log
+Random Forest,None,28,72.3538,70.2169,C (28),log
+Random Forest,PCA,12,73.4923,72.9877,C (28),log
+Random Forest,Kernel PCA,16,70.2769,71.86,C (28),log
+Random Forest,FA,26,71.9077,73.0092,C (28),log
+Random Forest,LDA,1,68.6923,70.5585,C (28),log
+Random Forest,MDI,1,73.4308,74.2154,C (28),log
+Random Forest,RFE-RF,16,74.7231,73.1262,C (28),log
+Random Forest,RFE-LR,2,74.6,74.9431,C (28),log
+Logistic Regression,None,28,77.1231,77.5231,C (28),log
+Logistic Regression,PCA,26,77.1231,78.0492,C (28),log
+Logistic Regression,Kernel PCA,17,73.8769,74.2031,C (28),log
+Logistic Regression,FA,23,77.4615,77.9477,C (28),log
+Logistic Regression,LDA,1,75.1385,76.3369,C (28),log
+Logistic Regression,MDI,28,77.1231,78.0062,C (28),log
+Logistic Regression,RFE-RF,28,77.1231,77.8462,C (28),log
+Logistic Regression,RFE-LR,17,78.3077,78.5585,C (28),log
+SVC,None,28,70.3231,72.3292,C (28),log
+SVC,PCA,18,71.5077,73.0446,C (28),log
+SVC,Kernel PCA,13,70.7692,72.3077,C (28),log
+SVC,FA,25,74.2615,74.2354,C (28),log
+SVC,LDA,1,75.5385,76.7308,C (28),log
+SVC,MDI,5,77.9077,75.8923,C (28),log
+SVC,RFE-RF,8,75.4769,74.8338,C (28),log
+SVC,RFE-LR,12,76.2923,75.7754,C (28),log
+KNN,None,28,64.3231,63.2815,C (28),log
+KNN,PCA,16,65.5385,66.4785,C (28),log
+KNN,Kernel PCA,16,65.4615,65.8092,C (28),log
+KNN,FA,27,60.6923,63.2246,C (28),log
+KNN,LDA,1,73.5385,74.9631,C (28),log
+KNN,MDI,2,71.1231,73.7277,C (28),log
+KNN,RFE-RF,8,70.3692,70.3277,C (28),log
+KNN,RFE-LR,2,76.6154,74.7031,C (28),log

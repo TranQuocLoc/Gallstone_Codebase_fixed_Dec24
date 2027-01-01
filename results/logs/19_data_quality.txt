@@ -10,72 +10,77 @@ Every other pair has at most 13 identical values of 38.
 Recording of body composition, all patients
 -------------------------------------------
             patients  other formula for Obesity  two decimals  either
-healthy          161                          6             5       6
-gallstones       158                         73           106     109
+healthy          161                          5             5       5
+gallstones       158                         69            71      72
 Correlation of Obesity and BMI: 0.92
+
+C-reactive protein equal to zero, all patients
+----------------------------------------------
+healthy: 94 of 161
+gallstones: 31 of 158
 
 Cross-validated accuracy (%) and AUC by recording
 -------------------------------------------------
               model           variables  accuracy   auc  auc_recorded_differently  auc_recorded_alike
-Logistic Regression                 BMI    51.849 0.547                     0.554               0.529
-Logistic Regression             Obesity    48.729 0.481                     0.498               0.437
-Logistic Regression       BMI + Obesity    70.191 0.692                     0.767               0.502
-Logistic Regression              All 38    82.542 0.892                     0.926               0.806
-Logistic Regression              A (36)    83.095 0.888                     0.918               0.811
-Logistic Regression              B (32)    78.777 0.845                     0.863               0.800
-Logistic Regression No body composition    78.458 0.849                     0.866               0.804
-Logistic Regression     CRP + vitamin D    74.975 0.825                     0.861               0.733
-            XGBoost                 BMI    58.705 0.571                     0.575               0.561
-            XGBoost             Obesity    52.808 0.511                     0.498               0.544
-            XGBoost       BMI + Obesity    65.795 0.674                     0.736               0.517
-            XGBoost              All 38    76.709 0.833                     0.867               0.749
-            XGBoost              A (36)    76.157 0.831                     0.860               0.756
-            XGBoost              B (32)    72.317 0.793                     0.815               0.739
-            XGBoost No body composition    69.500 0.765                     0.783               0.719
-            XGBoost     CRP + vitamin D    72.595 0.781                     0.803               0.724
+Logistic Regression                 BMI    51.849 0.547                     0.589               0.512
+Logistic Regression             Obesity    48.729 0.481                     0.522               0.447
+Logistic Regression       BMI + Obesity    70.191 0.692                     0.923               0.498
+Logistic Regression              All 38    82.542 0.892                     0.965               0.830
+Logistic Regression              A (36)    83.095 0.888                     0.952               0.833
+Logistic Regression              B (32)    78.777 0.845                     0.882               0.814
+Logistic Regression No body composition    78.458 0.849                     0.880               0.823
+Logistic Regression     CRP + vitamin D    74.975 0.825                     0.907               0.756
+            XGBoost                 BMI    58.705 0.571                     0.621               0.529
+            XGBoost             Obesity    52.808 0.511                     0.544               0.484
+            XGBoost       BMI + Obesity    65.795 0.674                     0.899               0.486
+            XGBoost              All 38    76.709 0.833                     0.921               0.759
+            XGBoost              A (36)    76.157 0.831                     0.912               0.762
+            XGBoost              B (32)    72.317 0.793                     0.848               0.748
+            XGBoost No body composition    69.500 0.765                     0.824               0.716
+            XGBoost     CRP + vitamin D    72.595 0.781                     0.872               0.704
 
 Adjusted shift from the healthy group (standard deviations)
 -----------------------------------------------------------
                                       variable  alike  differently  p_between_groups  p_holm
-                     Extracellular Water (ECW) -0.050       -1.233             0.000   0.000
-Extracellular Fluid/Total Body Water (ECF/TBW)  0.159       -1.004             0.000   0.000
-                                Bone Mass (BM) -0.207       -0.809             0.001   0.026
-                     Intracellular Water (ICW) -0.213        0.340             0.011   0.325
-                              Hemoglobin (HGB) -0.499       -0.024             0.015   0.412
-            Body Protein Content (Protein) (%) -0.109        0.274             0.043   1.000
-                      C-Reactive Protein (CRP)  0.806        1.182             0.197   1.000
-                     Visceral Fat Rating (VFR) -0.023       -0.290             0.214   1.000
-                              Muscle Mass (MM) -0.496       -0.100             0.262   1.000
-                Aspartat Aminotransferaz (AST) -0.330       -0.529             0.307   1.000
-                        Total Body Water (TBW) -0.204       -0.414             0.327   1.000
-               Total Body Fat Ratio (TBFR) (%)  0.407        0.200             0.330   1.000
-                       Total Fat Content (TFC)  0.364        0.121             0.342   1.000
-                                Hyperlipidemia  0.520        0.188             0.354   1.000
-                                   Comorbidity  0.057       -0.113             0.381   1.000
-                High Density Lipoprotein (HDL)  0.474        0.146             0.394   1.000
-               Visceral Muscle Area (VMA) (Kg) -0.252       -0.110             0.415   1.000
-                            Lean Mass (LM) (%) -0.403       -0.238             0.428   1.000
-                        Diabetes Mellitus (DM)  0.160        0.297             0.524   1.000
-                                  Triglyceride -0.027        0.082             0.580   1.000
-                                       Glucose -0.028        0.064             0.581   1.000
-              Glomerular Filtration Rate (GFR)  0.069       -0.031             0.600   1.000
-                 Coronary Artery Disease (CAD) -0.225       -0.182             0.607   1.000
-                                    Creatinine -0.154       -0.040             0.617   1.000
-                                     Vitamin D -0.731       -0.825             0.640   1.000
-                        Total Cholesterol (TC) -0.033        0.060             0.677   1.000
-                    Alkaline Phosphatase (ALP)  0.145        0.206             0.708   1.000
-                Hepatic Fat Accumulation (HFA)  0.029        0.093             0.760   1.000
-                 Low Density Lipoprotein (LDL) -0.052       -0.112             0.795   1.000
-                                Hypothyroidism -0.146       -0.192             0.798   1.000
-                  Alanin Aminotransferaz (ALT) -0.070       -0.016             0.816   1.000
-                       Visceral Fat Area (VFA)  0.173        0.205             0.883   1.000
+                     Extracellular Water (ECW) -0.031       -2.398             0.000   0.000
+Extracellular Fluid/Total Body Water (ECF/TBW)  0.202       -2.043             0.000   0.000
+                                Bone Mass (BM) -0.187       -1.264             0.000   0.001
+            Body Protein Content (Protein) (%) -0.260        0.706             0.000   0.004
+                                   Comorbidity  0.143       -0.321             0.006   0.175
+                                     Vitamin D -0.585       -1.087             0.008   0.210
+                                Hyperlipidemia  0.563       -0.052             0.011   0.285
+                     Visceral Fat Rating (VFR) -0.064       -0.400             0.052   1.000
+                                    Creatinine -0.222        0.110             0.109   1.000
+              Glomerular Filtration Rate (GFR)  0.139       -0.177             0.115   1.000
+                     Intracellular Water (ICW)  0.051        0.340             0.134   1.000
+                      C-Reactive Protein (CRP)  0.918        1.270             0.145   1.000
+                        Total Body Water (TBW) -0.236       -0.502             0.167   1.000
+                 Low Density Lipoprotein (LDL)  0.017       -0.234             0.198   1.000
+                        Diabetes Mellitus (DM)  0.373        0.118             0.236   1.000
+                                       Glucose -0.050        0.146             0.344   1.000
+                              Muscle Mass (MM) -0.302       -0.101             0.350   1.000
+                        Total Cholesterol (TC)  0.102       -0.050             0.437   1.000
+               Visceral Muscle Area (VMA) (Kg) -0.219       -0.066             0.461   1.000
+                              Hemoglobin (HGB) -0.210       -0.094             0.547   1.000
+                                Hypothyroidism -0.218       -0.131             0.587   1.000
+               Total Body Fat Ratio (TBFR) (%)  0.303        0.204             0.600   1.000
+                High Density Lipoprotein (HDL)  0.284        0.183             0.642   1.000
+                       Total Fat Content (TFC)  0.230        0.140             0.645   1.000
+                    Alkaline Phosphatase (ALP)  0.153        0.232             0.664   1.000
+                 Coronary Artery Disease (CAD) -0.171       -0.222             0.718   1.000
+                Aspartat Aminotransferaz (AST) -0.444       -0.505             0.722   1.000
+                                  Triglyceride  0.025        0.083             0.731   1.000
+                  Alanin Aminotransferaz (ALT) -0.056       -0.001             0.757   1.000
+                       Visceral Fat Area (VFA)  0.170        0.227             0.761   1.000
+                Hepatic Fat Accumulation (HFA)  0.060        0.093             0.857   1.000
+                            Lean Mass (LM) (%) -0.295       -0.270             0.897   1.000
 
-Can the recording be predicted from the variables?
---------------------------------------------------
+Prediction of the recording (AUC)
+---------------------------------
 variables               model   auc
-   All 38 Logistic Regression 0.676
-   All 38       Random Forest 0.655
-   A (36) Logistic Regression 0.665
-   A (36)       Random Forest 0.660
-   B (32) Logistic Regression 0.513
-   B (32)       Random Forest 0.541
+   All 38 Logistic Regression 0.947
+   All 38       Random Forest 0.877
+   A (36) Logistic Regression 0.915
+   A (36)       Random Forest 0.874
+   B (32) Logistic Regression 0.715
+   B (32)       Random Forest 0.668

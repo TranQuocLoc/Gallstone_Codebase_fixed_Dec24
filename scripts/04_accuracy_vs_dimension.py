@@ -1,11 +1,12 @@
-"""Accuracy versus number of components / features for every scenario.
+"""Accuracy by dimension.
 
-Each scenario is scanned over n (PCA, FA, KPCA, MDI: 1..38; RFE: 11 subset sizes; LDA: 1 component).
+Each scenario is scanned over n, the number of components or features
+(PCA, FA, KPCA, MDI: 1..38; RFE: 11 subset sizes; LDA: 1 component).
 Scaler, reducer and selector are fitted inside each of the 10 folds.
 Outputs:
   results/tables/accuracy_curves.csv      mean and SD (population SD across folds) for every n;
                                           the accuracy +/- SD values in the scenario table come from here
-  results/figures/fig_accuracy_vs_n.png   paper figure (dashed line = full-feature baseline)
+  results/figures/fig_accuracy_vs_n.png   dashed line = full-feature baseline
 """
 import warnings; warnings.filterwarnings('ignore')
 from pathlib import Path

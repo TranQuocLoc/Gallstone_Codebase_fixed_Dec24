@@ -1,4 +1,4 @@
-"""Data, preprocessing, models and statistics shared by scripts 18 to 29."""
+"""Data, preprocessing, models and statistics shared by scripts 18 to 30."""
 import warnings
 from pathlib import Path
 
@@ -70,21 +70,28 @@ def split_rows(outcome):
 
 
 def variable_sets(variables):
-    """Return all variables, the 36 imaging-free ones (A) and the 32 recorded consistently (B)."""
+    """Return all variables, the 36 without hepatic fat and Obesity (A) and the 32 of the main set (B)."""
     set_a = [v for v in variables if v not in (HEPATIC_FAT, OBESITY)]
     set_b = [v for v in set_a if v not in (ECW, ICW, ECF_RATIO, BONE)]
     return {"All 38": list(variables), "A (36)": set_a, "B (32)": set_b}
 
 
 def recorded_differently():
-    """Flag the patients whose body composition was not recorded like that of the healthy group."""
+    """Flag the patients whose body composition was not recorded like that of the healthy group.
+
+    First flag: Obesity (%) follows a reference BMI that rises with age instead of 22.
+    Second flag: total body fat ratio, visceral fat area or ECF/TBW is stored with two decimals.
+    """
     text = pd.read_csv(DATA, dtype=str)
-    values, _ = load_data(corrected=False)
-    expected = ((values[BMI] / 22 - 1) * 100).abs()
-    other_formula = (values[OBESITY] - expected).abs() > 2
+    values, _ = load_data()
+    bmi = values["Weight"] / (values["Height"] / 100) ** 2
+    by_age = pd.cut(values["Age"], [0, 24, 34, 44, 54, 65, np.inf],
+                    labels=[21.5, 22.5, 23.5, 24.5, 25.5, 26.5]).astype(float)
+    gap = {name: (values[OBESITY] - ((bmi / reference - 1) * 100).abs()).abs()
+           for name, reference in (("fixed", 22), ("by age", by_age))}
+    other_formula = (gap["by age"] < 0.1) & (gap["fixed"] > 0.5)
     two_decimals = pd.Series(False, index=values.index)
-    for name in ("Visceral Muscle Area (VMA) (Kg)", "Total Body Fat Ratio (TBFR) (%)",
-                 "Visceral Fat Area (VFA)"):
+    for name in ("Total Body Fat Ratio (TBFR) (%)", "Visceral Fat Area (VFA)", ECF_RATIO):
         decimals = text[name].str.split(".").str[1].fillna("").str.rstrip("0").str.len()
         two_decimals |= decimals >= 2
     return other_formula.to_numpy(), two_decimals.to_numpy()

@@ -1,0 +1,17 @@
+variable,healthy,gallstones,total
+Vitamin D,68,2,70
+Visceral Muscle Area (VMA) (Kg),0,36,36
+Glomerular Filtration Rate (GFR),1,13,14
+C-Reactive Protein (CRP),2,6,8
+High Density Lipoprotein (HDL),0,3,3
+Alkaline Phosphatase (ALP),0,3,3
+Creatinine,1,2,3
+Obesity (%),0,2,2
+Glucose,0,2,2
+Triglyceride,0,2,2
+Alanin Aminotransferaz (ALT),0,2,2
+Hemoglobin (HGB),0,2,2
+Bone Mass (BM),0,1,1
+Total Cholesterol (TC),0,1,1
+Low Density Lipoprotein (LDL),0,1,1
+Aspartat Aminotransferaz (AST),0,1,1

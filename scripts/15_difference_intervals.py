@@ -1,4 +1,4 @@
-"""How large are the differences from the baseline, and how uncertain are they?
+"""Difference intervals.
 
 A p-value alone does not say how large a difference is or how large it could still be, so every
 comparison with the full-feature XGBoost baseline is also reported as a difference with a 95 % interval.

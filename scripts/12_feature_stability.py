@@ -1,5 +1,6 @@
-"""Selected features and how stable the selection is across the 10 cross-validation folds.
+"""Feature stability.
 
+Selected features, and the stability of the selection across the 10 cross-validation folds.
   1) MDI-25: the 25 features of the final model (Random-Forest MDI ranking on the full development set),
      and in how many of the 10 folds each feature is in the top 25 when the ranking is recomputed
      inside the fold (same folds and settings as the scenario comparison).

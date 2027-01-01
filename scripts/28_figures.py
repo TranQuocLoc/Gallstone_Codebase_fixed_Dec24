@@ -1,4 +1,4 @@
-"""Figures of the main analysis, in the layout of the earlier version of the paper.
+"""Paper figures.
 
 Journal format: 84 mm (one column) or 174 mm (two columns) wide, Arial 8 pt, no titles inside.
 Standard deviations are those of the ten repetitions of 10-fold cross-validation.
@@ -236,7 +236,7 @@ def draw_confusion_roc(predictions):
 
 
 def draw_thresholds(predictions):
-    """Operating points of the main model on the test patients, as in the earlier version of the paper."""
+    """Operating points of the main model on the test patients."""
     outcome, probability = predictions["outcome"].to_numpy(), predictions[MAIN].to_numpy()
     chosen = pd.read_csv(TABLES / "thresholds.csv")
     chosen = chosen[(chosen["model"] == MAIN) & chosen["rule"].isin(["default", "Youden", "sensitivity 85 %"])]

@@ -1,0 +1,7 @@
+classifier,selection,compression,difference,low,high,p,selection_ahead,compression_ahead,variables,treatment
+XGBoost,MDI-1,Kernel PCA-10,7.2615,0.6266,13.8965,0.0323,10,0,C (28),log
+LightGBM,MDI-9,Kernel PCA-10,0.7477,-6.6331,8.1285,0.8411,10,0,C (28),log
+Random Forest,RFE-LR-2,PCA-10,7.8292,0.5714,15.0871,0.0348,10,0,C (28),log
+Logistic Regression,RFE-LR-10,Kernel PCA-9,5.78,-0.2712,11.8312,0.061,10,0,C (28),log
+SVC,MDI-5,Kernel PCA-10,6.3431,-0.0374,12.7236,0.0513,10,0,C (28),log
+KNN,RFE-LR-2,PCA-8,14.0462,6.1632,21.9291,0.0006,10,0,C (28),log
